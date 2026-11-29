@@ -1,6 +1,16 @@
 {
- "atualizado": "2026-11-28T20:44:22.710Z",
+ "atualizado": "2026-11-29T00:58:11.657Z",
  "fotos": [
+  {
+   "id": "5fffd0869fca",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576465.JPG",
+   "url": "https://www.japantimes.co.jp/sports/2026/11/29/more-sports/wales-japan-nations-championship/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Wales pummels Japan to finish Nations Championship on high note",
+   "date": "2026-11-29",
+   "desc": "Wales pummels Japan to finish Nations Championship on high note"
+  },
   {
    "id": "be75e6694119",
    "img": "https://vcdn1-english.vnecdn.net/2026/11/27/phuket7elevenitaliantouriststh-9677-5224-1795773245.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=_DFDTY7QAbzr75ml8XPH0w",
@@ -250,6 +260,86 @@
    "titulo": "Vietnam PM proposes three links to build joint production base with Cambodia, Laos, Myanmar",
    "date": "2026-11-28",
    "desc": "Vietnam PM proposes three links to build joint production base with Cambodia, Laos, Myanmar"
+  },
+  {
+   "id": "96640f98db7b",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576461.jpg",
+   "url": "https://www.japantimes.co.jp/sports/2026/11/29/more-sports/ilia-malinin-nhk-trophy/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Ilia Malinin overcomes dizziness to skate to victory at NHK Trophy",
+   "date": "2026-11-28",
+   "desc": "Ilia Malinin overcomes dizziness to skate to victory at NHK Trophy"
+  },
+  {
+   "id": "606255e336ef",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576460.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/11/29/world/iran-starlink-us-attacks/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Iran used Starlink in attacks on U.S. forces, report says",
+   "date": "2026-11-28",
+   "desc": "Iran used Starlink in attacks on U.S. forces, report says"
+  },
+  {
+   "id": "045e4c9db972",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576453.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/11/29/world/earthquake-aftershocks-los-angeles/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Earthquake and multiple aftershocks rattle Los Angeles",
+   "date": "2026-11-28",
+   "desc": "Earthquake and multiple aftershocks rattle Los Angeles"
+  },
+  {
+   "id": "8ebcb763d8e7",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/575883.jpg",
+   "url": "https://www.japantimes.co.jp/life/2026/11/29/food-drink/kamikawa-taisetsu-sake-hokkaido-traditional-kioke-brewing/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "For Kamikawa Taisetsu, sake and community go hand in hand",
+   "date": "2026-11-28",
+   "desc": "For Kamikawa Taisetsu, sake and community go hand in hand"
+  },
+  {
+   "id": "95a23cccb617",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/575720.jpg",
+   "url": "https://www.japantimes.co.jp/culture/2026/11/29/film/the-day-after-sunday/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "A holiday from hell unspools in ‘The Day After Sunday’",
+   "date": "2026-11-28",
+   "desc": "A holiday from hell unspools in ‘The Day After Sunday’"
+  },
+  {
+   "id": "3619849fddcb",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576087.jpg",
+   "url": "https://www.japantimes.co.jp/life/2026/11/29/food-drink/coffee-kyoto-tofukuji-machiya-kominka/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "New coffee, old buildings in this underexplored Kyoto corner",
+   "date": "2026-11-28",
+   "desc": "New coffee, old buildings in this underexplored Kyoto corner"
+  },
+  {
+   "id": "c58311e8c08f",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576449.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/politics/taiwan-dpp-local-elections/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Taiwan’s ruling party flips key city in decade-best local vote",
+   "date": "2026-11-28",
+   "desc": "Taiwan’s ruling party flips key city in decade-best local vote"
+  },
+  {
+   "id": "a8d5a374d033",
+   "img": "https://vcdn1-english.vnecdn.net/2026/11/27/pexels-georgemorina-1795764470-1614-1795767463.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=1mv-SydWcjCCJIpJhJoT0w",
+   "url": "https://e.vnexpress.net/news/news/education/uk-student-visa-refusals-hit-decade-high-5149644.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "UK student visa refusals hit decade high",
+   "date": "2026-11-28",
+   "desc": "UK student visa refusals hit decade high"
   },
   {
    "id": "3bc3773a8356",
@@ -2910,96 +3000,6 @@
    "titulo": "Thailand weighs tenfold jump in price of citizenship by investment to nearly $3M",
    "date": "2026-11-20",
    "desc": "Thailand weighs tenfold jump in price of citizenship by investment to nearly $3M"
-  },
-  {
-   "id": "66638a31d5fb",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/19/574877.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/19/companies/jr-central-maglev-delay/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "JR Central announces delay in releasing maglev line’s opening schedule",
-   "date": "2026-11-19",
-   "desc": "JR Central announces delay in releasing maglev line’s opening schedule"
-  },
-  {
-   "id": "0a5044ec9453",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/19/574947.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/19/asia-pacific/society/south-korea-college-exam-cheating/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "South Korea college exam held with strict curbs in wake of cheating scandal",
-   "date": "2026-11-19",
-   "desc": "South Korea college exam held with strict curbs in wake of cheating scandal"
-  },
-  {
-   "id": "78396eebb85b",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/19/574952.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/19/asia-pacific/politics/trump-putin-xi-summit-apec/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Trump, Xi and Putin to hold first-ever trilateral summit",
-   "date": "2026-11-19",
-   "desc": "Trump, Xi and Putin to hold first-ever trilateral summit"
-  },
-  {
-   "id": "131d5ef5f350",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/19/574955.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/11/19/soccer/mauricio-pochettino-arrives-united/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Mauricio Pochettino arrives at Manchester United as team fights against relegation",
-   "date": "2026-11-19",
-   "desc": "Mauricio Pochettino arrives at Manchester United as team fights against relegation"
-  },
-  {
-   "id": "559652374406",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/19/574931.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/19/companies/japan-rapidus-tax-relief/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Rapidus may get ¥54 billion tax exemption on Hokkaido plant transfer",
-   "date": "2026-11-19",
-   "desc": "Rapidus may get ¥54 billion tax exemption on Hokkaido plant transfer"
-  },
-  {
-   "id": "c833fd7c77ea",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/19/574943.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/11/19/more-sports/russia-finland-figure-skating/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Russian skaters out of Grand Prix event after being denied entry into Finland",
-   "date": "2026-11-19",
-   "desc": "Russian skaters out of Grand Prix event after being denied entry into Finland"
-  },
-  {
-   "id": "550bd38885fe",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/19/574939.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/19/japan/politics/xi-takaichi-apec-greeting-protocol/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Takaichi and Xi exchange warm greetings amid questions over diplomatic protocol",
-   "date": "2026-11-19",
-   "desc": "Takaichi and Xi exchange warm greetings amid questions over diplomatic protocol"
-  },
-  {
-   "id": "6f05831fedbb",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/19/574904.JPG",
-   "url": "https://www.japantimes.co.jp/business/2026/11/19/tech/meta-muse-ai-agent-safety/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "As Meta bets big on Muse AI agent, early safety mishaps surface",
-   "date": "2026-11-19",
-   "desc": "As Meta bets big on Muse AI agent, early safety mishaps surface"
-  },
-  {
-   "id": "f93841921ea8",
-   "img": "https://i1-english.vnecdn.net/2026/11/19/img-jpg-1795056685-5671-1795057124.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=fQNJaJCHiBH9sMozPqKaMQ",
-   "url": "https://e.vnexpress.net/news/news/traffic/34-foreign-carriers-seek-to-defer-move-to-long-thanh-airport-to-late-2027-5146436.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "34 foreign carriers seek to defer move to Long Thanh Airport to late 2027",
-   "date": "2026-11-19",
-   "desc": "34 foreign carriers seek to defer move to Long Thanh Airport to late 2027"
   }
  ]
 }
