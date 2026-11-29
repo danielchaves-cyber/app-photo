@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T00:58:11.657Z",
+ "atualizado": "2026-11-29T05:01:38.891Z",
  "fotos": [
   {
    "id": "5fffd0869fca",
@@ -10,6 +10,116 @@
    "titulo": "Wales pummels Japan to finish Nations Championship on high note",
    "date": "2026-11-29",
    "desc": "Wales pummels Japan to finish Nations Championship on high note"
+  },
+  {
+   "id": "e7baef43621a",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576497.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/11/29/japan/politics/unity-tested-icc-assembly/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Unity to be tested at ICC assembly after U.S. sanctions",
+   "date": "2026-11-29",
+   "desc": "Unity to be tested at ICC assembly after U.S. sanctions"
+  },
+  {
+   "id": "60559443744c",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576495.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/11/29/tech/china-aging-villages-ai-hubs/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "China’s aging villages play host to AI talent hubs",
+   "date": "2026-11-29",
+   "desc": "China’s aging villages play host to AI talent hubs"
+  },
+  {
+   "id": "a0e8c437bdec",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576493.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/11/29/companies/tdk-chases-demand-for-censors/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "From cassette tapes to humanoids: TDK chases demand for sensors in data centers, robots",
+   "date": "2026-11-29",
+   "desc": "From cassette tapes to humanoids: TDK chases demand for sensors in data centers, robots"
+  },
+  {
+   "id": "73e909f8b9d0",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576470.JPG",
+   "url": "https://www.japantimes.co.jp/sports/2026/11/29/soccer/manchester-united-brentford-rout/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Manchester United’s slide continues with 4-0 loss to Brentford at Old Trafford",
+   "date": "2026-11-29",
+   "desc": "Manchester United’s slide continues with 4-0 loss to Brentford at Old Trafford"
+  },
+  {
+   "id": "485a5cd7e6c1",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576474.JPG",
+   "url": "https://www.japantimes.co.jp/sports/2026/11/29/more-sports/kabayel-retains-wbc-crown/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Agit Kabayel swiftly dispatches Nelson Hysa to retain WBC heavyweight title",
+   "date": "2026-11-29",
+   "desc": "Agit Kabayel swiftly dispatches Nelson Hysa to retain WBC heavyweight title"
+  },
+  {
+   "id": "abf9dff35d4e",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576286.jpeg",
+   "url": "https://www.japantimes.co.jp/news/2026/11/29/japan/crime-legal/tokyo-app-digital-divide/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Tokyo and Kyoto residents take governments to court as digitalization concerns mount",
+   "date": "2026-11-29",
+   "desc": "Tokyo and Kyoto residents take governments to court as digitalization concerns mount"
+  },
+  {
+   "id": "a26a78edeaa0",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576445.jpg",
+   "url": "https://www.japantimes.co.jp/sports/2026/11/29/tennis/davis-cup-winning-format/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "World Tennis CEO says Davis Cup found ‘winning formula’ with current format",
+   "date": "2026-11-29",
+   "desc": "World Tennis CEO says Davis Cup found ‘winning formula’ with current format"
+  },
+  {
+   "id": "1844635d3751",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576468.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/11/29/tech/nvidia-blackwell-tech-china-alice-huang/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Nvidia Blackwell tech used at China site tied to Alice Huang",
+   "date": "2026-11-29",
+   "desc": "Nvidia Blackwell tech used at China site tied to Alice Huang"
+  },
+  {
+   "id": "c41d1f417948",
+   "img": "https://vcdn1-english.vnecdn.net/2026/11/29/2026-my-hanh-1795925113-1860-1795925131.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=MRfNZLQdEt21lxx03FKApg",
+   "url": "https://e.vnexpress.net/news/news/education/limited-resources-should-not-limit-scientific-ambition-award-winning-chinese-physicist-zhang-tiantian-tells-young-researchers-5150170.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "'Limited resources should not limit scientific ambition': Award-winning Chinese physicist Zhang Tiantian tells young researchers",
+   "date": "2026-11-29",
+   "desc": "'Limited resources should not limit scientific ambition': Award-winning Chinese physicist Zhang Tiantian tells young researchers"
+  },
+  {
+   "id": "7617bb0cb4b5",
+   "img": "https://vcdn1-english.vnecdn.net/2026/11/29/australiavisasurchargethumb150-5304-2497-1795921348.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=9aCBqnVOf680XZ2xl1B2rw",
+   "url": "https://e.vnexpress.net/news/news/education/international-graduates-hit-with-1-000-surcharge-to-stay-and-work-in-australia-5150169.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "International graduates hit with $1,000 surcharge to stay and work in Australia",
+   "date": "2026-11-29",
+   "desc": "International graduates hit with $1,000 surcharge to stay and work in Australia"
+  },
+  {
+   "id": "641518cf273b",
+   "img": "https://vcdn1-english.vnecdn.net/2026/11/26/japanlanguagetestthumbv21500x9-7085-2445-1795683849.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=-b8dP26oXpdJZqAX-pUtxg",
+   "url": "https://e.vnexpress.net/news/news/japan-considers-new-language-test-for-foreign-workers-as-its-main-language-exam-hits-record-demand-5149191.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Japan considers new language test for foreign workers as its main language exam hits record demand",
+   "date": "2026-11-29",
+   "desc": "Japan considers new language test for foreign workers as its main language exam hits record demand"
   },
   {
    "id": "be75e6694119",
@@ -2890,116 +3000,6 @@
    "titulo": "Takaichi meets with leaders of Chile and Peru in bid to boost ties",
    "date": "2026-11-20",
    "desc": "Takaichi meets with leaders of Chile and Peru in bid to boost ties"
-  },
-  {
-   "id": "638e8ca8c320",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/20/575254.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/20/japan/politics/japan-china-russia-ties-survey/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japanese see current ties with China and Russia as worst on record, survey shows",
-   "date": "2026-11-20",
-   "desc": "Japanese see current ties with China and Russia as worst on record, survey shows"
-  },
-  {
-   "id": "61a95097b842",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/20/deathpenaltycutthumb1500x900-1-2962-7246-1795181789.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=wM872UZu1zepXige4uhc8w",
-   "url": "https://e.vnexpress.net/news/news/vietnam-scraps-death-penalty-for-6-crimes-5147235.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam scraps death penalty for 6 crimes",
-   "date": "2026-11-20",
-   "desc": "Vietnam scraps death penalty for 6 crimes"
-  },
-  {
-   "id": "7be3ad6f9d6d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/21/575285.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/21/tokyo-real-estate-boom/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Tokyo is being reshaped by a historic real estate boom",
-   "date": "2026-11-20",
-   "desc": "Tokyo is being reshaped by a historic real estate boom"
-  },
-  {
-   "id": "6c93b034dc53",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/21/575284.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/21/japan/politics/china-snub-boost-takaichi-base/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "China’s summit snub could strengthen Takaichi’s standing at home",
-   "date": "2026-11-20",
-   "desc": "China’s summit snub could strengthen Takaichi’s standing at home"
-  },
-  {
-   "id": "0bd8bc13c8d2",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/21/575283.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/21/japan/takaichi-akane-meeting-tuesday/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Takaichi to meet ICC president on Tuesday",
-   "date": "2026-11-20",
-   "desc": "Takaichi to meet ICC president on Tuesday"
-  },
-  {
-   "id": "5b5ea70c2ff6",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/21/575282.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/21/ai-property-insurer-claims-surge/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "AI-fueled cyberattacks drive claims surge at Japan insurers",
-   "date": "2026-11-20",
-   "desc": "AI-fueled cyberattacks drive claims surge at Japan insurers"
-  },
-  {
-   "id": "a2364171fd79",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/20/574567.jpg",
-   "url": "https://www.japantimes.co.jp/culture/2026/11/21/film/all-the-lovers-in-the-night/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "‘All the Lovers in the Night’: A poetic and perceptive Mieko Kawakami adaptation",
-   "date": "2026-11-20",
-   "desc": "‘All the Lovers in the Night’: A poetic and perceptive Mieko Kawakami adaptation"
-  },
-  {
-   "id": "8ea2a8cf99cb",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/20/574913.jpg",
-   "url": "https://www.japantimes.co.jp/life/2026/11/21/digital/grand-theft-auto-6-satire-america-video-games/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "GTA made its name satirizing America — then reality caught up",
-   "date": "2026-11-20",
-   "desc": "GTA made its name satirizing America — then reality caught up"
-  },
-  {
-   "id": "cfe704300648",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/11/19/20261117-1795070917.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=gUZe-BSUrJvLc-mmU_x36w",
-   "url": "https://e.vnexpress.net/photo/traffic/long-thanh-airports-lotus-shaped-terminal-nears-completion-ahead-of-december-opening-5146994.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Long Thanh airport's lotus-shaped terminal nears completion ahead of December opening",
-   "date": "2026-11-20",
-   "desc": "Long Thanh airport's lotus-shaped terminal nears completion ahead of December opening"
-  },
-  {
-   "id": "3391350c9e2b",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/19/pexelsmikhailnilov8101999-1795-2458-6852-1795063002.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=tfzXTqH-5Wkvl_QnJhsTSQ",
-   "url": "https://e.vnexpress.net/news/news/brainteaser/which-southeast-asian-country-works-the-most-hours-5146525.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Which Southeast Asian country works the most hours?",
-   "date": "2026-11-20",
-   "desc": "Which Southeast Asian country works the most hours?"
-  },
-  {
-   "id": "1b6a028ad2a0",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/20/thailandcitizenshipthumb1500x9-4269-6657-1795158868.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=NO1rAjvb4X_2dIRhDbpUjw",
-   "url": "https://e.vnexpress.net/news/news/thailand-weighs-tenfold-jump-in-price-of-citizenship-by-investment-to-nearly-3m-5147043.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Thailand weighs tenfold jump in price of citizenship by investment to nearly $3M",
-   "date": "2026-11-20",
-   "desc": "Thailand weighs tenfold jump in price of citizenship by investment to nearly $3M"
   }
  ]
 }
