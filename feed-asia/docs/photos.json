@@ -1,6 +1,86 @@
 {
- "atualizado": "2026-11-29T16:50:46.665Z",
+ "atualizado": "2026-11-30T01:52:32.181Z",
  "fotos": [
+  {
+   "id": "154c2502d455",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576277.jpg",
+   "url": "https://www.japantimes.co.jp/culture/2026/11/30/books/kenji-miyazawa-night-on-the-galactic-railroad-english-translation/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "A new trip into English language for Kenji Miyazawa’s beloved classic",
+   "date": "2026-11-30",
+   "desc": "A new trip into English language for Kenji Miyazawa’s beloved classic"
+  },
+  {
+   "id": "16d21e69c07b",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576590.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/11/30/world/politics/spain-far-right-mainstream/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "How Spain’s far right went from margins to mainstream",
+   "date": "2026-11-30",
+   "desc": "How Spain’s far right went from margins to mainstream"
+  },
+  {
+   "id": "9e08c9a63686",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576601.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/crime-legal/man-arrest-murder-tokyo/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Suspect arrested after man fatally beaten in Tokyo’s Sangenjaya",
+   "date": "2026-11-30",
+   "desc": "Suspect arrested after man fatally beaten in Tokyo’s Sangenjaya"
+  },
+  {
+   "id": "5d4e6d2a320d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576615.jpg",
+   "url": "https://www.japantimes.co.jp/sports/2026/11/30/baseball/mlb/shota-imanaga-texas-rangers/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Shota Imanaga agrees to contract with Rangers",
+   "date": "2026-11-30",
+   "desc": "Shota Imanaga agrees to contract with Rangers"
+  },
+  {
+   "id": "fdca7cac88af",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576597.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/11/30/world/politics/israel-foreign-peacekeepers-gaza/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Israel to allow first foreign peacekeepers to deploy in Gaza",
+   "date": "2026-11-30",
+   "desc": "Israel to allow first foreign peacekeepers to deploy in Gaza"
+  },
+  {
+   "id": "1a3e00a05525",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576594.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/11/30/tech/us-chip-controls-china-hassett/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "U.S. to tighten controls if chips reached China, Hassett says",
+   "date": "2026-11-30",
+   "desc": "U.S. to tighten controls if chips reached China, Hassett says"
+  },
+  {
+   "id": "eeecb5e52dae",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576586.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/11/30/world/eisenkot-netanyahu-unity-government-halt/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Eisenkot and Netanyahu halt unity government deal over major gaps",
+   "date": "2026-11-30",
+   "desc": "Eisenkot and Netanyahu halt unity government deal over major gaps"
+  },
+  {
+   "id": "5813691c57a3",
+   "img": "https://vcdn1-english.vnecdn.net/2026/11/27/boliviainteligentergwbyf0suhqu-2677-3396-1795751052.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=zQ1SKyj6wZhI91rTqwv_Rg",
+   "url": "https://e.vnexpress.net/news/news/here-are-5-events-to-expect-in-2027-5149213.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Here are 5 events to expect in 2027",
+   "date": "2026-11-30",
+   "desc": "Here are 5 events to expect in 2027"
+  },
   {
    "id": "5fffd0869fca",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576465.JPG",
@@ -250,6 +330,16 @@
    "titulo": "Fire tears through century-old Catholic church in northern Vietnam",
    "date": "2026-11-29",
    "desc": "Fire tears through century-old Catholic church in northern Vietnam"
+  },
+  {
+   "id": "248eb14c6f08",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576592.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/11/30/world/politics/europe-spain-sanchez-defeated/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Europe loses its loudest leftwing leader as Spain’s Sanchez defeated",
+   "date": "2026-11-29",
+   "desc": "Europe loses its loudest leftwing leader as Spain’s Sanchez defeated"
   },
   {
    "id": "be75e6694119",
@@ -2910,96 +3000,6 @@
    "titulo": "Formula One drivers prepare for Las Vegas race with plenty still at stake",
    "date": "2026-11-20",
    "desc": "Formula One drivers prepare for Las Vegas race with plenty still at stake"
-  },
-  {
-   "id": "1325a1707a23",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/20/575152.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/20/companies/nonlife-insurance-profit-first-half/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "First-half profit falls at two out of three major Japan nonlife insurers",
-   "date": "2026-11-20",
-   "desc": "First-half profit falls at two out of three major Japan nonlife insurers"
-  },
-  {
-   "id": "e25e68af3dfe",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/19/575057.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/20/japan-tobacco-russia-seizure-charge/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan Tobacco hit by $8.9 billion charge on Russia seizure",
-   "date": "2026-11-20",
-   "desc": "Japan Tobacco hit by $8.9 billion charge on Russia seizure"
-  },
-  {
-   "id": "8afbc21365d2",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/20/575144.JPG",
-   "url": "https://www.japantimes.co.jp/business/2026/11/20/tech/physicist-ai-amodei-safety/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "From anti-war physicist to AI power broker, Amodei takes his safety approach public",
-   "date": "2026-11-20",
-   "desc": "From anti-war physicist to AI power broker, Amodei takes his safety approach public"
-  },
-  {
-   "id": "c95ff9caa90d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/20/575114.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/20/asia-pacific/politics/myanmar-genocide-general-president/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Min Aung Hlaing’s words could have contributed to Myanmar genocide, court says",
-   "date": "2026-11-20",
-   "desc": "Min Aung Hlaing’s words could have contributed to Myanmar genocide, court says"
-  },
-  {
-   "id": "215311147cdb",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/20/575141.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/20/economy/cpi-up-boj-rate-hike/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan’s CPI picks up, keeping BOJ on track for rate hike",
-   "date": "2026-11-20",
-   "desc": "Japan’s CPI picks up, keeping BOJ on track for rate hike"
-  },
-  {
-   "id": "bbf2f925215e",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/11/20/1795123447404a48eafeb65bbc874b-9071-9111-1795123911.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=wn3vn2iwIyLn75Y5xir0yQ",
-   "url": "https://e.vnexpress.net/news/news/fire-engulfs-20-000-square-meter-warehouse-of-hong-kong-paper-mill-in-vietnam-5146845.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Fire engulfs 20,000-square-meter warehouse of Hong Kong paper mill in Vietnam",
-   "date": "2026-11-20",
-   "desc": "Fire engulfs 20,000-square-meter warehouse of Hong Kong paper mill in Vietnam"
-  },
-  {
-   "id": "a02a22d22369",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/19/singaporeancannabisipohthumb15-5208-8185-1795083862.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=cHv8XvAECH0Axm-7rJPRnA",
-   "url": "https://e.vnexpress.net/news/news/crime/singaporean-carrying-cannabis-suitcase-to-london-faces-possible-death-penalty-in-malaysia-5146734.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Singaporean carrying cannabis suitcase to London faces possible death penalty in Malaysia",
-   "date": "2026-11-20",
-   "desc": "Singaporean carrying cannabis suitcase to London faces possible death penalty in Malaysia"
-  },
-  {
-   "id": "cf7496ed716f",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/19/hoianforeignersfinedthumb1200x-1231-1394-1795084877.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=IyiAwqiMQ6Jv5hAtYNcetQ",
-   "url": "https://e.vnexpress.net/news/news/traffic/three-foreigners-filmed-weaving-on-motorbikes-without-helmets-in-vietnam-fined-752-5146735.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Three foreigners filmed weaving on motorbikes without helmets in Vietnam fined $752",
-   "date": "2026-11-20",
-   "desc": "Three foreigners filmed weaving on motorbikes without helmets in Vietnam fined $752"
-  },
-  {
-   "id": "a91f921003c4",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/20/575247.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/20/companies/h3-rocket-mitsubishi/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Mitsubishi Heavy Industries to take on launch operations for Japan’s H3 rocket",
-   "date": "2026-11-20",
-   "desc": "Mitsubishi Heavy Industries to take on launch operations for Japan’s H3 rocket"
   }
  ]
 }
