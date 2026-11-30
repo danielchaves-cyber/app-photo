@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T01:52:32.181Z",
+ "atualizado": "2026-11-30T15:04:35.686Z",
  "fotos": [
   {
    "id": "154c2502d455",
@@ -80,6 +80,136 @@
    "titulo": "Here are 5 events to expect in 2027",
    "date": "2026-11-30",
    "desc": "Here are 5 events to expect in 2027"
+  },
+  {
+   "id": "b890cddd3f4d",
+   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/220c843e-417c-4959-a708-88a1fa943b6c_e0a8f1a9.jpg?itok=msAqib4v&v=1796011257",
+   "url": "https://www.scmp.com/business/china-business/article/3376237/beijings-unprecedented-tone-stocks-excites-investors-hopes-state-buyer-support",
+   "flag": "🇨🇳",
+   "src": "Zhang Shidong · SCMP (Xinhua)",
+   "titulo": "Beijing’s unprecedented tone on stocks excites investors with hopes of state buyer support",
+   "date": "2026-11-30",
+   "desc": "Beijing’s unprecedented tone on stocks excites investors with hopes of state buyer support"
+  },
+  {
+   "id": "e043bcf6c791",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576750.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/nonnuclear-reference-arms-transfer-rules/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan weighs dropping nonnuclear reference from arms transfer rules",
+   "date": "2026-11-30",
+   "desc": "Japan weighs dropping nonnuclear reference from arms transfer rules"
+  },
+  {
+   "id": "2c4b2d2ef801",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576749.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/imoni-bangkok/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Tohoku’s traditional imoni gathering held in Bangkok",
+   "date": "2026-11-30",
+   "desc": "Tohoku’s traditional imoni gathering held in Bangkok"
+  },
+  {
+   "id": "fe1ae49a95bd",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576392.jpg",
+   "url": "https://www.japantimes.co.jp/commentary/2026/11/30/japan/language-infrastructure-foreign-workers/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan’s foreign-worker debate has a language problem",
+   "date": "2026-11-30",
+   "desc": "Japan’s foreign-worker debate has a language problem"
+  },
+  {
+   "id": "53a3d671a0d9",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576747.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/scam-texts-fake-cell-tower/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Scam texts sent to hundreds of phones in Tokyo fake cell tower case",
+   "date": "2026-11-30",
+   "desc": "Scam texts sent to hundreds of phones in Tokyo fake cell tower case"
+  },
+  {
+   "id": "4b628078280b",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576694.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/society/sheconomy-china-men-women/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "In the new ‘sheconomy’ of China, men are the eye candy for women",
+   "date": "2026-11-30",
+   "desc": "In the new ‘sheconomy’ of China, men are the eye candy for women"
+  },
+  {
+   "id": "bad210587af0",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/574950.jpg",
+   "url": "https://www.japantimes.co.jp/commentary/2026/11/30/world/demography-dictatorships-achilles-heel/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Demography is the Achilles’ heel of dictatorships",
+   "date": "2026-11-30",
+   "desc": "Demography is the Achilles’ heel of dictatorships"
+  },
+  {
+   "id": "ffe88fc025df",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/574954.jpg",
+   "url": "https://www.japantimes.co.jp/commentary/2026/11/30/world/ai-destroy-global-village/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "AI will have to destroy the global village to save it",
+   "date": "2026-11-30",
+   "desc": "AI will have to destroy the global village to save it"
+  },
+  {
+   "id": "96b63d67a8d7",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576341.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/artificial-snow-nagano-el-nino/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Amid unpredictable snowfall, Nagano Prefecture ski resorts turn to snow machines",
+   "date": "2026-11-30",
+   "desc": "Amid unpredictable snowfall, Nagano Prefecture ski resorts turn to snow machines"
+  },
+  {
+   "id": "be70d8712628",
+   "img": "https://vcdn1-english.vnecdn.net/2026/11/30/pexels-sims1217-1796024765-6869-1796024769.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=419O2guK7VY00P_nwW5AQg",
+   "url": "https://e.vnexpress.net/news/news/environment/thailand-passes-clean-air-bill-to-tackle-pollution-5150573.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Thailand passes clean air bill to tackle pollution",
+   "date": "2026-11-30",
+   "desc": "Thailand passes clean air bill to tackle pollution"
+  },
+  {
+   "id": "fb170c1ddeb5",
+   "img": "https://vcdn1-english.vnecdn.net/2026/11/30/klia2japanesewomanfallthumb150-2536-6991-1796024352.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=SoH1KlGaxz4oJtP6le_qsg",
+   "url": "https://e.vnexpress.net/news/news/traffic/japanese-woman-dies-at-malaysia-s-main-airport-in-terminal-s-third-fatal-fall-this-year-5150570.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Japanese woman dies at Malaysia's main airport in terminal's third fatal fall this year",
+   "date": "2026-11-30",
+   "desc": "Japanese woman dies at Malaysia's main airport in terminal's third fatal fall this year"
+  },
+  {
+   "id": "308f179691a0",
+   "img": "https://vcdn1-giadinh.vnecdn.net/2026/11/28/TUG0351-1795865870.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=vdhVslI-K01RmjfF__smwg",
+   "url": "https://e.vnexpress.net/photo/news/hundreds-of-disadvantaged-children-enjoy-games-and-gifts-in-hcmc-5150546.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Hundreds of disadvantaged children enjoy games and gifts in HCMC",
+   "date": "2026-11-30",
+   "desc": "Hundreds of disadvantaged children enjoy games and gifts in HCMC"
+  },
+  {
+   "id": "eeb4ad95078e",
+   "img": "https://vcdn1-english.vnecdn.net/2026/11/30/pexels-sims1217-1796011984-8354-1796011988.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=okpfO4mIslxfVSn8F74POg",
+   "url": "https://e.vnexpress.net/news/news/thailand-s-unemployment-rate-hits-two-year-high-5150490.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Thailand's unemployment rate hits two-year high",
+   "date": "2026-11-30",
+   "desc": "Thailand's unemployment rate hits two-year high"
   },
   {
    "id": "5fffd0869fca",
@@ -2870,136 +3000,6 @@
    "titulo": "‘Armored Trooper VOTOMS: Die Graue Hexe’: Sci-fi franchise gets a stylish reboot",
    "date": "2026-11-21",
    "desc": "‘Armored Trooper VOTOMS: Die Graue Hexe’: Sci-fi franchise gets a stylish reboot"
-  },
-  {
-   "id": "286ed29dd123",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/20/574675.jpeg",
-   "url": "https://www.japantimes.co.jp/life/2026/11/22/food-drink/washoku-essentials-datemaki-sweet-omelet-osechi-new-year/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "A sweet, rolled omelet worthy of a samurai warlord",
-   "date": "2026-11-21",
-   "desc": "A sweet, rolled omelet worthy of a samurai warlord"
-  },
-  {
-   "id": "09b4b4f57a6a",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/22/575311.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/11/22/more-sports/mao-shimada-wins-finland/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Mao Shimada wins Finlandia Trophy to book spot in Grand Prix Final",
-   "date": "2026-11-21",
-   "desc": "Mao Shimada wins Finlandia Trophy to book spot in Grand Prix Final"
-  },
-  {
-   "id": "74b2ed50da5e",
-   "img": "https://i1-english.vnecdn.net/2026/11/19/asiainterdisciplinaryrankingth-3681-7241-1795074835.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=31rDtQ_AKCr6ZliUtRV_Nw",
-   "url": "https://e.vnexpress.net/news/news/education/asia-outnumbers-north-america-and-europe-combined-in-top-100-of-global-science-ranking-5146612.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Asia outnumbers North America and Europe combined in top 100 of global science ranking",
-   "date": "2026-11-21",
-   "desc": "Asia outnumbers North America and Europe combined in top 100 of global science ranking"
-  },
-  {
-   "id": "f7f7283bf9ed",
-   "img": "https://i1-english.vnecdn.net/2026/11/18/stephanie-hau-vj3cfy8ii9c-unsp-7136-7199-1794991004.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=vCD8LTWAG8swyEyXh4AUYQ",
-   "url": "https://e.vnexpress.net/news/news/brainteaser/which-asian-country-ranks-in-world-s-top-10-public-education-systems-5146160.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Which Asian country ranks in world's top 10 public education systems?",
-   "date": "2026-11-21",
-   "desc": "Which Asian country ranks in world's top 10 public education systems?"
-  },
-  {
-   "id": "f25a4f0ffea4",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/20/575094.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/20/world/putin-ukraine-crimea-bridge/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Putin says no sea or energy truce after Ukraine hits Crimea Bridge again",
-   "date": "2026-11-20",
-   "desc": "Putin says no sea or energy truce after Ukraine hits Crimea Bridge again"
-  },
-  {
-   "id": "9c95cf5edb85",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/20/575092.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/20/world/iran-hormuz-attacks-oil-prices/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Iran intensifies Hormuz tanker attacks just as oil prices slide",
-   "date": "2026-11-20",
-   "desc": "Iran intensifies Hormuz tanker attacks just as oil prices slide"
-  },
-  {
-   "id": "071282b5a924",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/20/574843.jpg",
-   "url": "https://www.japantimes.co.jp/life/2026/11/20/language/japanese-spy-disguise-language/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Espionage, intrigue and a little Japanese grammar",
-   "date": "2026-11-20",
-   "desc": "Espionage, intrigue and a little Japanese grammar"
-  },
-  {
-   "id": "612acace8ce0",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/20/575090.jpeg",
-   "url": "https://www.japantimes.co.jp/community/2026/11/20/issues/tokyo-salone-ideas-creatives/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Tokyo Salone wants to make Japan’s creative circles less exclusive",
-   "date": "2026-11-20",
-   "desc": "Tokyo Salone wants to make Japan’s creative circles less exclusive"
-  },
-  {
-   "id": "4d153c99dfea",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/19/wantedchinesemenhcmcthumb1122x-4068-5422-1795069222.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=rkfO7ilETDT4cTT1wN1uiA",
-   "url": "https://e.vnexpress.net/news/news/crime/two-internationally-wanted-men-caught-in-ho-chi-minh-city-during-routine-checks-on-foreigners-5146548.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Two internationally wanted men caught in Ho Chi Minh City during routine checks on foreigners",
-   "date": "2026-11-20",
-   "desc": "Two internationally wanted men caught in Ho Chi Minh City during routine checks on foreigners"
-  },
-  {
-   "id": "f765fdb4bd90",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/11/18/anh-8-1795012571.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ALHCYsh3c6nFipGOaxg7Zw",
-   "url": "https://e.vnexpress.net/photo/news/solar-power-clean-water-reach-remote-school-in-central-vietnam-5146628.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Solar power, clean water reach remote school in central Vietnam",
-   "date": "2026-11-20",
-   "desc": "Solar power, clean water reach remote school in central Vietnam"
-  },
-  {
-   "id": "58aa9be77b32",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/20/575169.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/20/world/trump-reporters-phones-china/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "White House took reporters’ phones as Trump departed China",
-   "date": "2026-11-20",
-   "desc": "White House took reporters’ phones as Trump departed China"
-  },
-  {
-   "id": "7ddcd30869f3",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/19/575078.JPG",
-   "url": "https://www.japantimes.co.jp/environment/2026/11/20/climate-change/cop-fossil-fuel-language/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Climate talks ditch call to quit fossil fuels as deal nears",
-   "date": "2026-11-20",
-   "desc": "Climate talks ditch call to quit fossil fuels as deal nears"
-  },
-  {
-   "id": "cd1abcf27197",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/20/575149.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/11/20/more-sports/las-vegas-stakes-gp/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Formula One drivers prepare for Las Vegas race with plenty still at stake",
-   "date": "2026-11-20",
-   "desc": "Formula One drivers prepare for Las Vegas race with plenty still at stake"
   }
  ]
 }
