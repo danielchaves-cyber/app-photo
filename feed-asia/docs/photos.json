@@ -1,6 +1,136 @@
 {
- "atualizado": "2026-11-30T15:04:35.686Z",
+ "atualizado": "2026-12-01T06:35:48.390Z",
  "fotos": [
+  {
+   "id": "876e83a81b55",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/01/576864.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/modi-expand-india-parliament/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Modi pushes ahead with historic expansion of India’s parliament",
+   "date": "2026-12-01",
+   "desc": "Modi pushes ahead with historic expansion of India’s parliament"
+  },
+  {
+   "id": "34e9bec28707",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/01/576910.JPG",
+   "url": "https://www.japantimes.co.jp/environment/2026/12/01/climate-change/scientists-un-climate-reports/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "More than 250 scientists call for U.N. climate reports to be released urgently",
+   "date": "2026-12-01",
+   "desc": "More than 250 scientists call for U.N. climate reports to be released urgently"
+  },
+  {
+   "id": "1393690824c9",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/01/576904.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/01/world/aid-cuts-afghan-families-hungry/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Massive aid cuts leave Afghan families going hungry",
+   "date": "2026-12-01",
+   "desc": "Massive aid cuts leave Afghan families going hungry"
+  },
+  {
+   "id": "a91622c5fbf1",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/01/576841.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/china-taiwan-opposition-reunification/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "China hosts Taiwan opposition after election setback and repeats call for ‘reunification’",
+   "date": "2026-12-01",
+   "desc": "China hosts Taiwan opposition after election setback and repeats call for ‘reunification’"
+  },
+  {
+   "id": "9f674f8d01ae",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/01/576913.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/01/democrats-trump-tariffs/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "U.S. Democrats weigh Trump tariff clawback but signal some will stay",
+   "date": "2026-12-01",
+   "desc": "U.S. Democrats weigh Trump tariff clawback but signal some will stay"
+  },
+  {
+   "id": "a0cbf709d1da",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/01/576896.JPG",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/01/soccer/pochettino-man-utd-transfers/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Pochettino warns Man Utd cannot spend its way out of trouble",
+   "date": "2026-12-01",
+   "desc": "Pochettino warns Man Utd cannot spend its way out of trouble"
+  },
+  {
+   "id": "ac61ce98dcf9",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/01/576860.jpeg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/01/japan/society/japan-buzzword-2026-figure-skating/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Figure skating pair ’RikuRyu’ named 2026 buzzword of the year",
+   "date": "2026-12-01",
+   "desc": "Figure skating pair ’RikuRyu’ named 2026 buzzword of the year"
+  },
+  {
+   "id": "3433b106d23b",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/01/576893.JPG",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/01/more-sports/panthers-bucs-mnf/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Panthers rout Buccaneers to close in on playoff berth",
+   "date": "2026-12-01",
+   "desc": "Panthers rout Buccaneers to close in on playoff berth"
+  },
+  {
+   "id": "34068107c6ac",
+   "img": "https://vcdn1-english.vnecdn.net/2026/11/30/sunjaykapurtrustdisputethumb15-9115-3872-1796028992.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=f_6kT6nI_muPUososWrGlg",
+   "url": "https://e.vnexpress.net/news/news/mother-widow-of-indian-billionaire-who-died-after-swallowing-a-bee-head-to-court-over-3-2b-trust-5150613.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Mother, widow of Indian billionaire who died after swallowing a bee head to court over $3.2B trust",
+   "date": "2026-12-01",
+   "desc": "Mother, widow of Indian billionaire who died after swallowing a bee head to court over $3.2B trust"
+  },
+  {
+   "id": "eeba53cf904b",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/01/belba-1796092986-3265-1796093008.webp?w=900&h=0&q=100&dpr=1&fit=crop&s=BvaA2pwCEVVquzfk74_pWA",
+   "url": "https://e.vnexpress.net/news/news/hcmc-promotes-city-s-image-in-new-york-melbourne-and-berlin-5150868.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "HCMC promotes city's image in New York, Melbourne and Berlin",
+   "date": "2026-12-01",
+   "desc": "HCMC promotes city's image in New York, Melbourne and Berlin"
+  },
+  {
+   "id": "63804f7b1f4f",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/01/apec2-1796090558-7326-1796090568.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=46i28FqzyGIBI4kDldy6ug",
+   "url": "https://e.vnexpress.net/news/news/traffic/incomplete-facilities-connectivity-long-thanh-airport-s-december-start-faces-hurdles-5150838.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Incomplete facilities, connectivity: Long Thanh airport's December start faces hurdles",
+   "date": "2026-12-01",
+   "desc": "Incomplete facilities, connectivity: Long Thanh airport's December start faces hurdles"
+  },
+  {
+   "id": "e06b745fa03c",
+   "img": "https://vcdn1-english.vnecdn.net/2026/11/30/vietnamworkpermitexemptionsthu-5731-9729-1796051267.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=JDr5Urt-YDoETqxmP5icKw",
+   "url": "https://e.vnexpress.net/news/news/foreign-tech-experts-can-work-in-vietnam-without-a-permit-starting-dec-5-5150749.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Foreign tech experts can work in Vietnam without a permit starting Dec 5",
+   "date": "2026-12-01",
+   "desc": "Foreign tech experts can work in Vietnam without a permit starting Dec 5"
+  },
+  {
+   "id": "5d165ec60fd0",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/01/apec-1796090338-7315-1796090683.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=NbpYKask7m_NMHT7tRwZ9g",
+   "url": "https://e.vnexpress.net/news/news/vietnam-s-top-leader-calls-on-phu-quoc-to-become-model-of-island-urban-development-as-apec-2027-approaches-5150811.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnam's top leader calls on Phu Quoc to become model of island urban development as APEC 2027 approaches",
+   "date": "2026-12-01",
+   "desc": "Vietnam's top leader calls on Phu Quoc to become model of island urban development as APEC 2027 approaches"
+  },
   {
    "id": "154c2502d455",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576277.jpg",
@@ -210,6 +340,16 @@
    "titulo": "Thailand's unemployment rate hits two-year high",
    "date": "2026-11-30",
    "desc": "Thailand's unemployment rate hits two-year high"
+  },
+  {
+   "id": "b87ca7b26964",
+   "img": "https://vcdn1-english.vnecdn.net/2026/11/30/1122-1796030054-7860-1796030155.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Vk60P9lVRIa6vUf-r100Xg",
+   "url": "https://e.vnexpress.net/news/news/crime/how-apax-leaders-english-school-boss-conned-10-000-investors-out-of-332m-5150642.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "How Apax Leaders English school boss conned 10,000 investors out of $332M",
+   "date": "2026-11-30",
+   "desc": "How Apax Leaders English school boss conned 10,000 investors out of $332M"
   },
   {
    "id": "5fffd0869fca",
@@ -2860,146 +3000,6 @@
    "titulo": "U.S. Agriculture Department, FBI breached by hackers, reports say",
    "date": "2026-11-21",
    "desc": "U.S. Agriculture Department, FBI breached by hackers, reports say"
-  },
-  {
-   "id": "ac459039a899",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/21/575307.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/21/world/science-health/ai-anthropic-claude-riemann-hypothesis/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Anthropic researcher says Claude solved math’s greatest riddle",
-   "date": "2026-11-21",
-   "desc": "Anthropic researcher says Claude solved math’s greatest riddle"
-  },
-  {
-   "id": "d350372b63e0",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/21/575310.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/21/world/science-health/killer-robots-pact/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Countries open path towards ‘killer robots’ pact",
-   "date": "2026-11-21",
-   "desc": "Countries open path towards ‘killer robots’ pact"
-  },
-  {
-   "id": "c59ba0fb552b",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/20/574653.jpg",
-   "url": "https://www.japantimes.co.jp/culture/2026/11/21/music/susumu-hirasawa-paprika-soundtrack/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Susumu Hirasawa’s ‘Paprika’ score is the perfect ‘retrofuturist’ sound for today",
-   "date": "2026-11-21",
-   "desc": "Susumu Hirasawa’s ‘Paprika’ score is the perfect ‘retrofuturist’ sound for today"
-  },
-  {
-   "id": "4b667620babd",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/21/575306.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/21/asia-pacific/politics/why-kim-didnt-meet-trump/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Why Kim didn’t meet Trump, despite the hype",
-   "date": "2026-11-21",
-   "desc": "Why Kim didn’t meet Trump, despite the hype"
-  },
-  {
-   "id": "6899c4628e5c",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/11/21/1795233871168badcee7d33bc886b9-8473-2055-1795234387.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=XjCC8oqK6a8vl2x4twYDmg",
-   "url": "https://e.vnexpress.net/news/news/traffic/100-electric-sleeper-buses-begin-operating-on-three-routes-from-ho-chi-minh-city-5147449.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "100 electric sleeper buses begin operating on three routes from Ho Chi Minh City",
-   "date": "2026-11-21",
-   "desc": "100 electric sleeper buses begin operating on three routes from Ho Chi Minh City"
-  },
-  {
-   "id": "603a0fec2f89",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/19/nusinterdisciplinaryrankingthu-6101-4420-1795074855.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=g5dzRzaoz_-hLOK8Cy_XZA",
-   "url": "https://e.vnexpress.net/news/news/education/singapore-university-jumps-6-places-to-overtake-stanford-in-global-science-ranking-5146615.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Singapore university jumps 6 places to overtake Stanford in global science ranking",
-   "date": "2026-11-21",
-   "desc": "Singapore university jumps 6 places to overtake Stanford in global science ranking"
-  },
-  {
-   "id": "ab449454ed88",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/19/malaysiapasswordsthumb1500x900-3608-6329-1795066757.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=5-8kFX1iu5hbURA_wZZ-YQ",
-   "url": "https://e.vnexpress.net/news/news/000000-overtakes-123456-as-malaysia-s-most-common-password-5146551.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "'000000' overtakes '123456' as Malaysia's most common password",
-   "date": "2026-11-21",
-   "desc": "'000000' overtakes '123456' as Malaysia's most common password"
-  },
-  {
-   "id": "fa826102f9f1",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/21/233a2725-jpeg-1795237426-5507-1795237434.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=VlkJbusUxEtEdcUqnOEDig",
-   "url": "https://e.vnexpress.net/news/news/vietnam-adds-two-paid-public-holidays-brings-annual-total-to-13-5147405.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam adds two paid public holidays, brings annual total to 13",
-   "date": "2026-11-21",
-   "desc": "Vietnam adds two paid public holidays, brings annual total to 13"
-  },
-  {
-   "id": "6d1f9e26f1fa",
-   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/21/61675aad-28d7-44cd-8807-4a0dd5e37414_2a7be201.jpg?itok=mijIE3zf&v=1795263339",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3375335/how-china-showcased-shenzhen-miracle-apec-cooperation-push",
-   "flag": "🇨🇳",
-   "src": "Caroline Lin · SCMP (Xinhua)",
-   "titulo": "How China showcased the ‘Shenzhen miracle’ in Apec cooperation push",
-   "date": "2026-11-21",
-   "desc": "How China showcased the ‘Shenzhen miracle’ in Apec cooperation push"
-  },
-  {
-   "id": "700e6a70db92",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/11/21/dji-d-1795241698.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=OKMbwwf915F6qGnEgwydwQ",
-   "url": "https://e.vnexpress.net/photo/traffic/road-to-vietnams-largest-airport-long-thanh-widens-to-10-lanes-5147479.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Road to Vietnam's largest airport Long Thanh widens to 10 lanes",
-   "date": "2026-11-21",
-   "desc": "Road to Vietnam's largest airport Long Thanh widens to 10 lanes"
-  },
-  {
-   "id": "179a125b54c1",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/21/xie179523774273481795238014png-4916-7261-1795252535.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ffyoYPhIGBM8reNvjX6EdA",
-   "url": "https://e.vnexpress.net/news/news/ice-detains-chinese-born-princeton-phd-student-at-airport-after-neuroscience-conference-5147463.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "ICE detains Chinese-born Princeton PhD student at airport after neuroscience conference",
-   "date": "2026-11-21",
-   "desc": "ICE detains Chinese-born Princeton PhD student at airport after neuroscience conference"
-  },
-  {
-   "id": "0ca44381afed",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/21/233a6661jpeg179507024617950292-8016-2517-1795251161.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Smk5HTUt7xJB8umV6TiLqQ",
-   "url": "https://e.vnexpress.net/news/news/traffic/vietnam-s-largest-airport-long-thanh-to-open-with-flights-to-hanoi-5147456.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam's largest airport Long Thanh to open with flights to Hanoi",
-   "date": "2026-11-21",
-   "desc": "Vietnam's largest airport Long Thanh to open with flights to Hanoi"
-  },
-  {
-   "id": "58768d70e537",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/22/575326.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/22/asia-pacific/politics/trump-china-xi-strength-analysis/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "As Trump basks in summit pomp, China’s Xi strengthens his hand",
-   "date": "2026-11-21",
-   "desc": "As Trump basks in summit pomp, China’s Xi strengthens his hand"
-  },
-  {
-   "id": "1de59f9cede5",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/20/575013.jpg",
-   "url": "https://www.japantimes.co.jp/culture/2026/11/22/film/armored-trooper-votoms-die-graue-hexe/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "‘Armored Trooper VOTOMS: Die Graue Hexe’: Sci-fi franchise gets a stylish reboot",
-   "date": "2026-11-21",
-   "desc": "‘Armored Trooper VOTOMS: Die Graue Hexe’: Sci-fi franchise gets a stylish reboot"
   }
  ]
 }
