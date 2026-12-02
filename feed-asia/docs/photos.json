@@ -1,6 +1,116 @@
 {
- "atualizado": "2026-12-01T06:35:48.390Z",
+ "atualizado": "2026-12-02T05:36:02.033Z",
  "fotos": [
+  {
+   "id": "36b76d79a901",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577125.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/02/tech/xi-robot-curbs-trump-china/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Xi’s robot curbs show Trump that China has cards to play",
+   "date": "2026-12-02",
+   "desc": "Xi’s robot curbs show Trump that China has cards to play"
+  },
+  {
+   "id": "5dd07ec52394",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577138.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/02/world/politics/epstein-disclosure-house-doj/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "New Epstein disclosure bill passes House in rebuke to DOJ",
+   "date": "2026-12-02",
+   "desc": "New Epstein disclosure bill passes House in rebuke to DOJ"
+  },
+  {
+   "id": "2884b6e9d796",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577082.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/science-health/newborn-surgery-umbilical-cord/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Hospital performs Japan’s first lung surgery on newborn with umbilical cord intact",
+   "date": "2026-12-02",
+   "desc": "Hospital performs Japan’s first lung surgery on newborn with umbilical cord intact"
+  },
+  {
+   "id": "cd0050457a65",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577066.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/02/tax-free-sales-dive-november/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Department store tax-free sales dive in November",
+   "date": "2026-12-02",
+   "desc": "Department store tax-free sales dive in November"
+  },
+  {
+   "id": "2283a7c5e51f",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577077.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/foreign-ministry-pacific-islands-division/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Foreign Ministry creates Pacific islands policy division",
+   "date": "2026-12-02",
+   "desc": "Foreign Ministry creates Pacific islands policy division"
+  },
+  {
+   "id": "7caf8fa1723d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577058.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/02/markets/tokyo-commodity-exchange-european-brokers/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan’s Tocom draws European interest in power futures trading",
+   "date": "2026-12-02",
+   "desc": "Japan’s Tocom draws European interest in power futures trading"
+  },
+  {
+   "id": "580c48e760f9",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577064.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/crime-legal/station-push-platform-doors/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Suspect in fatal push incident chose station with no platform screen doors",
+   "date": "2026-12-02",
+   "desc": "Suspect in fatal push incident chose station with no platform screen doors"
+  },
+  {
+   "id": "f904bed6f6ae",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577053.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/crime-legal/nissan-greg-kelly-ruling-finalized/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Former Ghosn aide’s guilty ruling to be finalized",
+   "date": "2026-12-02",
+   "desc": "Former Ghosn aide’s guilty ruling to be finalized"
+  },
+  {
+   "id": "6aaa0a36aa19",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/02/dji-d-1796181079-4391-1796181088.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=1be9sg84zycGt0rerdJ_HA",
+   "url": "https://e.vnexpress.net/news/news/traffic/vietnam-airlines-vietjet-seek-delay-to-long-thanh-airport-operations-5151352.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnam Airlines, Vietjet seek delay to Long Thanh airport operations",
+   "date": "2026-12-02",
+   "desc": "Vietnam Airlines, Vietjet seek delay to Long Thanh airport operations"
+  },
+  {
+   "id": "01264a365e5d",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/02/btt-1796182673.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=BGC6m46uH_Y2BqEN6IimFQ",
+   "url": "https://e.vnexpress.net/photo/environment/haze-so-thick-in-hanoi-that-drivers-struggle-to-read-road-signs-10-m-away-5151408.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Haze so thick in Hanoi that drivers struggle to read road signs 10 m away",
+   "date": "2026-12-02",
+   "desc": "Haze so thick in Hanoi that drivers struggle to read road signs 10 m away"
+  },
+  {
+   "id": "643d66b3e2cb",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/1796111408742f6bad78a01db4d2c5-4086-1520-1796114602.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=vA3fTiplY7A_zt5Duywh4w",
+   "url": "https://e.vnexpress.net/news/news/crime/chinese-men-detained-after-violent-brawl-at-coffee-shop-near-ha-long-bay-5151235.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Chinese men detained after violent brawl at coffee shop near Ha Long Bay",
+   "date": "2026-12-02",
+   "desc": "Chinese men detained after violent brawl at coffee shop near Ha Long Bay"
+  },
   {
    "id": "876e83a81b55",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/01/576864.JPG",
@@ -130,6 +240,56 @@
    "titulo": "Vietnam's top leader calls on Phu Quoc to become model of island urban development as APEC 2027 approaches",
    "date": "2026-12-01",
    "desc": "Vietnam's top leader calls on Phu Quoc to become model of island urban development as APEC 2027 approaches"
+  },
+  {
+   "id": "e5ddaf3292f7",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/01/haiphongshootingthumb1125x675-6334-6744-1796138622.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=3rTQant3-2J4yO-2gZER5A",
+   "url": "https://e.vnexpress.net/news/news/crime/residents-chase-down-70-year-old-gunman-after-deadly-attack-on-3-women-in-vietnam-5151206.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Residents chase down 70-year-old gunman after deadly attack on 3 women in Vietnam",
+   "date": "2026-12-01",
+   "desc": "Residents chase down 70-year-old gunman after deadly attack on 3 women in Vietnam"
+  },
+  {
+   "id": "b01e47cfa0a9",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/11/30/wm1-dji-1796034901.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=BQmrzoGOyBqLNRw-xT0K2w",
+   "url": "https://e.vnexpress.net/photo/traffic/the-expanding-road-network-linking-hcmc-to-long-thanh-airport-5151032.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "The expanding road network linking HCMC to Long Thanh airport",
+   "date": "2026-12-01",
+   "desc": "The expanding road network linking HCMC to Long Thanh airport"
+  },
+  {
+   "id": "9356852b097e",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/1796028356639-ffc9fb5834e91220d59fb9462e9b0d5b-1796101251.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=5VHSLIxn04V1yrb_EiX-xg",
+   "url": "https://e.vnexpress.net/photo/traffic/giant-lotus-shaped-structures-rise-along-vietnams-first-bridge-and-tunnel-sea-crossing-5151011.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Giant lotus-shaped structures rise along Vietnam's first bridge-and-tunnel sea crossing",
+   "date": "2026-12-01",
+   "desc": "Giant lotus-shaped structures rise along Vietnam's first bridge-and-tunnel sea crossing"
+  },
+  {
+   "id": "e8cc492e11c3",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/01/elderlyvillagersonlinemarketth-6329-7833-1796108436.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=fdpO0pnW2ycsbBnauPz1zg",
+   "url": "https://e.vnexpress.net/news/news/chinese-woman-turns-village-of-elderly-farmers-into-1-2m-online-market-5150990.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Chinese woman turns village of elderly farmers into $1.2M online market",
+   "date": "2026-12-01",
+   "desc": "Chinese woman turns village of elderly farmers into $1.2M online market"
+  },
+  {
+   "id": "92e81d31e109",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/01/hanoiairpollutionthumb1500x900-2648-4594-1796107909.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=UX9QPIvZxzymocaXQ6tVjQ",
+   "url": "https://e.vnexpress.net/news/news/environment/hanoi-s-air-ranked-third-worst-among-world-s-major-cities-tuesday-morning-5150988.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Hanoi's air ranked third-worst among world's major cities Tuesday morning",
+   "date": "2026-12-01",
+   "desc": "Hanoi's air ranked third-worst among world's major cities Tuesday morning"
   },
   {
    "id": "154c2502d455",
@@ -2840,166 +3000,6 @@
    "titulo": "Vietnam-France-South Korea consortium wins $400M high-speed rail consultancy contract",
    "date": "2026-11-22",
    "desc": "Vietnam-France-South Korea consortium wins $400M high-speed rail consultancy contract"
-  },
-  {
-   "id": "ea1d9443b64f",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/23/575464.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/23/tech/us-spy-ex-nvidia-ceo/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. probing alleged spy tied to ex-Nvidia CEO, spy chief says",
-   "date": "2026-11-22",
-   "desc": "U.S. probing alleged spy tied to ex-Nvidia CEO, spy chief says"
-  },
-  {
-   "id": "9a096b0c5e2d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/23/575465.jpg",
-   "url": "https://www.japantimes.co.jp/environment/2026/11/23/climate-change/climate-diplomacy-cop31-collapse/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Can climate diplomacy build on the collapse of COP31?",
-   "date": "2026-11-22",
-   "desc": "Can climate diplomacy build on the collapse of COP31?"
-  },
-  {
-   "id": "795107ac2e34",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/21/575290.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/21/honda-us-airbag-recall/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Honda to recall 810,000 U.S. vehicles over Takata air bag rupture risk",
-   "date": "2026-11-21",
-   "desc": "Honda to recall 810,000 U.S. vehicles over Takata air bag rupture risk"
-  },
-  {
-   "id": "4b81632f1e0e",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/21/575289.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/21/japan/us-china-russia-summits-japan-wary/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan wary of U.S., Russia and China holding regular summits",
-   "date": "2026-11-21",
-   "desc": "Japan wary of U.S., Russia and China holding regular summits"
-  },
-  {
-   "id": "b8286fab95a9",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/21/575303.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/21/japan/politics/trump-xi-putin-middle-powers-analysis/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "As Trump courts Xi and Putin, middle powers make their own moves",
-   "date": "2026-11-21",
-   "desc": "As Trump courts Xi and Putin, middle powers make their own moves"
-  },
-  {
-   "id": "4170a8f2baef",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/21/575302.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/21/markets/anthropic-ai-stocks/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Anthropic’s post-debut stumble delivers reality check for AI trade",
-   "date": "2026-11-21",
-   "desc": "Anthropic’s post-debut stumble delivers reality check for AI trade"
-  },
-  {
-   "id": "53d3e398ad5b",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/21/575300.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/21/world/politics/us-cyber-director-ousted/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Trump ousts cyber director after tech outages spark criticism",
-   "date": "2026-11-21",
-   "desc": "Trump ousts cyber director after tech outages spark criticism"
-  },
-  {
-   "id": "57e58446faf0",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/21/575297.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/21/world/humble-bag-migration-history/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "From Hong Kong to Africa: humble bag carries history of migration",
-   "date": "2026-11-21",
-   "desc": "From Hong Kong to Africa: humble bag carries history of migration"
-  },
-  {
-   "id": "9f9a871d2cc3",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/21/575296.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/21/world/politics/iran-diplomacy-terms-unacceptable/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Iran foreign minister wants diplomacy to end war, Trump says terms unacceptable",
-   "date": "2026-11-21",
-   "desc": "Iran foreign minister wants diplomacy to end war, Trump says terms unacceptable"
-  },
-  {
-   "id": "f6ef1c65114e",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/21/575301.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/11/21/more-sports/mao-shimada-finlandia-trophy/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Mao Shimada grabs lead at Finlandia Trophy after short program",
-   "date": "2026-11-21",
-   "desc": "Mao Shimada grabs lead at Finlandia Trophy after short program"
-  },
-  {
-   "id": "4fe491fdbb3e",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/21/575293.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/21/japan-us-industrial-icon-revive/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan attempts to revive an American industrial icon",
-   "date": "2026-11-21",
-   "desc": "Japan attempts to revive an American industrial icon"
-  },
-  {
-   "id": "1b9a4a285102",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/21/575292.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/21/world/crime-legal/myanmar-ruling-bolster-gaza-case/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Myanmar genocide judgment may bolster Gaza case against Israel",
-   "date": "2026-11-21",
-   "desc": "Myanmar genocide judgment may bolster Gaza case against Israel"
-  },
-  {
-   "id": "e52534e57ebd",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/21/vienphusan-1795232999-6675-1795233068.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=LD-y4ZL_DKEzkYBrppbE5g",
-   "url": "https://e.vnexpress.net/news/news/vietnam-s-fertility-rate-falls-sharply-to-1-66-children-per-woman-5147373.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam's fertility rate falls sharply to 1.66 children per woman",
-   "date": "2026-11-21",
-   "desc": "Vietnam's fertility rate falls sharply to 1.66 children per woman"
-  },
-  {
-   "id": "b6b138268f78",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/20/studentgovernmentx529-jpeg-179-2369-8975-1795147901.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=pDd5ptyecEiaTuiztiqXVg",
-   "url": "https://e.vnexpress.net/news/news/education/california-professor-outearns-college-chancellor-by-making-800-000-a-year-teaching-30-online-courses-5146943.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "California professor outearns college chancellor by making $800,000 a year teaching 30 online courses",
-   "date": "2026-11-21",
-   "desc": "California professor outearns college chancellor by making $800,000 a year teaching 30 online courses"
-  },
-  {
-   "id": "efc66dcedae8",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/21/575309.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/21/world/politics/uk-burnham-brexit-welfare-trump-iran/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "British PM Burnham’s big worry Isn’t Brexit or welfare — it’s Trump and Iran",
-   "date": "2026-11-21",
-   "desc": "British PM Burnham’s big worry Isn’t Brexit or welfare — it’s Trump and Iran"
-  },
-  {
-   "id": "90b55c265510",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/21/575308.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/21/world/crime-legal/us-fbi-usda-cyberattacks/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. Agriculture Department, FBI breached by hackers, reports say",
-   "date": "2026-11-21",
-   "desc": "U.S. Agriculture Department, FBI breached by hackers, reports say"
   }
  ]
 }
