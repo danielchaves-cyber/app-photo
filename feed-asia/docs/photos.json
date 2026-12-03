@@ -1,6 +1,156 @@
 {
- "atualizado": "2026-12-02T05:36:02.033Z",
+ "atualizado": "2026-12-03T10:02:27.121Z",
  "fotos": [
+  {
+   "id": "f01e4721b751",
+   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/1c10d7a5-2751-486c-a8af-cd341a7399c5_5106ac15.jpg?itok=ESDZe2q6&v=1796291054",
+   "url": "https://www.scmp.com/news/china/military/article/3376738/loyalty-first-china-overhauls-military-promotions-root-out-two-faced-brass",
+   "flag": "🇨🇳",
+   "src": "William Zheng · SCMP (Xinhua)",
+   "titulo": "Loyalty first: China overhauls military promotions to root out ‘two-faced’ brass",
+   "date": "2026-12-03",
+   "desc": "Loyalty first: China overhauls military promotions to root out ‘two-faced’ brass"
+  },
+  {
+   "id": "a021483ad4b6",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/577394.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/03/tech/tech-companies-advanced-encryption-warning/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "U.S. tech firms urge adoption of advanced encryption ‘as soon as possible’",
+   "date": "2026-12-03",
+   "desc": "U.S. tech firms urge adoption of advanced encryption ‘as soon as possible’"
+  },
+  {
+   "id": "a2630096c7a6",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/576951.jpg",
+   "url": "https://www.japantimes.co.jp/culture/2026/12/03/film/chain-of-roses/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "‘The Chain of Roses’ delivers comic rhythms with crackling tension",
+   "date": "2026-12-03",
+   "desc": "‘The Chain of Roses’ delivers comic rhythms with crackling tension"
+  },
+  {
+   "id": "c3f27a88833d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/576940.jpg",
+   "url": "https://www.japantimes.co.jp/culture/2026/12/03/film/my-crazy-feminist-girlfriend/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "‘My Crazy Feminist Girlfriend’: Middling adaptation of hit novel retains real-world relevance",
+   "date": "2026-12-03",
+   "desc": "‘My Crazy Feminist Girlfriend’: Middling adaptation of hit novel retains real-world relevance"
+  },
+  {
+   "id": "f7f42d8f2ae1",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/577391.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/03/companies/sakana-bloomberg-invest-ai/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Time is right for sovereign AI in Japan, Sakana AI CEO says",
+   "date": "2026-12-03",
+   "desc": "Time is right for sovereign AI in Japan, Sakana AI CEO says"
+  },
+  {
+   "id": "976bc5485d31",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/577217.JPG",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/03/world/france-radical-right-radical-left/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "France caught between the radical right and radical left",
+   "date": "2026-12-03",
+   "desc": "France caught between the radical right and radical left"
+  },
+  {
+   "id": "92773478c5c7",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/577370.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/crime-legal/south-korea-court-first-lady-gifts/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "South Korea top court upholds ex-first lady’s 5-year-term in jobs-for-gifts case",
+   "date": "2026-12-03",
+   "desc": "South Korea top court upholds ex-first lady’s 5-year-term in jobs-for-gifts case"
+  },
+  {
+   "id": "d7cad702075b",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/577283.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/03/tech/ai-jobs-workers-wef/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "AI set to create millions of jobs, but many workers may struggle, WEF says",
+   "date": "2026-12-03",
+   "desc": "AI set to create millions of jobs, but many workers may struggle, WEF says"
+  },
+  {
+   "id": "ff663b1a4b79",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/577372.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/03/japan/crime-legal/japan-state-minister-nakasone-speech-icc/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan proposes reform of ICC’s Prosecutors’ Office",
+   "date": "2026-12-03",
+   "desc": "Japan proposes reform of ICC’s Prosecutors’ Office"
+  },
+  {
+   "id": "c1afdfdb3f2f",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/03/f25974a0548d402fa8922862936407-3057-2603-1796286056.gif?w=900&h=0&q=100&dpr=1&fit=crop&s=6jtk6oS4-GqGQ3LlXE0cXw&t=image",
+   "url": "https://e.vnexpress.net/news/news/traffic/man-risks-life-to-pull-unconscious-motorcyclist-from-rail-tracks-seconds-before-train-arrives-5151991.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Man risks life to pull unconscious motorcyclist from rail tracks seconds before train arrives",
+   "date": "2026-12-03",
+   "desc": "Man risks life to pull unconscious motorcyclist from rail tracks seconds before train arrives"
+  },
+  {
+   "id": "390cc245e75d",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/03/z7880830076606-d04900e2dde-179-7678-5235-1796282817.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=iODiAWxI0Y4JHCLSUydpvg",
+   "url": "https://e.vnexpress.net/news/news/education/vietnam-proposes-barring-schools-from-teaching-international-curricula-until-grade-10-5151913.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnam proposes barring schools from teaching international curricula until grade 10",
+   "date": "2026-12-03",
+   "desc": "Vietnam proposes barring schools from teaching international curricula until grade 10"
+  },
+  {
+   "id": "5d480b7333b1",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/01/vladimir-haltakov-nd7fuif0hnu-5206-9179-1796117132.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=SgtnPins0_n954lm8xOizg",
+   "url": "https://e.vnexpress.net/news/news/education/australia-faces-tough-2027-as-international-student-recruitment-starts-slowly-5151108.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Australia faces tough 2027 as international student recruitment starts slowly",
+   "date": "2026-12-03",
+   "desc": "Australia faces tough 2027 as international student recruitment starts slowly"
+  },
+  {
+   "id": "5d64c735ed1b",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/03/img-jpg-1796269255-3049-1796269272.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=lspT_xW6kh9W1sAIZ-bW9A",
+   "url": "https://e.vnexpress.net/news/news/education/english-to-become-compulsory-from-grade-1-in-vietnam-5151830.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "English to become compulsory from grade 1 in Vietnam",
+   "date": "2026-12-03",
+   "desc": "English to become compulsory from grade 1 in Vietnam"
+  },
+  {
+   "id": "15006c895cd0",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/03/img6976jpg-1796263544-1616-1796267569.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=4o77tCROEzyvtD0jkBM07g",
+   "url": "https://e.vnexpress.net/news/news/south-korea-to-launch-public-ai-service-on-dec-15-5151746.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "South Korea to launch public AI service on Dec 15",
+   "date": "2026-12-03",
+   "desc": "South Korea to launch public AI service on Dec 15"
+  },
+  {
+   "id": "84b8c4290de3",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/02/sirikitcrematoriumthumb1240x74-3327-2297-1796209322.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=PXYsl3wq0YIxEhdyeJpFRA",
+   "url": "https://e.vnexpress.net/news/news/thailand-to-bid-farewell-to-queen-mother-in-crematorium-decorated-with-gold-paper-5151604.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Thailand to bid farewell to queen mother in crematorium decorated with gold paper",
+   "date": "2026-12-03",
+   "desc": "Thailand to bid farewell to queen mother in crematorium decorated with gold paper"
+  },
   {
    "id": "36b76d79a901",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577125.jpg",
@@ -110,6 +260,26 @@
    "titulo": "Chinese men detained after violent brawl at coffee shop near Ha Long Bay",
    "date": "2026-12-02",
    "desc": "Chinese men detained after violent brawl at coffee shop near Ha Long Bay"
+  },
+  {
+   "id": "b4a2a8319ad2",
+   "img": "https://vcdn1-suckhoe.vnecdn.net/2026/12/02/cauthuongcat-jpg-1796185547-8388-1796185552.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=-9LXiKOG4APB8FDuYgxTaQ",
+   "url": "https://e.vnexpress.net/news/news/environment/one-morning-in-hanoi-s-toxic-air-can-harm-lungs-like-smoking-two-packs-of-cigarettes-expert-5151522.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "One morning in Hanoi's toxic air can harm lungs like smoking two packs of cigarettes: expert",
+   "date": "2026-12-02",
+   "desc": "One morning in Hanoi's toxic air can harm lungs like smoking two packs of cigarettes: expert"
+  },
+  {
+   "id": "9be8f1da6c04",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/02/4za5o7pzbbozhg6nz2zoqk2zdu-179-2054-3818-1796198674.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Sihh6BXMgVe6QNTZLBDnFQ",
+   "url": "https://e.vnexpress.net/news/news/politics/singapore-pm-lawrence-wong-to-visit-ho-chi-minh-city-5151491.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Singapore PM Lawrence Wong to visit Ho Chi Minh City",
+   "date": "2026-12-02",
+   "desc": "Singapore PM Lawrence Wong to visit Ho Chi Minh City"
   },
   {
    "id": "876e83a81b55",
@@ -2830,176 +3000,6 @@
    "titulo": "Max Verstappen tastes victory in Las Vegas for third time in four years",
    "date": "2026-11-22",
    "desc": "Max Verstappen tastes victory in Las Vegas for third time in four years"
-  },
-  {
-   "id": "08dc110e28c0",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/22/575416.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/11/22/more-sports/cam-skattebo-backflip-retire/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Giants coach John Harbaugh ‘happy’ to see Cam Skattebo end backflip celebration",
-   "date": "2026-11-22",
-   "desc": "Giants coach John Harbaugh ‘happy’ to see Cam Skattebo end backflip celebration"
-  },
-  {
-   "id": "e281b7f1f2ca",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/22/575382.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/22/japan/organic-chemicals-critical-items/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan considers adding organic chemicals to ‘critical products’ list",
-   "date": "2026-11-22",
-   "desc": "Japan considers adding organic chemicals to ‘critical products’ list"
-  },
-  {
-   "id": "4fdceb7b8138",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/22/575336.JPG",
-   "url": "https://www.japantimes.co.jp/environment/2026/11/22/climate-change/cop31-climate-talks/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Fossil fuels still missing from latest COP31 draft deal",
-   "date": "2026-11-22",
-   "desc": "Fossil fuels still missing from latest COP31 draft deal"
-  },
-  {
-   "id": "ed3bf2853f2c",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/22/575399.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/22/world/bahrain-iran-attack-hormuz/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Bahrain says Iran struck industrial site as tankers hit in Hormuz",
-   "date": "2026-11-22",
-   "desc": "Bahrain says Iran struck industrial site as tankers hit in Hormuz"
-  },
-  {
-   "id": "c7fc734c2548",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/22/575389.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/22/asia-pacific/politics/south-korea-education-minister-resigns/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "South Korea education chief resigns amid AI cheating scandal",
-   "date": "2026-11-22",
-   "desc": "South Korea education chief resigns amid AI cheating scandal"
-  },
-  {
-   "id": "ab74764f6d7a",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/22/574753.jpg",
-   "url": "https://www.japantimes.co.jp/commentary/2026/11/22/world/poland-vengeful-us-democrats/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Poland is a warning for vengeful U.S. Democrats",
-   "date": "2026-11-22",
-   "desc": "Poland is a warning for vengeful U.S. Democrats"
-  },
-  {
-   "id": "9e888c5c152b",
-   "img": "https://i1-english.vnecdn.net/2026/11/22/christiaan-de-groot-e3xhkyj9kh-7174-1680-1795332741.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=5YIBYMAMwuKvsxsKJ-YJ4g",
-   "url": "https://e.vnexpress.net/news/news/crime/tokyo-police-arrest-4-vietnamese-men-over-suspected-involvement-in-fraud-ring-5147665.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Tokyo police arrest 4 Vietnamese men over suspected involvement in fraud ring",
-   "date": "2026-11-22",
-   "desc": "Tokyo police arrest 4 Vietnamese men over suspected involvement in fraud ring"
-  },
-  {
-   "id": "b6c626347ef0",
-   "img": "https://i1-english.vnecdn.net/2026/11/22/233a6680-1795322583-7178-1795322604.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Wb0_B3oMwnmDNFVMEqUljQ",
-   "url": "https://e.vnexpress.net/news/news/traffic/why-many-foreign-carriers-don-t-want-to-move-to-long-thanh-airport-yet-5147634.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Why many foreign carriers don't want to move to Long Thanh airport yet",
-   "date": "2026-11-22",
-   "desc": "Why many foreign carriers don't want to move to Long Thanh airport yet"
-  },
-  {
-   "id": "fe26c57f6527",
-   "img": "https://i1-english.vnecdn.net/2026/11/22/korea-suneung-flights-thumb-17-2269-1881-1795323042.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=AXzKF8o2Mnknv38u0ThiuQ",
-   "url": "https://e.vnexpress.net/news/news/education/south-korea-education-chief-resigns-amid-ai-cheating-scandal-5147094.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "South Korea education chief resigns amid AI cheating scandal",
-   "date": "2026-11-22",
-   "desc": "South Korea education chief resigns amid AI cheating scandal"
-  },
-  {
-   "id": "c73c2df59658",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/22/575439.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/22/japan/futenma-base-issue-council/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan to hold council on Futenma base issues by year-end",
-   "date": "2026-11-22",
-   "desc": "Japan to hold council on Futenma base issues by year-end"
-  },
-  {
-   "id": "3781f7230c9e",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/22/575438.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/22/japan/left-wing-radical-toshiaki-masunaga-dies/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan death-row inmate in 1970s corporate bombings dies",
-   "date": "2026-11-22",
-   "desc": "Japan death-row inmate in 1970s corporate bombings dies"
-  },
-  {
-   "id": "1cdf0a63fc3c",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/22/574990.jpg",
-   "url": "https://www.japantimes.co.jp/community/2026/11/22/issues/foreign-nationals-marriage-visa-issues/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Left in limbo: What happens to foreign spouses in Japan when a marriage ends",
-   "date": "2026-11-22",
-   "desc": "Left in limbo: What happens to foreign spouses in Japan when a marriage ends"
-  },
-  {
-   "id": "723ebc381b95",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/22/575431.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/22/japan/crime-legal/japan-system-sex-offense-records/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan eyes December launch for system that checks for sex offense records",
-   "date": "2026-11-22",
-   "desc": "Japan eyes December launch for system that checks for sex offense records"
-  },
-  {
-   "id": "dbaa1ed0d3a7",
-   "img": "https://i1-english.vnecdn.net/2026/11/17/aseanfertilityvnethumb1500x900-8087-7699-1794907440.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Dy8Js0qvhzn8VgylIJwd5w",
-   "url": "https://e.vnexpress.net/news/news/most-southeast-asian-countries-have-fertility-rates-too-low-to-replace-their-populations-study-finds-5145746.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Most Southeast Asian countries have fertility rates too low to replace their populations, study finds",
-   "date": "2026-11-22",
-   "desc": "Most Southeast Asian countries have fertility rates too low to replace their populations, study finds"
-  },
-  {
-   "id": "3c9fd2a38806",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/22/575436.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/22/asia-pacific/myanmar-graft-military-draft/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Myanmar says combating graft in military draft process",
-   "date": "2026-11-22",
-   "desc": "Myanmar says combating graft in military draft process"
-  },
-  {
-   "id": "3360e3609e89",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/22/575435.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/22/asia-pacific/australia-bondi-shooting-hero/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "The secret courage of Australia’s Bondi shooting hero, one year on",
-   "date": "2026-11-22",
-   "desc": "The secret courage of Australia’s Bondi shooting hero, one year on"
-  },
-  {
-   "id": "4dd4b9c57963",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/11/22/395afd4a-ee7da30d70b0fe0-17953-8878-3722-1795353176.webp?w=900&h=0&q=100&dpr=1&fit=crop&s=3ZdCm09djuZQ-M8837Lhtw",
-   "url": "https://e.vnexpress.net/news/news/traffic/vietnam-france-south-korea-consortium-wins-400m-high-speed-rail-consultancy-contract-5147727.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam-France-South Korea consortium wins $400M high-speed rail consultancy contract",
-   "date": "2026-11-22",
-   "desc": "Vietnam-France-South Korea consortium wins $400M high-speed rail consultancy contract"
   }
  ]
 }
