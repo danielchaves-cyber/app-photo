@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T07:40:04.172Z",
+ "atualizado": "2026-12-04T16:45:46.734Z",
  "fotos": [
   {
    "id": "86f9a208493a",
@@ -150,6 +150,116 @@
    "titulo": "Huang acknowledges sensitive Nvidia chips being smuggled overseas",
    "date": "2026-12-04",
    "desc": "Huang acknowledges sensitive Nvidia chips being smuggled overseas"
+  },
+  {
+   "id": "19cf852a536b",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577615.jpg",
+   "url": "https://www.japantimes.co.jp/culture/2026/12/04/tv-streaming/2026-year-in-tv-co-productions/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japanese TV looked beyond its borders in 2026",
+   "date": "2026-12-04",
+   "desc": "Japanese TV looked beyond its borders in 2026"
+  },
+  {
+   "id": "422d6480ac55",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577645.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/business-tax-residents-abroad/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan to impose individual business tax on residents living abroad",
+   "date": "2026-12-04",
+   "desc": "Japan to impose individual business tax on residents living abroad"
+  },
+  {
+   "id": "d8ab81e99b2c",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577643.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
+   "date": "2026-12-04",
+   "desc": "Five staff dead at Russian nuclear arms research facility in unspecified incident"
+  },
+  {
+   "id": "caccf3ddfe4f",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577624.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/japan-government-pension-investment-fund-foreign-offices/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan’s ¥314 trillion GPIF considering plan to open offices overseas",
+   "date": "2026-12-04",
+   "desc": "Japan’s ¥314 trillion GPIF considering plan to open offices overseas"
+  },
+  {
+   "id": "2d15892b740a",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577622.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/crime-legal/same-sex-marriage-abroad/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Kobe court finds same-sex marriage from abroad valid",
+   "date": "2026-12-04",
+   "desc": "Kobe court finds same-sex marriage from abroad valid"
+  },
+  {
+   "id": "b3a75c685187",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577619.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/crime-legal/uber-eats-japan-antimonopoloy-law/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Uber Eats Japan under scrutiny over possible violation of antimonopoly law",
+   "date": "2026-12-04",
+   "desc": "Uber Eats Japan under scrutiny over possible violation of antimonopoly law"
+  },
+  {
+   "id": "efc21277d834",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/576862.png",
+   "url": "https://www.japantimes.co.jp/life/2026/12/04/digital/japan-games-2026/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Classics revived, Grand Theft AI: Gaming’s wild 2026",
+   "date": "2026-12-04",
+   "desc": "Classics revived, Grand Theft AI: Gaming’s wild 2026"
+  },
+  {
+   "id": "c02ffc46292d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577499.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/osaka-expo-costs/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Osaka Expo construction costs double the initial estimate, audit says",
+   "date": "2026-12-04",
+   "desc": "Osaka Expo construction costs double the initial estimate, audit says"
+  },
+  {
+   "id": "f0fc7afaafa8",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/03/933380114290236893106668492898-5331-3523-1796300639.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=1qj-2OXpvVn9EOjTrTYX4A",
+   "url": "https://e.vnexpress.net/news/news/how-the-metro-network-will-transform-travel-in-ho-chi-minh-city-5152090.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "How the metro network will transform travel in Ho Chi Minh City",
+   "date": "2026-12-04",
+   "desc": "How the metro network will transform travel in Ho Chi Minh City"
+  },
+  {
+   "id": "04ec7e92172e",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/04/abbychoisentencingthumb1500x90-8093-2323-1796373596.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=OJSv_Y_vWtXPvkWCKkZyXA",
+   "url": "https://e.vnexpress.net/news/news/crime/hong-kong-court-sentences-ex-husband-in-laws-to-life-for-abby-choi-murder-5152436.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Hong Kong court sentences ex-husband, in-laws to life for Abby Choi murder",
+   "date": "2026-12-04",
+   "desc": "Hong Kong court sentences ex-husband, in-laws to life for Abby Choi murder"
+  },
+  {
+   "id": "d84dde125705",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/04/hiddenlotteryjackpotthumb1500x-8670-3562-1796368316.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=xxs4YIFmIvg9htZZYgjdUQ",
+   "url": "https://e.vnexpress.net/news/news/man-who-hid-1-5m-lottery-jackpot-from-wife-for-12-years-must-pay-her-half-after-divorce-5152377.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Man who hid $1.5M lottery jackpot from wife for 12 years must pay her half after divorce",
+   "date": "2026-12-04",
+   "desc": "Man who hid $1.5M lottery jackpot from wife for 12 years must pay her half after divorce"
   },
   {
    "id": "f01e4721b751",
@@ -2890,116 +3000,6 @@
    "titulo": "Cost burden keeps Fukushima’s hydrogen dream from taking off",
    "date": "2026-11-23",
    "desc": "Cost burden keeps Fukushima’s hydrogen dream from taking off"
-  },
-  {
-   "id": "57de3c2885eb",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/23/575580.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/23/japan/shuri-castle-seiden-opens-public/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Restored main hall of Okinawa’s Shuri Castle opens to public",
-   "date": "2026-11-23",
-   "desc": "Restored main hall of Okinawa’s Shuri Castle opens to public"
-  },
-  {
-   "id": "11087a27b1e9",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/23/575579.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/11/23/more-sports/49ers-rout-vikings-mexico-city/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "49ers rout Vikings as NFL wraps up international slate in style in Mexico City",
-   "date": "2026-11-23",
-   "desc": "49ers rout Vikings as NFL wraps up international slate in style in Mexico City"
-  },
-  {
-   "id": "fe314344c036",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/23/575565.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/23/asia-pacific/thailand-ban-exports-chemicals-pollution/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Thailand plans to ban exports of chemicals as it tackles pollution",
-   "date": "2026-11-23",
-   "desc": "Thailand plans to ban exports of chemicals as it tackles pollution"
-  },
-  {
-   "id": "5acaef17a536",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/23/575578.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/23/asia-pacific/politics/south-korea-ministers-spy-chief/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "South Korea nominates new foreign and unification ministers",
-   "date": "2026-11-23",
-   "desc": "South Korea nominates new foreign and unification ministers"
-  },
-  {
-   "id": "63ce7c69b692",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/23/set-top-1795414016.png?w=900&h=0&q=100&dpr=1&fit=crop&s=StKZYTu_IxNzyEOcEG36Tw",
-   "url": "https://e.vnexpress.net/infographics/news/vietnams-13-paid-public-holidays-in-2027-after-two-new-additions-5148028.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam's 13 paid public holidays in 2027 after two new additions",
-   "date": "2026-11-23",
-   "desc": "Vietnam's 13 paid public holidays in 2027 after two new additions"
-  },
-  {
-   "id": "3fa19ee23264",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/23/indonesiagoldbanjarmasinthumb1-8943-1331-1795418163.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=947mNqMB4ADg5V8T3PEjTw",
-   "url": "https://e.vnexpress.net/news/news/crime/three-passengers-caught-trying-to-smuggle-26-kg-of-gold-on-flights-to-malaysia-5148043.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Three passengers caught trying to smuggle 26 kg of gold on flights to Malaysia",
-   "date": "2026-11-23",
-   "desc": "Three passengers caught trying to smuggle 26 kg of gold on flights to Malaysia"
-  },
-  {
-   "id": "b2a573e9b1da",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/23/russiancouplephuketthumb1200x7-8467-7706-1795417996.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=OdH0BhCK7OBpCM2VpVe-WA",
-   "url": "https://e.vnexpress.net/news/news/crime/russian-couple-with-vanuatu-passports-arrested-in-thailand-over-1-8m-fraud-5148041.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Russian couple with Vanuatu passports arrested in Thailand over $1.8M fraud",
-   "date": "2026-11-23",
-   "desc": "Russian couple with Vanuatu passports arrested in Thailand over $1.8M fraud"
-  },
-  {
-   "id": "e5b7a9cf7d77",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/23/267fbaf1ef8fc4-ff7d22ddef67-jf-7543-9145-1795420709.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=5ekBGVkh8mcZHx4wPDsrkQ",
-   "url": "https://e.vnexpress.net/news/news/hcmc-issues-master-plan-to-become-attractive-sustainable-global-city-by-2050-5148065.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "HCMC issues master plan to become attractive, sustainable global city by 2050",
-   "date": "2026-11-23",
-   "desc": "HCMC issues master plan to become attractive, sustainable global city by 2050"
-  },
-  {
-   "id": "7767f492cfa4",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/23/575599.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/23/japan/japan-nk-intel-asian-games/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japanese and North Korean intel officials likely had contact during Asian Games",
-   "date": "2026-11-23",
-   "desc": "Japanese and North Korean intel officials likely had contact during Asian Games"
-  },
-  {
-   "id": "baa2a773ee07",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/23/575598.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/23/tamagotchi-30th-anniversary/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan’s Tamagotchi digital pet toy marks 30th anniversary",
-   "date": "2026-11-23",
-   "desc": "Japan’s Tamagotchi digital pet toy marks 30th anniversary"
-  },
-  {
-   "id": "c093d3292b9f",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/23/banocactrungtamvungnambo-17954-3559-8107-1795427280.png?w=900&h=0&q=100&dpr=1&fit=crop&s=_TiR-rcAcpyNa_DWKAM1lw",
-   "url": "https://e.vnexpress.net/news/news/redrawing-ho-chi-minh-citys-megacity-5148151.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Redrawing Ho Chi Minh City's megacity",
-   "date": "2026-11-23",
-   "desc": "Redrawing Ho Chi Minh City's megacity"
   }
  ]
 }
