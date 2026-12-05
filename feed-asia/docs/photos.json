@@ -1,6 +1,76 @@
 {
- "atualizado": "2026-12-04T16:45:46.734Z",
+ "atualizado": "2026-12-05T02:21:29.582Z",
  "fotos": [
+  {
+   "id": "c6e6393cc7dd",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577644.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/politics/russia-spy-japan-return/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Russian spy sanctioned by U.K. is back living and working in Japan",
+   "date": "2026-12-05",
+   "desc": "Russian spy sanctioned by U.K. is back living and working in Japan"
+  },
+  {
+   "id": "a3f4ae4464cf",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/577670.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-cut-gsdf-personnel-10000-decade/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan to slash GSDF personnel by 10,000 in 10 years",
+   "date": "2026-12-05",
+   "desc": "Japan to slash GSDF personnel by 10,000 in 10 years"
+  },
+  {
+   "id": "db958d1f981b",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/577666.JPG",
+   "url": "https://www.japantimes.co.jp/business/2026/12/05/markets/yen-risks-us-japan-talks/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Yen risks further slide after U.S.-Japan talks as jobs data looms",
+   "date": "2026-12-05",
+   "desc": "Yen risks further slide after U.S.-Japan talks as jobs data looms"
+  },
+  {
+   "id": "1d9555184278",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/577664.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/politics/takaichi-political-funds-top-earner/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Takaichi top political funds earner among party chiefs in 2025",
+   "date": "2026-12-05",
+   "desc": "Takaichi top political funds earner among party chiefs in 2025"
+  },
+  {
+   "id": "4e63e0cbca39",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/577663.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/05/world/us-f-16-fighter-jet-down-iran/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Trump says pilot rescued after F-16 lost near Iran",
+   "date": "2026-12-05",
+   "desc": "Trump says pilot rescued after F-16 lost near Iran"
+  },
+  {
+   "id": "3d5144be51d8",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/05/cbfaaee40df4438f894d023b1314ed-4914-9623-1796436680.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ifycDxECgJ5Fh4Y26KYIMA",
+   "url": "https://e.vnexpress.net/news/news/traffic/fire-breaks-out-in-chinese-traffic-tunnel-killing-22-5152624.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Fire breaks out in Chinese traffic tunnel, killing 22",
+   "date": "2026-12-05",
+   "desc": "Fire breaks out in Chinese traffic tunnel, killing 22"
+  },
+  {
+   "id": "106d533e77f9",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/05/2aoborhf8tu8jra5dvgabluvqp-179-9541-2899-1796429329.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Gmd_jBgYRc_q6T_aA5SUXQ",
+   "url": "https://e.vnexpress.net/news/news/hcmc-eatery-collapses-in-suspected-gas-explosion-injuring-6-5152587.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "HCMC eatery collapses in suspected gas explosion, injuring 6",
+   "date": "2026-12-05",
+   "desc": "HCMC eatery collapses in suspected gas explosion, injuring 6"
+  },
   {
    "id": "86f9a208493a",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577579.JPG",
@@ -260,6 +330,46 @@
    "titulo": "Man who hid $1.5M lottery jackpot from wife for 12 years must pay her half after divorce",
    "date": "2026-12-04",
    "desc": "Man who hid $1.5M lottery jackpot from wife for 12 years must pay her half after divorce"
+  },
+  {
+   "id": "d928441a443c",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/577662.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/china-satellite-weapon-missile/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "China fired satellite weapon at missile in unprecedented space test",
+   "date": "2026-12-04",
+   "desc": "China fired satellite weapon at missile in unprecedented space test"
+  },
+  {
+   "id": "fac6cd1183c5",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/577661.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/putin-skip-trump-g20-florida/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Putin set to skip Trump-hosted G20 summit in Florida",
+   "date": "2026-12-04",
+   "desc": "Putin set to skip Trump-hosted G20 summit in Florida"
+  },
+  {
+   "id": "673b64790d5d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/577658.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/john-bolton-prison-classified/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "U.S. ex-National Security Adviser John Bolton sentenced to six months in prison",
+   "date": "2026-12-04",
+   "desc": "U.S. ex-National Security Adviser John Bolton sentenced to six months in prison"
+  },
+  {
+   "id": "5f70fdec4cbd",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/04/chinesemuaythaicoachthumb1500x-3601-3824-1796368278.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=uKDGwKpqpYkgZp22dNZpsw",
+   "url": "https://e.vnexpress.net/news/news/chinese-muay-thai-coach-faces-deportation-from-thailand-after-calling-it-dirty-and-dangerous-5152376.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Chinese Muay Thai coach faces deportation from Thailand after calling it dirty and dangerous",
+   "date": "2026-12-04",
+   "desc": "Chinese Muay Thai coach faces deportation from Thailand after calling it dirty and dangerous"
   },
   {
    "id": "f01e4721b751",
@@ -2890,116 +3000,6 @@
    "titulo": "Tarik Skubal agrees to record 9-year deal with Mets worth $450 million",
    "date": "2026-11-23",
    "desc": "Tarik Skubal agrees to record 9-year deal with Mets worth $450 million"
-  },
-  {
-   "id": "d9d685e612aa",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/12/572200.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/23/japan/society/hiroshima-bus-network-revamp/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Hiroshima joins forces with bus operators to redraw local routes",
-   "date": "2026-11-23",
-   "desc": "Hiroshima joins forces with bus operators to redraw local routes"
-  },
-  {
-   "id": "926c4dc33c29",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/23/575487.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/11/23/more-sports/verstappen-russell-las-vegas/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Max Verstappen mocks George Russell as ‘so far below my level’ after Las Vegas GP",
-   "date": "2026-11-23",
-   "desc": "Max Verstappen mocks George Russell as ‘so far below my level’ after Las Vegas GP"
-  },
-  {
-   "id": "f8866b74f9a4",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/23/575486.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/23/tech/us-alice-huang-china-spy-nvidia/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. tracked Alice Huang’s contacts with China spy agency during Nvidia affair",
-   "date": "2026-11-23",
-   "desc": "U.S. tracked Alice Huang’s contacts with China spy agency during Nvidia affair"
-  },
-  {
-   "id": "fed3abd2cb90",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/23/575479.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/11/23/tennis/alcaraz-atp-finals-title/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Carlos Alcaraz rolls past No. 1 Alexander Zverev to win first ATP Finals title",
-   "date": "2026-11-23",
-   "desc": "Carlos Alcaraz rolls past No. 1 Alexander Zverev to win first ATP Finals title"
-  },
-  {
-   "id": "0ed6bbde0069",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/23/575475.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/23/tech/defense-ai-balance-armies-industry/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Defense, AI, high tech: A delicate balance between armies and industry",
-   "date": "2026-11-23",
-   "desc": "Defense, AI, high tech: A delicate balance between armies and industry"
-  },
-  {
-   "id": "4736c70d298c",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/23/anthropic-1795404286-9870-1795404312.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=crfbsnDjAFCXKOTmlUVibw",
-   "url": "https://e.vnexpress.net/news/news/education/meet-anthropic-s-7-billionaire-founders-from-elite-universities-to-1-5-trillion-ai-empire-5147904.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Meet Anthropic's 7 billionaire founders: from elite universities to $1.5 trillion AI empire",
-   "date": "2026-11-23",
-   "desc": "Meet Anthropic's 7 billionaire founders: from elite universities to $1.5 trillion AI empire"
-  },
-  {
-   "id": "8e0a6e456556",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/23/ap26326405411369-1795403556-6754-1795403569.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=231pNmj3mcYVP0HXkCDhUg",
-   "url": "https://e.vnexpress.net/news/news/search-for-indonesia-factory-fire-missing-resumes-monday-police-remove-24-body-bags-5147891.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Search for Indonesia factory fire missing resumes Monday, police remove 24 body bags",
-   "date": "2026-11-23",
-   "desc": "Search for Indonesia factory fire missing resumes Monday, police remove 24 body bags"
-  },
-  {
-   "id": "370f3168cf33",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/23/575469.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/23/world/libya-drone-attack-russian-ship-ukraine/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Ukraine claims strikes on two Russian ships off Libya",
-   "date": "2026-11-23",
-   "desc": "Ukraine claims strikes on two Russian ships off Libya"
-  },
-  {
-   "id": "1332eab99471",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/22/574629.jpg",
-   "url": "https://www.japantimes.co.jp/commentary/2026/11/23/world/china-getting-inflation/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "China is getting inflation in all the wrong places",
-   "date": "2026-11-23",
-   "desc": "China is getting inflation in all the wrong places"
-  },
-  {
-   "id": "dc0c5755d1d3",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/22/575266.jpg",
-   "url": "https://www.japantimes.co.jp/commentary/2026/11/23/japan/japan-failed-government-communication/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "It’s no urban legend; it’s failed government communication",
-   "date": "2026-11-23",
-   "desc": "It’s no urban legend; it’s failed government communication"
-  },
-  {
-   "id": "584fcfebe773",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/16/573468.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/23/japan/society/fukushima-hydrogen-station-struggle/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Cost burden keeps Fukushima’s hydrogen dream from taking off",
-   "date": "2026-11-23",
-   "desc": "Cost burden keeps Fukushima’s hydrogen dream from taking off"
   }
  ]
 }
