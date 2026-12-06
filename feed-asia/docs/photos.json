@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T06:51:35.379Z",
+ "atualizado": "2026-12-06T16:55:28.479Z",
  "fotos": [
   {
    "id": "7db91bf2bb1b",
@@ -90,6 +90,96 @@
    "titulo": "Manchester United end winless run after protest delays kickoff",
    "date": "2026-12-06",
    "desc": "Manchester United end winless run after protest delays kickoff"
+  },
+  {
+   "id": "b8d78b887cc4",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577775.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/chuck-schumer-to-retire/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT",
+   "date": "2026-12-06",
+   "desc": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT"
+  },
+  {
+   "id": "0beb05e53bba",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577772.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/takaichi-defends-makeup-expenses/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Takaichi defends makeup expenses in political funds report",
+   "date": "2026-12-06",
+   "desc": "Takaichi defends makeup expenses in political funds report"
+  },
+  {
+   "id": "0fc345edc822",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577771.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/china-expels-japanese-fishing-boat-senkakus/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "China Coast Guard expels Japanese fishing boat from disputed waters",
+   "date": "2026-12-06",
+   "desc": "China Coast Guard expels Japanese fishing boat from disputed waters"
+  },
+  {
+   "id": "2674a534da80",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577768.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/israel-eisenkot-deadline-netanyahu-era/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era",
+   "date": "2026-12-06",
+   "desc": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era"
+  },
+  {
+   "id": "2f505955a53e",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577765.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/meloni-le-pen-ties-europe-electoral-gains/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Meloni and Le Pen seek to mend ties as Europe’s right eyes electoral gains",
+   "date": "2026-12-06",
+   "desc": "Meloni and Le Pen seek to mend ties as Europe’s right eyes electoral gains"
+  },
+  {
+   "id": "87e9b8dec70d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/576719.jpg",
+   "url": "https://www.japantimes.co.jp/environment/2026/12/06/energy/steel-carbon-capture-project/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "In Chiba, world’s first carbon capture for steel faces cost and community challenges",
+   "date": "2026-12-06",
+   "desc": "In Chiba, world’s first carbon capture for steel faces cost and community challenges"
+  },
+  {
+   "id": "fec4cf818690",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577764.JPG",
+   "url": "https://www.japantimes.co.jp/business/2026/12/06/tech/anthropic-openai-cryptography-weakness/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Anthropic and OpenAI find cryptography ‘weaknesses’ but rule out immediate threat",
+   "date": "2026-12-06",
+   "desc": "Anthropic and OpenAI find cryptography ‘weaknesses’ but rule out immediate threat"
+  },
+  {
+   "id": "2bf1ec3605f8",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577762.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/crime-legal/man-arrested-bondi-beach-attack/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Man arrested at Bondi beach as community gathers to remember attack",
+   "date": "2026-12-06",
+   "desc": "Man arrested at Bondi beach as community gathers to remember attack"
+  },
+  {
+   "id": "74ab2761f390",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/06/subzz-1796565045-1744-1796565090.webp?w=900&h=0&q=100&dpr=1&fit=crop&s=4OmHcnqBW4bp0hywtEukeA",
+   "url": "https://e.vnexpress.net/news/news/new-yorkers-march-across-brooklyn-bridge-to-honor-chinese-chef-killed-on-subway-5153041.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
+   "date": "2026-12-06",
+   "desc": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway"
   },
   {
    "id": "c6e6393cc7dd",
@@ -2910,96 +3000,6 @@
    "titulo": "For Trump, doubling down on tariffs is about power, not popularity",
    "date": "2026-11-25",
    "desc": "For Trump, doubling down on tariffs is about power, not popularity"
-  },
-  {
-   "id": "d29dbb132619",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576044.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/26/us-china-eu-tariffs-overcapacity/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. targets China, EU with new tariffs citing overcapacity",
-   "date": "2026-11-25",
-   "desc": "U.S. targets China, EU with new tariffs citing overcapacity"
-  },
-  {
-   "id": "1a223f7b5d34",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/24/575611.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/24/world/ukraine-russian-warship-libyan-coast/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Ukraine sinks Russian warship off Libyan coast as war widens",
-   "date": "2026-11-24",
-   "desc": "Ukraine sinks Russian warship off Libyan coast as war widens"
-  },
-  {
-   "id": "21fd55461be1",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/24/575608.jpg",
-   "url": "https://www.japantimes.co.jp/environment/2026/11/24/climate-change/china-150-billion-cop31-negotiations/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "China’s $150 billion COP31 sideshow upstages negotiations",
-   "date": "2026-11-24",
-   "desc": "China’s $150 billion COP31 sideshow upstages negotiations"
-  },
-  {
-   "id": "c8457eaedd60",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/24/575613.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/24/world/politics/burnham-eu-uk-referendum/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Burnham says ‘unthinkable’ to join EU without U.K. referendum",
-   "date": "2026-11-24",
-   "desc": "Burnham says ‘unthinkable’ to join EU without U.K. referendum"
-  },
-  {
-   "id": "3cb7e021f32d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/24/575683.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/11/24/more-sports/commanders-bengals-mnf/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Commanders rally past Bengals with last-minute drive",
-   "date": "2026-11-24",
-   "desc": "Commanders rally past Bengals with last-minute drive"
-  },
-  {
-   "id": "4c8c52bc30d5",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/24/575643.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/24/asia-pacific/south-korea-jets-russia-warplanes/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "South Korea scrambles jets as Russian warplanes enter air zone",
-   "date": "2026-11-24",
-   "desc": "South Korea scrambles jets as Russian warplanes enter air zone"
-  },
-  {
-   "id": "a0efe2f1e8d1",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/24/575644.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/24/asia-pacific/politics/north-korea-swiss-diplomatic-office/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "North Korea threatens to close Swiss diplomatic office",
-   "date": "2026-11-24",
-   "desc": "North Korea threatens to close Swiss diplomatic office"
-  },
-  {
-   "id": "ec620d864af2",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/24/575653.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/24/markets/japan-stocks-surge-bonds/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japanese bonds rally across curve as domestic stocks surge",
-   "date": "2026-11-24",
-   "desc": "Japanese bonds rally across curve as domestic stocks surge"
-  },
-  {
-   "id": "e3d49dae7381",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/24/575646.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/24/asia-pacific/politics/sheikh-hasina-bangladesh-dec-16/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Ousted Sheikh Hasina seeks return to Bangladesh, where she faces death sentence",
-   "date": "2026-11-24",
-   "desc": "Ousted Sheikh Hasina seeks return to Bangladesh, where she faces death sentence"
   }
  ]
 }
