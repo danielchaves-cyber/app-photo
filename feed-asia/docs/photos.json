@@ -1,6 +1,96 @@
 {
- "atualizado": "2026-12-05T22:39:02.755Z",
+ "atualizado": "2026-12-06T06:51:35.379Z",
  "fotos": [
+  {
+   "id": "7db91bf2bb1b",
+   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/06/12055fb1-b4b5-4e17-8b29-356d712b3f3c_0dfd34e0.jpg?itok=ZE-A59AP&v=1796523392",
+   "url": "https://www.scmp.com/news/people-culture/china-personalities/article/3376997/mountain-children-need-teachers-ex-china-programmer-praised-teaching-rural-village",
+   "flag": "🇨🇳",
+   "src": "Alice Yan · SCMP (Xinhua)",
+   "titulo": "‘Mountain children need teachers’: ex-China programmer praised for teaching in rural village",
+   "date": "2026-12-06",
+   "desc": "‘Mountain children need teachers’: ex-China programmer praised for teaching in rural village"
+  },
+  {
+   "id": "40a3137ad26b",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577498.jpg",
+   "url": "https://www.japantimes.co.jp/community/2026/12/06/pannacotta-adopt-cat/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Pannacotta may be a bit cautious, but she’s ready to warm up to the right person",
+   "date": "2026-12-06",
+   "desc": "Pannacotta may be a bit cautious, but she’s ready to warm up to the right person"
+  },
+  {
+   "id": "2597c3b4ec7c",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577719.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/06/economy/food-price-hikes-tax-cut/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "LDP official brushes off food price hikes before tax cut",
+   "date": "2026-12-06",
+   "desc": "LDP official brushes off food price hikes before tax cut"
+  },
+  {
+   "id": "b8b82630af46",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577716.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/duty-free-sales-data/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan to use duty-free sales data for rural tourism",
+   "date": "2026-12-06",
+   "desc": "Japan to use duty-free sales data for rural tourism"
+  },
+  {
+   "id": "9ee69e420e0b",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577713.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/politics/motegi-first-ever-visit-tonga/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan’s foreign minister makes first-ever visit to Tonga",
+   "date": "2026-12-06",
+   "desc": "Japan’s foreign minister makes first-ever visit to Tonga"
+  },
+  {
+   "id": "82103a89873a",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577700.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/06/companies/honda-shikama-president/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Honda to promote 49-year-old Mahito Shikama to president",
+   "date": "2026-12-06",
+   "desc": "Honda to promote 49-year-old Mahito Shikama to president"
+  },
+  {
+   "id": "319e1b9269fa",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577696.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/politics/15-million-income-foreign-biz-managers/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan to set ¥15 million income requirement for ‘Highly Skilled Professional’ visa",
+   "date": "2026-12-06",
+   "desc": "Japan to set ¥15 million income requirement for ‘Highly Skilled Professional’ visa"
+  },
+  {
+   "id": "cadf60e8acdf",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577695.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/data-breaches-outsourced-services/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Data breaches via outsourced services surge in Japan",
+   "date": "2026-12-06",
+   "desc": "Data breaches via outsourced services surge in Japan"
+  },
+  {
+   "id": "dda62877cd1b",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577693.JPG",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/06/soccer/manchester-united-end-winless-run/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Manchester United end winless run after protest delays kickoff",
+   "date": "2026-12-06",
+   "desc": "Manchester United end winless run after protest delays kickoff"
+  },
   {
    "id": "c6e6393cc7dd",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577644.jpg",
@@ -2910,96 +3000,6 @@
    "titulo": "Ousted Sheikh Hasina seeks return to Bangladesh, where she faces death sentence",
    "date": "2026-11-24",
    "desc": "Ousted Sheikh Hasina seeks return to Bangladesh, where she faces death sentence"
-  },
-  {
-   "id": "b189b5af471d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/24/575647.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/24/japan/politics/japan-takaichi-china-arrival-faulty-stairs/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Faulty boarding stairs likely caused gap for Takaichi in China",
-   "date": "2026-11-24",
-   "desc": "Faulty boarding stairs likely caused gap for Takaichi in China"
-  },
-  {
-   "id": "7f0e63bc0271",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/24/575645.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/24/asia-pacific/crime-legal/indonesia-ex-police-chief-treason/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Indonesia charges ex-police chief with treason aimed at undermining president, official says",
-   "date": "2026-11-24",
-   "desc": "Indonesia charges ex-police chief with treason aimed at undermining president, official says"
-  },
-  {
-   "id": "a5c1650321b6",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/24/575633.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/24/japan/society/russia-reporter-second-meeting/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan holds second consular meeting with reporter detained by Russia",
-   "date": "2026-11-24",
-   "desc": "Japan holds second consular meeting with reporter detained by Russia"
-  },
-  {
-   "id": "e18f9c6200c3",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/24/1-1795488791-8783-1795488796.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=xztitlB-T9CCVu8HEaRjSw",
-   "url": "https://e.vnexpress.net/news/news/hanoi-eatery-explosion-kills-three-injures-six-5148312.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Hanoi eatery explosion kills three, injures six",
-   "date": "2026-11-24",
-   "desc": "Hanoi eatery explosion kills three, injures six"
-  },
-  {
-   "id": "900d645abecc",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/23/thumb-1795426561.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=00sQXwoS_n9TJxL1BgSC1A",
-   "url": "https://e.vnexpress.net/infographics/education/how-well-prepared-are-fresh-graduates-for-the-workplace-5145635.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "How well-prepared are fresh graduates for the workplace?",
-   "date": "2026-11-24",
-   "desc": "How well-prepared are fresh graduates for the workplace?"
-  },
-  {
-   "id": "7c03239b644a",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/24/575748.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/24/japan/politics/japan-pm-takaichi-icc-akane/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Takaichi moves up ICC financial support in first meeting with court chief since U.S. sanctions",
-   "date": "2026-11-24",
-   "desc": "Takaichi moves up ICC financial support in first meeting with court chief since U.S. sanctions"
-  },
-  {
-   "id": "7010f5e10d40",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/24/575428.jpg",
-   "url": "https://www.japantimes.co.jp/commentary/2026/11/24/world/myanmar-genocide-ruling-matters/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Why this genocide ruling matters way beyond Myanmar",
-   "date": "2026-11-24",
-   "desc": "Why this genocide ruling matters way beyond Myanmar"
-  },
-  {
-   "id": "1e75499bf1d5",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/24/575750.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/24/companies/fujitsu-chips/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan’s Fujitsu woos demand for alternatives to U.S. and China chips",
-   "date": "2026-11-24",
-   "desc": "Japan’s Fujitsu woos demand for alternatives to U.S. and China chips"
-  },
-  {
-   "id": "166b83a8a676",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/24/575736.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/24/japan/japan-student-loan-petition/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Over 20,000 sign petition for lowering student loan interest rates in Japan",
-   "date": "2026-11-24",
-   "desc": "Over 20,000 sign petition for lowering student loan interest rates in Japan"
   }
  ]
 }
