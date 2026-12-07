@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T01:48:13.446Z",
+ "atualizado": "2026-12-07T14:55:49.082Z",
  "fotos": [
   {
    "id": "6edd5d9baa3c",
@@ -80,6 +80,166 @@
    "titulo": "AirAsia to add carbon surcharge to international fares, double for flatbed seats",
    "date": "2026-12-07",
    "desc": "AirAsia to add carbon surcharge to international fares, double for flatbed seats"
+  },
+  {
+   "id": "5334a0d6cfa7",
+   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/07/237d2a2e-d4ba-41da-9052-00ea48af26fd_b404ec85.jpg?itok=AR9xQpdK&v=1796632377",
+   "url": "https://www.scmp.com/business/china-business/article/3377124/china-property-stocks-rally-politburo-pledge-stabilise-housing-market",
+   "flag": "🇨🇳",
+   "src": "Peggy Ye · SCMP (Xinhua)",
+   "titulo": "China property stocks rally on Politburo pledge to stabilise housing market",
+   "date": "2026-12-07",
+   "desc": "China property stocks rally on Politburo pledge to stabilise housing market"
+  },
+  {
+   "id": "02653f17093a",
+   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/07/73dae1e8-28d6-4ccd-9753-cc7acc0e5dfd_bd055629.jpg?itok=-yoMJx6W&v=1796624897",
+   "url": "https://www.scmp.com/economy/china-economy/article/3377096/politburo-vows-secure-jobs-stabilise-economy-amid-domestic-global-uncertainty",
+   "flag": "🇨🇳",
+   "src": "Sylvia Ma · SCMP (Xinhua)",
+   "titulo": "China’s Politburo vows to secure jobs, stabilise economy ahead of 21st party congress",
+   "date": "2026-12-07",
+   "desc": "China’s Politburo vows to secure jobs, stabilise economy ahead of 21st party congress"
+  },
+  {
+   "id": "c1d98ebde3b9",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577988.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/world/us-chinese-critical-minerals-waiver/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "U.S. to allow Chinese critical minerals despite Trump ban",
+   "date": "2026-12-07",
+   "desc": "U.S. to allow Chinese critical minerals despite Trump ban"
+  },
+  {
+   "id": "1eb107502cde",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577986.JPG",
+   "url": "https://www.japantimes.co.jp/business/2026/12/07/markets/tech-stocks-wall-street-23hour/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Tech stocks dominate trading as Wall Street’s 23-hour day begins",
+   "date": "2026-12-07",
+   "desc": "Tech stocks dominate trading as Wall Street’s 23-hour day begins"
+  },
+  {
+   "id": "981cdd80bccc",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577355.jpg",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/07/japan/japan-indo-pacific-order/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan must help rebuild the Indo-Pacific order",
+   "date": "2026-12-07",
+   "desc": "Japan must help rebuild the Indo-Pacific order"
+  },
+  {
+   "id": "506f9e932f87",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577987.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/japan-school-curricula-revamp/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan to revamp school curricula in response to AI, evolving labor market",
+   "date": "2026-12-07",
+   "desc": "Japan to revamp school curricula in response to AI, evolving labor market"
+  },
+  {
+   "id": "135fdff26a6f",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577912.jpg",
+   "url": "https://www.japantimes.co.jp/environment/2026/12/07/climate-change/smoke-brazilian-amazon-burns/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "‘It’s unbearable’: Choking on smoke as the Brazilian Amazon burns",
+   "date": "2026-12-07",
+   "desc": "‘It’s unbearable’: Choking on smoke as the Brazilian Amazon burns"
+  },
+  {
+   "id": "cdab179426d1",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577969.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/social-media-panel-outline/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan plans age checks for social media use, rather than blanket ban for children",
+   "date": "2026-12-07",
+   "desc": "Japan plans age checks for social media use, rather than blanket ban for children"
+  },
+  {
+   "id": "f724ac2cf2aa",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577979.JPG",
+   "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/lg-energy-resumes-battery-output/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "LG Energy resumes some battery output after cyberattack",
+   "date": "2026-12-07",
+   "desc": "LG Energy resumes some battery output after cyberattack"
+  },
+  {
+   "id": "6ec994a8e76f",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577970.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/ntt-data-overseas-data-center-financing/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "NTT eyes partners to chase 3-gigawatt data center growth target",
+   "date": "2026-12-07",
+   "desc": "NTT eyes partners to chase 3-gigawatt data center growth target"
+  },
+  {
+   "id": "631a2b28db96",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/07/lamto-1796642066-4866-1796642152.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=peNSL3K508N3eYxwwwZxWQ",
+   "url": "https://e.vnexpress.net/news/news/politics/vietnam-s-party-general-secretary-and-president-to-lam-to-attend-g20-summit-in-us-5153438.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnam's Party General Secretary and President To Lam to attend G20 Summit in US",
+   "date": "2026-12-07",
+   "desc": "Vietnam's Party General Secretary and President To Lam to attend G20 Summit in US"
+  },
+  {
+   "id": "d88a6cc91202",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/07/ninhbinhairportthumb1500x900-1-3886-2896-1796628827.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=7uwFkNDS80miAcAPneVE3A",
+   "url": "https://e.vnexpress.net/news/news/traffic/vietnamese-unesco-tourism-hotspot-lays-groundwork-for-international-airport-5153310.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnamese UNESCO tourism hotspot lays groundwork for international airport",
+   "date": "2026-12-07",
+   "desc": "Vietnamese UNESCO tourism hotspot lays groundwork for international airport"
+  },
+  {
+   "id": "1728cf5db8b2",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/07/to-duy-quang-jpeg-1796630349-6153-1796630481.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=NsIUxQ_ATfXDmSaNOEMOaQ",
+   "url": "https://e.vnexpress.net/news/news/traffic/hanoi-plans-to-restrict-private-vehicle-registrations-to-foster-use-of-public-transport-5153336.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Hanoi plans to restrict private vehicle registrations to foster use of public transport",
+   "date": "2026-12-07",
+   "desc": "Hanoi plans to restrict private vehicle registrations to foster use of public transport"
+  },
+  {
+   "id": "f0cbbb9ddf58",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/07/videocapture-1796615771-1244-1796615949.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=YQNpUwj1xZQRLiMlepYG9A",
+   "url": "https://e.vnexpress.net/news/news/south-korean-minister-nominee-apologizes-for-singapore-racist-remarks-5153192.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "South Korean minister nominee apologizes for Singapore racist remarks",
+   "date": "2026-12-07",
+   "desc": "South Korean minister nominee apologizes for Singapore racist remarks"
+  },
+  {
+   "id": "6e0a236396d2",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/07/sharkthuylifesentencethumb1500-5488-4572-1796617549.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=solBwTPUlOoIOmWrAEx6KQ",
+   "url": "https://e.vnexpress.net/news/news/crime/apax-leaders-english-school-boss-faces-life-in-prison-as-10-000-investors-recover-just-0-02-of-324m-scammed-5153233.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Apax Leaders English school boss faces life in prison as 10,000 investors recover just 0.02% of $324M scammed",
+   "date": "2026-12-07",
+   "desc": "Apax Leaders English school boss faces life in prison as 10,000 investors recover just 0.02% of $324M scammed"
+  },
+  {
+   "id": "3714fb348a59",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/huy-1796547894.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=FFJ2neJL3cX-QlIA-0rBaA",
+   "url": "https://e.vnexpress.net/photo/news/public-get-chance-to-pilot-mig-21-fighter-jet-at-vietnam-defense-expo-5153141.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Public get chance to pilot MiG-21 fighter jet at Vietnam defense expo",
+   "date": "2026-12-07",
+   "desc": "Public get chance to pilot MiG-21 fighter jet at Vietnam defense expo"
   },
   {
    "id": "7db91bf2bb1b",
@@ -2840,166 +3000,6 @@
    "titulo": "Saigon Notre-Dame Cathedral dazzles ahead of Christmas with 1,000-km LED display",
    "date": "2026-11-25",
    "desc": "Saigon Notre-Dame Cathedral dazzles ahead of Christmas with 1,000-km LED display"
-  },
-  {
-   "id": "aac73de5fa83",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/25/ap26329031074487-1795575133-8838-1795575171.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=KCAVJZiwaY9VtYnwkBaeEA",
-   "url": "https://e.vnexpress.net/news/news/china-rocket-blasts-off-on-shenzhou-24-mission-5148611.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "China rocket blasts off on Shenzhou-24 mission",
-   "date": "2026-11-25",
-   "desc": "China rocket blasts off on Shenzhou-24 mission"
-  },
-  {
-   "id": "ebb3c41be99a",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/576009.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/25/japan/politics/japan-defense-spending-focus/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Fight over defense spending in Japan enters final showdown",
-   "date": "2026-11-25",
-   "desc": "Fight over defense spending in Japan enters final showdown"
-  },
-  {
-   "id": "c5a7c3a1f4ac",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/576013.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/25/companies/mizuho-avendus-hire-private-bankers/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Mizuho’s Avendus to hire 75 private bankers over four years",
-   "date": "2026-11-25",
-   "desc": "Mizuho’s Avendus to hire 75 private bankers over four years"
-  },
-  {
-   "id": "8f9b4f16157e",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/575992.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/25/japan/tuna-paint-ships-speed/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Paint inspired by tuna’s slimy skin expected to speed up ships",
-   "date": "2026-11-25",
-   "desc": "Paint inspired by tuna’s slimy skin expected to speed up ships"
-  },
-  {
-   "id": "9e01ef1e4c88",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/575973.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/25/world/science-health/ebola-violence-women-congo-unicef/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Ebola tied to rising violence against women and girls in Congo, UNICEF says",
-   "date": "2026-11-25",
-   "desc": "Ebola tied to rising violence against women and girls in Congo, UNICEF says"
-  },
-  {
-   "id": "e525c133602d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/575983.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/25/japan/keio-personal-data-leakage/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Personal information of over 11 million possibly leaked in September Keio hack",
-   "date": "2026-11-25",
-   "desc": "Personal information of over 11 million possibly leaked in September Keio hack"
-  },
-  {
-   "id": "28fa4f3d568f",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/575976.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/11/25/sumo/onosato-dai-yokozuna/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Is Onosato on track to become a dai-yokozuna ?",
-   "date": "2026-11-25",
-   "desc": "Is Onosato on track to become a dai-yokozuna ?"
-  },
-  {
-   "id": "2e19ea84c940",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/575913.jpg",
-   "url": "https://www.japantimes.co.jp/life/2026/11/25/travel/shuri-castle-reopening-okinawa-travel-fire/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Shuri Castle’s main hall reopens after historical restoration",
-   "date": "2026-11-25",
-   "desc": "Shuri Castle’s main hall reopens after historical restoration"
-  },
-  {
-   "id": "8fcc95ca6041",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/575936.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/25/japan/japan-revamps-school-budget-lessons/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Finance Ministry revamps its budget lessons to schools amid fiscal shift",
-   "date": "2026-11-25",
-   "desc": "Finance Ministry revamps its budget lessons to schools amid fiscal shift"
-  },
-  {
-   "id": "b8308b997b8b",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/25/a803f428c11b65-a624-d8b46642f9-6885-6875-1795586535.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=pRb8z0EW91ru8ynsE7t8cw",
-   "url": "https://e.vnexpress.net/news/news/traffic/north-south-high-speed-railway-construction-targeted-for-late-2028-5148705.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "North-South high-speed railway construction targeted for late 2028",
-   "date": "2026-11-25",
-   "desc": "North-South high-speed railway construction targeted for late 2028"
-  },
-  {
-   "id": "48c0367b82d7",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/25/pexelsmikhailnilov8943274-1795-1461-8883-1795594766.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=2dJyX7fwgerz02yjCeNmRw",
-   "url": "https://e.vnexpress.net/news/news/crime/man-fined-15-for-attacking-hospital-workers-amid-cpr-in-thailand-5148758.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Man fined $15 for attacking hospital workers amid CPR in Thailand",
-   "date": "2026-11-25",
-   "desc": "Man fined $15 for attacking hospital workers amid CPR in Thailand"
-  },
-  {
-   "id": "6c999b32dffc",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/25/samutprakantaxfugitivethumb147-1854-5307-1795592570.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=-nUKrXtLrZ6xUC3ui8okpg",
-   "url": "https://e.vnexpress.net/news/news/crime/thailand-catches-chinese-man-wanted-for-nearly-1m-tax-refund-fraud-5148750.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Thailand catches Chinese man wanted for nearly $1M tax refund fraud",
-   "date": "2026-11-25",
-   "desc": "Thailand catches Chinese man wanted for nearly $1M tax refund fraud"
-  },
-  {
-   "id": "73626d707244",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/576036.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/25/japan/new-language-test-foreign-workers/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan mulls new Japanese-language test for foreign workers",
-   "date": "2026-11-25",
-   "desc": "Japan mulls new Japanese-language test for foreign workers"
-  },
-  {
-   "id": "ca82341adb15",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/576035.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/25/japan/ai-nation-aim/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan to declare aim to become AI nation after U.S. and China",
-   "date": "2026-11-25",
-   "desc": "Japan to declare aim to become AI nation after U.S. and China"
-  },
-  {
-   "id": "e58bace026a9",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/576032.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/25/japan/kenta-izumi-political-system/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Ex-CDP chief Izumi proposes two-bloc political system in Japan",
-   "date": "2026-11-25",
-   "desc": "Ex-CDP chief Izumi proposes two-bloc political system in Japan"
-  },
-  {
-   "id": "7799fa2c8821",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/576030.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/25/economy/boj-inflation-indicator-hike/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "BOJ’s faster inflation indicator backs case for another hike",
-   "date": "2026-11-25",
-   "desc": "BOJ’s faster inflation indicator backs case for another hike"
   }
  ]
 }
