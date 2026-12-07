@@ -1,6 +1,86 @@
 {
- "atualizado": "2026-12-06T16:55:28.479Z",
+ "atualizado": "2026-12-07T01:48:13.446Z",
  "fotos": [
+  {
+   "id": "6edd5d9baa3c",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577816.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/patriot-production-us-japan/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "U.S. frustrates Japanese push to expand Patriot missile production",
+   "date": "2026-12-07",
+   "desc": "U.S. frustrates Japanese push to expand Patriot missile production"
+  },
+  {
+   "id": "202cb9a2f6df",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577800.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/hiroshima-atomic-bomb-dome-world-heritage-listing-30-years/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Hiroshima marks 30th anniversary of A-Bomb Dome’s UNESCO listing",
+   "date": "2026-12-07",
+   "desc": "Hiroshima marks 30th anniversary of A-Bomb Dome’s UNESCO listing"
+  },
+  {
+   "id": "7b312e5120e7",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577798.JPG",
+   "url": "https://www.japantimes.co.jp/business/2026/12/07/markets/round-the-clock-trading/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Round-the-clock trading looms, bringing headaches and opportunities",
+   "date": "2026-12-07",
+   "desc": "Round-the-clock trading looms, bringing headaches and opportunities"
+  },
+  {
+   "id": "e44418f0b830",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577796.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/world/politics/israeli-military-hamas-chief-gaza/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Israeli military kills chief of Hamas’ armed wing in Gaza strike",
+   "date": "2026-12-07",
+   "desc": "Israeli military kills chief of Hamas’ armed wing in Gaza strike"
+  },
+  {
+   "id": "6255f89a228d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577830.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/bluefin-tuna-quota-hike/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan secures 25% hike in larger Pacific bluefin tuna quota",
+   "date": "2026-12-07",
+   "desc": "Japan secures 25% hike in larger Pacific bluefin tuna quota"
+  },
+  {
+   "id": "61abff354f81",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577799.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/world/politics/brazil-court-jair-bolsonaro-sentence/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Brazil top court clears way to reduce Jair Bolsonaro’s sentence",
+   "date": "2026-12-07",
+   "desc": "Brazil top court clears way to reduce Jair Bolsonaro’s sentence"
+  },
+  {
+   "id": "b17791a88fc5",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577802.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/crime-legal/christel-takigawa-car-accident/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "TV announcer Christel Takigawa, wife of Shinjiro Koizumi, involved in traffic accident",
+   "date": "2026-12-07",
+   "desc": "TV announcer Christel Takigawa, wife of Shinjiro Koizumi, involved in traffic accident"
+  },
+  {
+   "id": "bc8eef47053c",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/04/airasiacarbonsurchargethumb150-9140-6176-1796377419.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=daupBrltrw5C0CVXPZhHeA",
+   "url": "https://e.vnexpress.net/news/news/traffic/airasia-to-add-carbon-surcharge-to-international-fares-double-for-flatbed-seats-5152479.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "AirAsia to add carbon surcharge to international fares, double for flatbed seats",
+   "date": "2026-12-07",
+   "desc": "AirAsia to add carbon surcharge to international fares, double for flatbed seats"
+  },
   {
    "id": "7db91bf2bb1b",
    "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/06/12055fb1-b4b5-4e17-8b29-356d712b3f3c_0dfd34e0.jpg?itok=ZE-A59AP&v=1796523392",
@@ -180,6 +260,16 @@
    "titulo": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
    "date": "2026-12-06",
    "desc": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway"
+  },
+  {
+   "id": "e7eeaee63368",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577820.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/world/mi6-russia-disinformation-europe/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "MI6 head warns Russia plans to ramp up disinformation in Europe",
+   "date": "2026-12-06",
+   "desc": "MI6 head warns Russia plans to ramp up disinformation in Europe"
   },
   {
    "id": "c6e6393cc7dd",
@@ -2910,96 +3000,6 @@
    "titulo": "BOJ’s faster inflation indicator backs case for another hike",
    "date": "2026-11-25",
    "desc": "BOJ’s faster inflation indicator backs case for another hike"
-  },
-  {
-   "id": "ecdc48ad85b8",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/576029.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/25/companies/stabucks-banks-sale/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Starbucks is said to engage banks for sale of Japan business",
-   "date": "2026-11-25",
-   "desc": "Starbucks is said to engage banks for sale of Japan business"
-  },
-  {
-   "id": "45055f540b2b",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/576015.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/25/gpif-portfolio-review-progress/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "GPIF agenda may signal portfolio review progress, JPMorgan says",
-   "date": "2026-11-25",
-   "desc": "GPIF agenda may signal portfolio review progress, JPMorgan says"
-  },
-  {
-   "id": "1b130ac230fd",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/25/dji-1795608987-7032-1795609135.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=qkV12Vii3YV1Y3jVgeHgLA",
-   "url": "https://e.vnexpress.net/news/news/traffic/developer-seeks-to-extend-long-thanh-international-airport-s-completion-deadline-to-2027-or-2028-5148883.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Developer seeks to extend Long Thanh International Airport’s completion deadline to 2027 or 2028",
-   "date": "2026-11-25",
-   "desc": "Developer seeks to extend Long Thanh International Airport’s completion deadline to 2027 or 2028"
-  },
-  {
-   "id": "2ee1e1a16d4a",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/25/australianwomangunscautreothum-9978-6026-1795598358.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=J9ESlJjHvga12x7UR4GwsQ",
-   "url": "https://e.vnexpress.net/news/news/crime/australian-traveler-enters-vietnam-with-three-handguns-17-bullets-hidden-in-suitcase-5148816.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Australian traveler enters Vietnam with three handguns, 17 bullets hidden in suitcase",
-   "date": "2026-11-25",
-   "desc": "Australian traveler enters Vietnam with three handguns, 17 bullets hidden in suitcase"
-  },
-  {
-   "id": "57b7de250e4a",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/25/233a0142-1795571886-2065-1795571898.webp?w=900&h=0&q=100&dpr=1&fit=crop&s=2viCUATh4Fsy2omsY5MbMA",
-   "url": "https://e.vnexpress.net/news/news/hcmc-aims-to-rank-among-world-s-100-most-livable-cities-by-2030-5148169.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "HCMC aims to rank among world's 100 most livable cities by 2030",
-   "date": "2026-11-25",
-   "desc": "HCMC aims to rank among world's 100 most livable cities by 2030"
-  },
-  {
-   "id": "d67780aed7a0",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/576034.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/25/japan/judge-casino-gambling/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japanese judge dismissed over online casino gambling",
-   "date": "2026-11-25",
-   "desc": "Japanese judge dismissed over online casino gambling"
-  },
-  {
-   "id": "a65ef018fb98",
-   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/26/062083f6-4d79-459a-ba1a-38aef26e2b0e_86faecf4.jpg?itok=DCWGcIc2&v=1795636350",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3375815/colombia-quiet-china-says-lawmakers-taiwan-trip-crossed-its-first-red-line",
-   "flag": "🇨🇳",
-   "src": "Igor Patrick · SCMP (Xinhua)",
-   "titulo": "Colombia quiet as China says lawmakers’ Taiwan trip crossed its ‘first red line’",
-   "date": "2026-11-25",
-   "desc": "Colombia quiet as China says lawmakers’ Taiwan trip crossed its ‘first red line’"
-  },
-  {
-   "id": "7b4c4a84d4df",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576055.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/11/26/more-sports/steelers-cut-aaron-rodgers/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Steelers cut Aaron Rodgers after star QB blasts head coach in explosive interview",
-   "date": "2026-11-25",
-   "desc": "Steelers cut Aaron Rodgers after star QB blasts head coach in explosive interview"
-  },
-  {
-   "id": "0ddd6584b287",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576054.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/26/world/politics/trump-tariffs-power-popularity/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "For Trump, doubling down on tariffs is about power, not popularity",
-   "date": "2026-11-25",
-   "desc": "For Trump, doubling down on tariffs is about power, not popularity"
   }
  ]
 }
