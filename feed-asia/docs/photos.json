@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T04:53:21.197Z",
+ "atualizado": "2026-12-08T20:09:27.286Z",
  "fotos": [
   {
    "id": "333b4effc9db",
@@ -140,6 +140,136 @@
    "titulo": "AI reshapes hiring standards for a new generation of graduates",
    "date": "2026-12-08",
    "desc": "AI reshapes hiring standards for a new generation of graduates"
+  },
+  {
+   "id": "87147dd2f846",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578223.jpg",
+   "url": "https://www.japantimes.co.jp/culture/2026/12/08/entertainment-news/vivant-film-opening-weekend/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "‘Vivant’ sets Japanese box-office records with blockbuster opening",
+   "date": "2026-12-08",
+   "desc": "‘Vivant’ sets Japanese box-office records with blockbuster opening"
+  },
+  {
+   "id": "ed5a43d6ec73",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578222.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/08/asia-pacific/china-iran-sanctioned-machinery/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Chinese experts installed machinery at Iranian factory run by U.S.-sanctioned aerospace firm, sources say",
+   "date": "2026-12-08",
+   "desc": "Chinese experts installed machinery at Iranian factory run by U.S.-sanctioned aerospace firm, sources say"
+  },
+  {
+   "id": "1903822b6ea3",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578221.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/afd-eastern-state-win/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "German far right takes power in eastern state for first time",
+   "date": "2026-12-08",
+   "desc": "German far right takes power in eastern state for first time"
+  },
+  {
+   "id": "4f6ccafe0ea9",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578211.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/08/business-failures-up-november/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan business failures up 14.6% in November",
+   "date": "2026-12-08",
+   "desc": "Japan business failures up 14.6% in November"
+  },
+  {
+   "id": "070cd59dbf6f",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578210.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/crime-legal/miyagi-man-fresh-arrest-warrant/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Man served fresh warrant for dumping girl’s body in Miyagi Prefecture",
+   "date": "2026-12-08",
+   "desc": "Man served fresh warrant for dumping girl’s body in Miyagi Prefecture"
+  },
+  {
+   "id": "5a8e89d0e766",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578198.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/crime-legal/sdf-death-private-training/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "GSDF member dies covered in wounds after ‘private training,’ report says",
+   "date": "2026-12-08",
+   "desc": "GSDF member dies covered in wounds after ‘private training,’ report says"
+  },
+  {
+   "id": "c6fb2a72eaf5",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/577991.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Trump threatens troops and Ukraine aid cuts if government shuts down",
+   "date": "2026-12-08",
+   "desc": "Trump threatens troops and Ukraine aid cuts if government shuts down"
+  },
+  {
+   "id": "67c00706e36d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578194.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/mounjaro-prescription-foreigners/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan investigates increasing Mounjaro prescriptions for foreign tourists",
+   "date": "2026-12-08",
+   "desc": "Japan investigates increasing Mounjaro prescriptions for foreign tourists"
+  },
+  {
+   "id": "d2739a15a920",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/HUY-5058-copy-1796713747.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ASm97gStqvAq7KPaznOm-w",
+   "url": "https://e.vnexpress.net/photo/news/vietnamese-folk-hero-rides-iron-horse-at-defense-expo-rehearsal-5153826.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnamese folk hero rides iron horse at defense expo rehearsal",
+   "date": "2026-12-08",
+   "desc": "Vietnamese folk hero rides iron horse at defense expo rehearsal"
+  },
+  {
+   "id": "77b26624dd99",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/08/chinesescamringtrialthumb1386x-9848-1771-1796734992.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=401h-0pdglRkHAVhK2-w5g",
+   "url": "https://e.vnexpress.net/news/news/crime/31-chinese-nationals-go-on-trial-in-vietnam-for-posing-as-women-online-to-scam-japanese-men-seeking-love-5153895.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "31 Chinese nationals go on trial in Vietnam for posing as women online to scam Japanese men seeking love",
+   "date": "2026-12-08",
+   "desc": "31 Chinese nationals go on trial in Vietnam for posing as women online to scam Japanese men seeking love"
+  },
+  {
+   "id": "22e739cde435",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/07/to-duy-quang-jpeg-1796616866-2905-1796616889.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Z5G2f4KB_RuINgMaC0lNjA",
+   "url": "https://e.vnexpress.net/news/news/education/vietnamese-physicist-returns-home-from-us-under-hanoi-talent-program-5153202.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnamese physicist returns home from US under Hanoi talent program",
+   "date": "2026-12-08",
+   "desc": "Vietnamese physicist returns home from US under Hanoi talent program"
+  },
+  {
+   "id": "0671da463cab",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/08/1791887575692d86a3c64c99905c64-2935-7410-1796704232.webp?w=900&h=0&q=100&dpr=1&fit=crop&s=vvaohHcD0BIKez72YK1tjw",
+   "url": "https://e.vnexpress.net/news/news/ho-chi-minh-city-to-host-asean-learning-cities-conference-5153670.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Ho Chi Minh City to host ASEAN learning cities conference",
+   "date": "2026-12-08",
+   "desc": "Ho Chi Minh City to host ASEAN learning cities conference"
+  },
+  {
+   "id": "8424fc7725df",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/08/xebuyt-1796704765-2712-1796704907.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=5vw3bAaaHnlTqXuJny9opw",
+   "url": "https://e.vnexpress.net/news/news/japan-s-first-female-pm-takaichi-named-world-s-most-powerful-woman-5153679.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Japan's first female PM Takaichi named world's most powerful woman",
+   "date": "2026-12-08",
+   "desc": "Japan's first female PM Takaichi named world's most powerful woman"
   },
   {
    "id": "6edd5d9baa3c",
@@ -2870,136 +3000,6 @@
    "titulo": "North Korea’s Kim makes rare show of progress with nuclear program",
    "date": "2026-11-26",
    "desc": "North Korea’s Kim makes rare show of progress with nuclear program"
-  },
-  {
-   "id": "60c78b52cbc9",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576178.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/11/26/soccer/pep-guardiola-italy-break/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Pep Guardiola says next coaching job will be with national team",
-   "date": "2026-11-26",
-   "desc": "Pep Guardiola says next coaching job will be with national team"
-  },
-  {
-   "id": "75bcc8f5d33d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576153.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/26/asia-pacific/politics/myanmar-comply-genocide-ruling/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Myanmar won’t comply with ‘inappropriate’ parts of genocide ruling, leader says",
-   "date": "2026-11-26",
-   "desc": "Myanmar won’t comply with ‘inappropriate’ parts of genocide ruling, leader says"
-  },
-  {
-   "id": "34bb078417be",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576158.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/26/economy/japan-protests-trump-new-tariff/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan protests new U.S. tariff rate and allegation of excess capacity",
-   "date": "2026-11-26",
-   "desc": "Japan protests new U.S. tariff rate and allegation of excess capacity"
-  },
-  {
-   "id": "9fee7996fc15",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/11/26/wm1-huy-6463_1795661204-1795661503-1795661539.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=zgECkutxaENQ13iNeXqW9g",
-   "url": "https://e.vnexpress.net/photo/news/600-bare-chested-commandos-helicopters-and-drones-rehearse-for-vietnams-defense-expo-5149157.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "600 bare-chested commandos, helicopters and drones rehearse for Vietnam's defense expo",
-   "date": "2026-11-26",
-   "desc": "600 bare-chested commandos, helicopters and drones rehearse for Vietnam's defense expo"
-  },
-  {
-   "id": "3685d553656a",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/23/japanfarmworkersthumb1500x900-7190-3477-1795418156.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=BIsywBQDMUwMb0V59RiZsA",
-   "url": "https://e.vnexpress.net/news/news/japan-looks-to-bangladesh-nepal-for-farmhands-as-vietnamese-recruiters-struggle-to-fill-jobs-5148042.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Japan looks to Bangladesh, Nepal for farmhands as Vietnamese recruiters struggle to fill jobs",
-   "date": "2026-11-26",
-   "desc": "Japan looks to Bangladesh, Nepal for farmhands as Vietnamese recruiters struggle to fill jobs"
-  },
-  {
-   "id": "6e07fd240f97",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/11/23/8e1aaad129caf3b617578689fa5d79-8041-8909-1795432291.png?w=900&h=0&q=100&dpr=1&fit=crop&s=rxoAalCKQxJbEbBE57yqjw",
-   "url": "https://e.vnexpress.net/news/news/crime/woman-caught-smuggling-21-snakes-strapped-to-her-legs-into-china-5149176.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Woman caught smuggling 21 snakes strapped to her legs into China",
-   "date": "2026-11-26",
-   "desc": "Woman caught smuggling 21 snakes strapped to her legs into China"
-  },
-  {
-   "id": "84c2daea049b",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576231.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/26/companies/japan-tobacco-considers-imperial-acquisition/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan Tobacco studies deal for Imperial Brands",
-   "date": "2026-11-26",
-   "desc": "Japan Tobacco studies deal for Imperial Brands"
-  },
-  {
-   "id": "b9ddc1101b87",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576230.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/26/asia-pacific/vietnam-activists-un-experts/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Vietnam must explain ‘abduction’ of activists: U.N. experts",
-   "date": "2026-11-26",
-   "desc": "Vietnam must explain ‘abduction’ of activists: U.N. experts"
-  },
-  {
-   "id": "5c9846e3b452",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576229.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/26/economy/japan-firms-hikes-bite/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan firms say rate hikes are starting to bite, new study shows",
-   "date": "2026-11-26",
-   "desc": "Japan firms say rate hikes are starting to bite, new study shows"
-  },
-  {
-   "id": "7d692e0309ad",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576228.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/26/asia-pacific/bangkok-oil-facility-explosion/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Nine hurt in huge explosion at Bangkok oil facility",
-   "date": "2026-11-26",
-   "desc": "Nine hurt in huge explosion at Bangkok oil facility"
-  },
-  {
-   "id": "f7d8bffde25e",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576223.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/26/asia-pacific/society/south-korea-designer-stroller-boom/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Designer baby toys and strollers drive South Korean retail boom",
-   "date": "2026-11-26",
-   "desc": "Designer baby toys and strollers drive South Korean retail boom"
-  },
-  {
-   "id": "77cb2b40a010",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576205.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/26/companies/starbucks-south-korea-profit/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Starbucks Korea sees profit return after ‘Tank Day’ backlash",
-   "date": "2026-11-26",
-   "desc": "Starbucks Korea sees profit return after ‘Tank Day’ backlash"
-  },
-  {
-   "id": "7cece3bea0f1",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576207.JPG",
-   "url": "https://www.japantimes.co.jp/business/2026/11/26/yen-headwinds-insurers/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan’s insurers have ‘given up’ on yen with record-low hedging",
-   "date": "2026-11-26",
-   "desc": "Japan’s insurers have ‘given up’ on yen with record-low hedging"
   }
  ]
 }
