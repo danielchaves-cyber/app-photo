@@ -1,6 +1,146 @@
 {
- "atualizado": "2026-12-07T14:55:49.082Z",
+ "atualizado": "2026-12-08T04:53:21.197Z",
  "fotos": [
+  {
+   "id": "333b4effc9db",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578064.JPG",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/08/more-sports/seahawks-cowboys-mnf/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Seahawks punish Cowboys defense with 36-10 rout",
+   "date": "2026-12-08",
+   "desc": "Seahawks punish Cowboys defense with 36-10 rout"
+  },
+  {
+   "id": "e3170fe5d36b",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578063.JPG",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/08/basketball/nba/curry-warriors-return-scoring/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Curry returns from injury with 47 points as Warriors edge Pelicans",
+   "date": "2026-12-08",
+   "desc": "Curry returns from injury with 47 points as Warriors edge Pelicans"
+  },
+  {
+   "id": "5f2692b1f6d0",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578042.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/japan-china-relations-koike/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Discrimination allegations again thrust frayed China-Japan ties into spotlight",
+   "date": "2026-12-08",
+   "desc": "Discrimination allegations again thrust frayed China-Japan ties into spotlight"
+  },
+  {
+   "id": "8a26a24cca3d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578023.JPG",
+   "url": "https://www.japantimes.co.jp/business/2026/12/08/tech/nvidia-lawyer-huang-memory/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Nvidia lawyer contradicts Huang by praising his ‘amazing’ memory",
+   "date": "2026-12-08",
+   "desc": "Nvidia lawyer contradicts Huang by praising his ‘amazing’ memory"
+  },
+  {
+   "id": "7064701e96be",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578048.jpg",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/08/soccer/ollie-watkins-al-hilal-acl/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Watkins hits late winner to hand Al-Ain first Asian Champions League loss",
+   "date": "2026-12-08",
+   "desc": "Watkins hits late winner to hand Al-Ain first Asian Champions League loss"
+  },
+  {
+   "id": "7f55e1304861",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578043.JPG",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/08/baseball/mlb/guardians-ortiz-pitch-rigging-guilty/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Cleveland pitcher Ortiz found guilty of pitch-rigging",
+   "date": "2026-12-08",
+   "desc": "Cleveland pitcher Ortiz found guilty of pitch-rigging"
+  },
+  {
+   "id": "44b4ba5d8153",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578037.jpg",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/08/asian-games/asian-games-earthquake-housing/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan’s Asian Games huts to house earthquake evacuees",
+   "date": "2026-12-08",
+   "desc": "Japan’s Asian Games huts to house earthquake evacuees"
+  },
+  {
+   "id": "dc6f35f5ed97",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578032.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/politics/takaichi-forbes-most-powerful-woman/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Takaichi named world’s most powerful woman by Forbes",
+   "date": "2026-12-08",
+   "desc": "Takaichi named world’s most powerful woman by Forbes"
+  },
+  {
+   "id": "15333b213530",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/05/httpscloudfrontuseast2imagesar-4474-3060-1796449775.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=fVW-3mqUDChstjW1p3zBVw",
+   "url": "https://e.vnexpress.net/news/news/asia-dominates-list-of-world-s-safest-places-5152700.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Asia dominates list of world's safest places",
+   "date": "2026-12-08",
+   "desc": "Asia dominates list of world's safest places"
+  },
+  {
+   "id": "2441b948842b",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/07/githubdohmkethumb1500x900-1796-8482-6187-1796634587.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=hj7W8aGhiZpfhf9usCJb4g",
+   "url": "https://e.vnexpress.net/news/news/education/former-boss-of-world-s-largest-code-hosting-platform-hires-14-year-old-boy-to-work-alongside-his-engineers-5153382.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Former boss of world's largest code-hosting platform hires 14-year-old boy to work alongside his engineers",
+   "date": "2026-12-08",
+   "desc": "Former boss of world's largest code-hosting platform hires 14-year-old boy to work alongside his engineers"
+  },
+  {
+   "id": "83531fcb3128",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/08/xebuyt-1796699556-3652-1796699570.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=oR9tWKgDRQDQdZyMq-v7Ag",
+   "url": "https://e.vnexpress.net/news/news/traffic/hcmc-mulls-over-extending-free-public-bus-rides-through-2027-5153613.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "HCMC mulls over extending free public bus rides through 2027",
+   "date": "2026-12-08",
+   "desc": "HCMC mulls over extending free public bus rides through 2027"
+  },
+  {
+   "id": "0adeb1e09461",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/07/japaninternshiplawsuitthumb150-1277-1400-1796632920.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=zQXuNYO45qq-JFgA_-aaOg",
+   "url": "https://e.vnexpress.net/news/news/education/vietnamese-student-set-to-sue-after-restaurant-management-internship-in-japan-turns-into-dishwashing-5153356.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnamese student set to sue after restaurant management internship in Japan turns into dishwashing",
+   "date": "2026-12-08",
+   "desc": "Vietnamese student set to sue after restaurant management internship in Japan turns into dishwashing"
+  },
+  {
+   "id": "3c60bac77dd2",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/07/hcmcfakebeefthumb1199x719-1796-6353-4253-1796629528.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=xrayA7T9-kYOgKN0q6UF1A",
+   "url": "https://e.vnexpress.net/news/news/crime/how-18-tons-of-fake-beef-made-from-sow-meat-reached-pho-shops-in-vietnam-s-most-populous-city-5153325.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "How 18 tons of fake beef made from sow meat reached pho shops in Vietnam's most populous city",
+   "date": "2026-12-08",
+   "desc": "How 18 tons of fake beef made from sow meat reached pho shops in Vietnam's most populous city"
+  },
+  {
+   "id": "ca3039988192",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/07/57f5f470eebb6-b2b3-b7782fe8b1c-2267-8093-1796638856.png?w=900&h=0&q=100&dpr=1&fit=crop&s=Q8XZ7A907ZkIgwu5dus55g",
+   "url": "https://e.vnexpress.net/news/news/education/ai-reshapes-hiring-standards-for-a-new-generation-of-graduates-5151807.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "AI reshapes hiring standards for a new generation of graduates",
+   "date": "2026-12-08",
+   "desc": "AI reshapes hiring standards for a new generation of graduates"
+  },
   {
    "id": "6edd5d9baa3c",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577816.jpg",
@@ -240,6 +380,26 @@
    "titulo": "Public get chance to pilot MiG-21 fighter jet at Vietnam defense expo",
    "date": "2026-12-07",
    "desc": "Public get chance to pilot MiG-21 fighter jet at Vietnam defense expo"
+  },
+  {
+   "id": "333964e78330",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/08/image-1796686577-3573-1796686605.png?w=900&h=0&q=100&dpr=1&fit=crop&s=U4J4VF0hEZvgsBHNYmko-A",
+   "url": "https://e.vnexpress.net/news/news/crime/three-teens-indicted-over-killing-of-chinese-chef-in-new-york-5153501.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Three teens indicted over killing of Chinese chef in New York",
+   "date": "2026-12-07",
+   "desc": "Three teens indicted over killing of Chinese chef in New York"
+  },
+  {
+   "id": "4389c57c6a2e",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/07/amesenglishhanoithumb1280x768-6086-9035-1796653677.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Ke1NtmOzKL5K5iedugOahg",
+   "url": "https://e.vnexpress.net/news/news/education/english-chain-that-has-taught-150-000-students-shuts-hanoi-centers-leaving-parents-chasing-refunds-5153466.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "English chain that has taught 150,000 students shuts Hanoi centers, leaving parents chasing refunds",
+   "date": "2026-12-07",
+   "desc": "English chain that has taught 150,000 students shuts Hanoi centers, leaving parents chasing refunds"
   },
   {
    "id": "7db91bf2bb1b",
@@ -2840,166 +3000,6 @@
    "titulo": "Japan’s insurers have ‘given up’ on yen with record-low hedging",
    "date": "2026-11-26",
    "desc": "Japan’s insurers have ‘given up’ on yen with record-low hedging"
-  },
-  {
-   "id": "a5c7da131d61",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576203.JPG",
-   "url": "https://www.japantimes.co.jp/business/2026/11/26/companies/china-ai-development-hurdles/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. chip curbs and distillation crackdown to impact Chinese AI model progress",
-   "date": "2026-11-26",
-   "desc": "U.S. chip curbs and distillation crackdown to impact Chinese AI model progress"
-  },
-  {
-   "id": "6deb43ec9b09",
-   "img": "https://i1-english.vnecdn.net/2026/11/26/lethanhthanverdictthumb1500x90-1983-8174-1795685792.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=55wxS4vFCpXX2Ca8D9q9pw",
-   "url": "https://e.vnexpress.net/news/news/crime/vietnamese-property-tycoon-who-deceived-519-homebuyers-gets-suspended-sentence-5149289.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnamese property tycoon who deceived 519 homebuyers gets suspended sentence",
-   "date": "2026-11-26",
-   "desc": "Vietnamese property tycoon who deceived 519 homebuyers gets suspended sentence"
-  },
-  {
-   "id": "ceb1830fda0a",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/26/aurelia-dubois-ztjexurgude-uns-2097-9852-1795704160.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ZNYlQGlnAi5Ri4Du73OiBg",
-   "url": "https://e.vnexpress.net/news/news/french-village-tackles-depopulation-with-near-free-plots-of-land-5139930.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "French village tackles depopulation with near-free plots of land",
-   "date": "2026-11-26",
-   "desc": "French village tackles depopulation with near-free plots of land"
-  },
-  {
-   "id": "b00a99a784a7",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/575820.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/25/trump-tariffs-probe-factory-capacity/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Washington to unveil new tariffs after probe on excess factory capacity: sources",
-   "date": "2026-11-25",
-   "desc": "Washington to unveil new tariffs after probe on excess factory capacity: sources"
-  },
-  {
-   "id": "e1f425b5c15c",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/575786.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/25/asia-pacific/politics/xi-shanghai-boss-shakeup/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Xi probes Shanghai boss, widening biggest shakeup in decades",
-   "date": "2026-11-25",
-   "desc": "Xi probes Shanghai boss, widening biggest shakeup in decades"
-  },
-  {
-   "id": "e88d36b8435b",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/575818.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/25/economy/boj-rate-hike-ex-member/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "BOJ likely to lift rate to 2% by mid-2027, ex-board member says",
-   "date": "2026-11-25",
-   "desc": "BOJ likely to lift rate to 2% by mid-2027, ex-board member says"
-  },
-  {
-   "id": "757ae7b7a8cd",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/575755.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/25/tech/patent-litigation-rising-japanese-companies/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japanese companies pushed to profit from patents",
-   "date": "2026-11-25",
-   "desc": "Japanese companies pushed to profit from patents"
-  },
-  {
-   "id": "a131d7bddcb5",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/575836.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/25/asia-pacific/politics/australia-solomon-islands-pact-china/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Australia edges China out of Pacific foothold in Solomon Islands",
-   "date": "2026-11-25",
-   "desc": "Australia edges China out of Pacific foothold in Solomon Islands"
-  },
-  {
-   "id": "57e28ad0d697",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/575865.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/25/japan/crime-legal/chiba-murder-arson-trial/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Prosecutors seek death penalty for 79-year-old man over couple’s murder and arson",
-   "date": "2026-11-25",
-   "desc": "Prosecutors seek death penalty for 79-year-old man over couple’s murder and arson"
-  },
-  {
-   "id": "5a01e7ec1196",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/575862.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/25/japan/society/japan-world-heritage-wedding-venue/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Couples pick Japan’s World Heritage sites to tie the knot",
-   "date": "2026-11-25",
-   "desc": "Couples pick Japan’s World Heritage sites to tie the knot"
-  },
-  {
-   "id": "6e0807ae81c1",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/575856.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/25/japan/society/japan-restaurants-foreign-workers/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Visa freeze for foreign workers hits regional restaurants harder, survey shows",
-   "date": "2026-11-25",
-   "desc": "Visa freeze for foreign workers hits regional restaurants harder, survey shows"
-  },
-  {
-   "id": "2bd03995b644",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/575860.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/25/asia-pacific/politics/sheikh-hasina-return-bangladesh/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Why is Sheikh Hasina’s plan to return to Bangladesh contentious?",
-   "date": "2026-11-25",
-   "desc": "Why is Sheikh Hasina’s plan to return to Bangladesh contentious?"
-  },
-  {
-   "id": "77feafa52ab2",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/24/575757.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/25/japan/japan-law-self-driving-amend/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan to amend law regarding the investigation of self-driving car accidents",
-   "date": "2026-11-25",
-   "desc": "Japan to amend law regarding the investigation of self-driving car accidents"
-  },
-  {
-   "id": "819c5445a44f",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/575857.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/25/asia-pacific/politics/thailand-china-myanmar-mines-rivers/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Thailand asks China to help halt Myanmar mines over toxic rivers",
-   "date": "2026-11-25",
-   "desc": "Thailand asks China to help halt Myanmar mines over toxic rivers"
-  },
-  {
-   "id": "63a9d326879a",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/25/575861.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/25/world/us-australia-social-media-speech/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. criticizes Australia social media law as harming free speech",
-   "date": "2026-11-25",
-   "desc": "U.S. criticizes Australia social media law as harming free speech"
-  },
-  {
-   "id": "dd0f412e1814",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/11/23/td5-1795439414.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Fy22NYdSKu5MHfD2AtWuJA",
-   "url": "https://e.vnexpress.net/photo/news/saigon-notre-dame-cathedral-dazzles-ahead-of-christmas-with-1000-km-led-display-5148667.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Saigon Notre-Dame Cathedral dazzles ahead of Christmas with 1,000-km LED display",
-   "date": "2026-11-25",
-   "desc": "Saigon Notre-Dame Cathedral dazzles ahead of Christmas with 1,000-km LED display"
   }
  ]
 }
