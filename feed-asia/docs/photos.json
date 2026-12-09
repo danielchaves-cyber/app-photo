@@ -1,6 +1,176 @@
 {
- "atualizado": "2026-12-08T20:09:27.286Z",
+ "atualizado": "2026-12-09T10:42:25.602Z",
  "fotos": [
+  {
+   "id": "9d882b5660c9",
+   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/07128745-82c3-45fa-9fb8-e898ee4625bd_d7e2bc55.jpg?itok=yv9MeMAc&v=1796721986",
+   "url": "https://www.scmp.com/news/china/politics/article/3377289/pla-targets-pernicious-influence-disgraced-officials-china-wide-campaign",
+   "flag": "🇨🇳",
+   "src": "Alcott Wei · SCMP (Xinhua)",
+   "titulo": "PLA targets ‘pernicious influence’ of disgraced officials in China-wide campaign",
+   "date": "2026-12-09",
+   "desc": "PLA targets ‘pernicious influence’ of disgraced officials in China-wide campaign"
+  },
+  {
+   "id": "4d58270ddd32",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/09/578451.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "North Korea launches ‘multiple’ short-range ballistic missiles",
+   "date": "2026-12-09",
+   "desc": "North Korea launches ‘multiple’ short-range ballistic missiles"
+  },
+  {
+   "id": "987335dfea3f",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/09/578429.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/hamaoka-nuclear-plant-safety-delays/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Hamaoka nuclear plant safety screenings could face lengthy delay",
+   "date": "2026-12-09",
+   "desc": "Hamaoka nuclear plant safety screenings could face lengthy delay"
+  },
+  {
+   "id": "b3c2494f4e58",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/09/578405.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/jal-ana-system-glitch/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "System failures disrupt flights at multiple airports in Japan",
+   "date": "2026-12-09",
+   "desc": "System failures disrupt flights at multiple airports in Japan"
+  },
+  {
+   "id": "dcc02ae0b5a6",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/09/578428.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/politics/cdp-drp-merger/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "CDP seeks reunification with DRP by year’s end",
+   "date": "2026-12-09",
+   "desc": "CDP seeks reunification with DRP by year’s end"
+  },
+  {
+   "id": "0917c814502b",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/09/578442.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/09/companies/koike-rapidus-semicon/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Rapidus developing digital twin for Chitose semiconductor plant",
+   "date": "2026-12-09",
+   "desc": "Rapidus developing digital twin for Chitose semiconductor plant"
+  },
+  {
+   "id": "ab8a7300f1c8",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/09/578423.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/crime-legal/prime-minister-office-attack-ruling/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Man gets 15 years for attacks on LDP headquarters and Prime Minister’s Office",
+   "date": "2026-12-09",
+   "desc": "Man gets 15 years for attacks on LDP headquarters and Prime Minister’s Office"
+  },
+  {
+   "id": "2b96026d792c",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/09/578432.jpg",
+   "url": "https://www.japantimes.co.jp/culture/2026/12/09/music/kyotophonie-music-festival-thomas-bangalter/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Daft Punk’s Thomas Bangalter to curate Kyotophonie music festival",
+   "date": "2026-12-09",
+   "desc": "Daft Punk’s Thomas Bangalter to curate Kyotophonie music festival"
+  },
+  {
+   "id": "36f82a50cffb",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/09/578312.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/world/politics/us-ebola-hazard-bonuses-drc/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "U.S. calls on Congo to do more as it halts contributions to Ebola hazard bonuses",
+   "date": "2026-12-09",
+   "desc": "U.S. calls on Congo to do more as it halts contributions to Ebola hazard bonuses"
+  },
+  {
+   "id": "079fe7bdb1f8",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/09/pattayasuitcasetrialthumb1500x-6060-8153-1796802653.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=m9ojrkhaN0XnCGTuB4TpVg",
+   "url": "https://e.vnexpress.net/news/news/crime/thai-teen-found-in-suitcase-may-have-been-alive-when-put-inside-police-say-as-australian-stands-trial-5154196.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Thai teen found in suitcase may have been alive when put inside, police say as Australian stands trial",
+   "date": "2026-12-09",
+   "desc": "Thai teen found in suitcase may have been alive when put inside, police say as Australian stands trial"
+  },
+  {
+   "id": "ebb21137595e",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/09/phu-quoc-bangladeshi-workers-t-3155-9174-1796810233.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=4w-_MkF4LdscCJUT2irD2w",
+   "url": "https://e.vnexpress.net/news/news/crime/woman-faces-charges-for-hiding-7-bangladeshi-visa-overstayers-on-vietnam-s-phu-quoc-island-5154195.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Woman faces charges for hiding 7 Bangladeshi visa overstayers on Vietnam's Phu Quoc island",
+   "date": "2026-12-09",
+   "desc": "Woman faces charges for hiding 7 Bangladeshi visa overstayers on Vietnam's Phu Quoc island"
+  },
+  {
+   "id": "a786565c74e0",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/09/dji003921496127224734916707663-6278-1660-1796806554.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=rfN6PVeKjrFUvWeH4ZmkLw",
+   "url": "https://e.vnexpress.net/news/news/education/these-10-vietnamese-universities-attract-the-most-foreign-lecturers-5154298.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "These 10 Vietnamese universities attract the most foreign lecturers",
+   "date": "2026-12-09",
+   "desc": "These 10 Vietnamese universities attract the most foreign lecturers"
+  },
+  {
+   "id": "6434ce8d4a6d",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/09/hcmcforeignworkersthumb1240x74-8492-9202-1796808852.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=gc43tHLDFMiMWkMSnpyB7A",
+   "url": "https://e.vnexpress.net/news/news/ho-chi-minh-city-urged-to-let-factories-hire-50-000-foreign-workers-as-they-struggle-to-fill-jobs-5154322.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Ho Chi Minh City urged to let factories hire 50,000 foreign workers as they struggle to fill jobs",
+   "date": "2026-12-09",
+   "desc": "Ho Chi Minh City urged to let factories hire 50,000 foreign workers as they struggle to fill jobs"
+  },
+  {
+   "id": "99fd96b4f935",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/09/kyotobusdualpricingthumb1500x9-1431-8248-1796803004.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=-UwaRD1PkcBrzfaloON84w",
+   "url": "https://e.vnexpress.net/news/news/traffic/kyoto-approves-dual-bus-fares-to-counter-overtourism-5154202.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Kyoto approves dual bus fares to counter overtourism",
+   "date": "2026-12-09",
+   "desc": "Kyoto approves dual bus fares to counter overtourism"
+  },
+  {
+   "id": "bf83b698a43f",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/09/rafaelotaki4telqht2i1cunsplash-7591-9013-1796791174.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=uNj0CL8d_5uwH5nstcrTxA",
+   "url": "https://e.vnexpress.net/news/news/crime/two-dead-at-japan-dental-clinic-after-reports-of-gunfire-media-5154141.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Two dead at Japan dental clinic after reports of gunfire: media",
+   "date": "2026-12-09",
+   "desc": "Two dead at Japan dental clinic after reports of gunfire: media"
+  },
+  {
+   "id": "ed513ffc7130",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/08/202612071730511796639464878817-5368-2982-1796727307.png?w=900&h=0&q=100&dpr=1&fit=crop&s=RpG_Ih47_E1aNRo4_15AhA",
+   "url": "https://e.vnexpress.net/news/news/ho-chi-minh-city-s-first-elevated-road-to-improve-connectivity-in-eastern-areas-5153875.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Ho Chi Minh City's first elevated road to improve connectivity in eastern areas",
+   "date": "2026-12-09",
+   "desc": "Ho Chi Minh City's first elevated road to improve connectivity in eastern areas"
+  },
+  {
+   "id": "a79d7d7da086",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/09/xebuyt-1796783673-2263-1796783684.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=5TR4aaTTs0x-KV47A4Ri2g",
+   "url": "https://e.vnexpress.net/news/education/english-language-school-chain-ames-that-has-taught-200-000-students-to-close-15-centers-across-vietnam-5154049.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "English language school chain AMES confirms closure of 15 centers across Vietnam",
+   "date": "2026-12-09",
+   "desc": "English language school chain AMES confirms closure of 15 centers across Vietnam"
+  },
   {
    "id": "333b4effc9db",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578064.JPG",
@@ -2830,176 +3000,6 @@
    "titulo": "Xi unleashes China ‘earthquake’ with shock ouster of rising star",
    "date": "2026-11-26",
    "desc": "Xi unleashes China ‘earthquake’ with shock ouster of rising star"
-  },
-  {
-   "id": "1e34b0186373",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576141.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/11/26/more-sports/sources-backs-aaron-rodgers-claims/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Sources corroborate Aaron Rodgers’ accusations against Steelers coach Mike McCarthy",
-   "date": "2026-11-26",
-   "desc": "Sources corroborate Aaron Rodgers’ accusations against Steelers coach Mike McCarthy"
-  },
-  {
-   "id": "855d2b45d9ac",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576084.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/26/world/africa-insurgents-war-drones/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "African insurgents take war to the skies with off-the-shelf drones",
-   "date": "2026-11-26",
-   "desc": "African insurgents take war to the skies with off-the-shelf drones"
-  },
-  {
-   "id": "109443fa10f7",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576081.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/26/world/trump-birthright-citizenship-judge-block/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Trump’s newest order curtailing birthright citizenship is blocked by second judge",
-   "date": "2026-11-26",
-   "desc": "Trump’s newest order curtailing birthright citizenship is blocked by second judge"
-  },
-  {
-   "id": "de9271d75ed7",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576101.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/26/japan/society/secondary-capitals-designation/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan may designate secondary capitals in fall 2027, sources say",
-   "date": "2026-11-26",
-   "desc": "Japan may designate secondary capitals in fall 2027, sources say"
-  },
-  {
-   "id": "8cb431c3955e",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576110.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/11/26/baseball/mlb/mlb-sues-players-union/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "MLB sues players’ union to block possibility of antitrust suit",
-   "date": "2026-11-26",
-   "desc": "MLB sues players’ union to block possibility of antitrust suit"
-  },
-  {
-   "id": "c7843304b8b8",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576057.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/26/japan/japan-inherited-home-sale-tax-break/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan to extend tax break for inherited home sales by four years",
-   "date": "2026-11-26",
-   "desc": "Japan to extend tax break for inherited home sales by four years"
-  },
-  {
-   "id": "37a8d0c27e6f",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576082.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/26/japan/society/children-cafeteria-record-high/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Community cafeterias for kids in Japan hit record 13,800",
-   "date": "2026-11-26",
-   "desc": "Community cafeterias for kids in Japan hit record 13,800"
-  },
-  {
-   "id": "044605a5b817",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576071.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/26/japan/young-kumamoto-officials-quake-lessons/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Young Kumamoto officials use 2016 quake lessons in current relief efforts",
-   "date": "2026-11-26",
-   "desc": "Young Kumamoto officials use 2016 quake lessons in current relief efforts"
-  },
-  {
-   "id": "0e5e1880f64b",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/11/19/wm1-wm1-a1-1795078597-8583-1795079826.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=w6ioCgKNw0He4v7vHpEb9w",
-   "url": "https://e.vnexpress.net/news/news/education/teachers-race-to-master-english-as-vietnam-pushes-for-bilingual-education-5149059.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Teachers race to master English as Vietnam pushes for bilingual education",
-   "date": "2026-11-26",
-   "desc": "Teachers race to master English as Vietnam pushes for bilingual education"
-  },
-  {
-   "id": "24eb9e8f8bfb",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/11/25/collage-maker-1795614402.png?w=900&h=0&q=100&dpr=1&fit=crop&s=ZLizjfYF4P9CQ2gYDxIr7Q",
-   "url": "https://e.vnexpress.net/photo/environment/8-tidal-gates-shield-ho-chi-minh-city-streets-from-flooding-5148977.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "8 tidal gates shield Ho Chi Minh City streets from flooding",
-   "date": "2026-11-26",
-   "desc": "8 tidal gates shield Ho Chi Minh City streets from flooding"
-  },
-  {
-   "id": "c4352387b6d1",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/26/saragroblechner2uatmda5es8unsp-1152-4400-1795662673.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=X78oLGEt6moqY4JVWrhwlw",
-   "url": "https://e.vnexpress.net/news/news/brainteaser/which-field-of-study-attracts-most-international-students-to-the-us-5149056.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Which field of study attracts most international students to the US?",
-   "date": "2026-11-26",
-   "desc": "Which field of study attracts most international students to the US?"
-  },
-  {
-   "id": "17af55b7a2a6",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/23/kitchenclassroomteacherthumb14-2293-2998-1795418084.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=tHpfS_1TLpFDHvxTqRHf0g",
-   "url": "https://e.vnexpress.net/news/news/education/74-year-old-who-quit-teaching-to-farm-gives-viral-math-physics-lessons-from-her-kitchen-5148044.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "74-year-old who quit teaching to farm gives viral math, physics lessons from her kitchen",
-   "date": "2026-11-26",
-   "desc": "74-year-old who quit teaching to farm gives viral math, physics lessons from her kitchen"
-  },
-  {
-   "id": "32ba8b75e9cc",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576204.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/26/asia-pacific/australia-lng-exporters-curb/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Australia set to pass law for LNG exporters to reserve more gas for domestic use",
-   "date": "2026-11-26",
-   "desc": "Australia set to pass law for LNG exporters to reserve more gas for domestic use"
-  },
-  {
-   "id": "b0a92c85398f",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576191.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/26/companies/ana-pilot-training-firm/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "ANA sets up pilot training firm ahead of expected rise in retirements",
-   "date": "2026-11-26",
-   "desc": "ANA sets up pilot training firm ahead of expected rise in retirements"
-  },
-  {
-   "id": "722bc763254e",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576197.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/26/japan/politics/censure-motion-submission/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Opposition parties submit censure motion against education minister to Senate",
-   "date": "2026-11-26",
-   "desc": "Opposition parties submit censure motion against education minister to Senate"
-  },
-  {
-   "id": "7378f6c9f13b",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576192.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/26/japan/crime-legal/fukuoka-bicycle-parking-lot-stabbing/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Man, 70, stabbed to death at Fukuoka bicycle parking lot",
-   "date": "2026-11-26",
-   "desc": "Man, 70, stabbed to death at Fukuoka bicycle parking lot"
-  },
-  {
-   "id": "f3e16765c077",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576190.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/26/asia-pacific/north-korea-kim-tactical-nukes-us-japan/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "North Korea’s Kim makes rare show of progress with nuclear program",
-   "date": "2026-11-26",
-   "desc": "North Korea’s Kim makes rare show of progress with nuclear program"
   }
  ]
 }
