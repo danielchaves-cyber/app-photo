@@ -1,6 +1,96 @@
 {
- "atualizado": "2026-12-09T10:42:25.602Z",
+ "atualizado": "2026-12-10T02:44:26.880Z",
  "fotos": [
+  {
+   "id": "20714c6fa881",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578001.png",
+   "url": "https://www.japantimes.co.jp/culture/2026/12/10/music/2026-music-review-idol-culture/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "J-pop’s idol renaissance reached a peak in 2026",
+   "date": "2026-12-10",
+   "desc": "J-pop’s idol renaissance reached a peak in 2026"
+  },
+  {
+   "id": "ef4c8eaf2c92",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578524.jpeg",
+   "url": "https://www.japantimes.co.jp/culture/2026/12/10/music/howie-b-qxqx-ai/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Howie B finds a new creative frontier in Japan’s emerging AI-assisted music scene",
+   "date": "2026-12-10",
+   "desc": "Howie B finds a new creative frontier in Japan’s emerging AI-assisted music scene"
+  },
+  {
+   "id": "041361b54811",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/09/578315.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/hiroshima-dental-clinic-shooting-men-identified/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Suspect and victim in Hiroshima dental clinic shooting identified",
+   "date": "2026-12-10",
+   "desc": "Suspect and victim in Hiroshima dental clinic shooting identified"
+  },
+  {
+   "id": "c40dab8ca670",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578516.JPG",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/10/more-sports/joshua-fury-news-conference-barbs/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Tyson Fury and Anthony Joshua trade insults ahead of ‘Battle of Britain’",
+   "date": "2026-12-10",
+   "desc": "Tyson Fury and Anthony Joshua trade insults ahead of ‘Battle of Britain’"
+  },
+  {
+   "id": "03883137bf41",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578515.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/us-congress-military-israel-ties/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "U.S. Congress backs more money for military, drops plan on Israel ties",
+   "date": "2026-12-10",
+   "desc": "U.S. Congress backs more money for military, drops plan on Israel ties"
+  },
+  {
+   "id": "34da7a3d145b",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578517.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/10/companies/us-house-ban-chinese-cars/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "U.S. House passes ban on Chinese cars in move to shield U.S. industry",
+   "date": "2026-12-10",
+   "desc": "U.S. House passes ban on Chinese cars in move to shield U.S. industry"
+  },
+  {
+   "id": "725543f7541b",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578514.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/flight-disruptions-ease/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Flight disruptions affecting thousands ease as check-in systems restored",
+   "date": "2026-12-10",
+   "desc": "Flight disruptions affecting thousands ease as check-in systems restored"
+  },
+  {
+   "id": "1340120ed563",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578512.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/10/eu-china-us-trade-defense/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "EU targets China and U.S. with robust new trade defense powers",
+   "date": "2026-12-10",
+   "desc": "EU targets China and U.S. with robust new trade defense powers"
+  },
+  {
+   "id": "8fdd56ca7f83",
+   "img": "https://i1-english.vnecdn.net/2026/12/10/wm1wm1khach2jpeg17968670259197-9907-1947-1796867942.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=XTDPQQDB6BpMED1uNue4FQ",
+   "url": "https://e.vnexpress.net/news/news/vietnam-international-defense-expo-2026-opens-in-hanoi-5154470.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnam International Defense Expo 2026 opens in Hanoi",
+   "date": "2026-12-10",
+   "desc": "Vietnam International Defense Expo 2026 opens in Hanoi"
+  },
   {
    "id": "9d882b5660c9",
    "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/07128745-82c3-45fa-9fb8-e898ee4625bd_d7e2bc55.jpg?itok=yv9MeMAc&v=1796721986",
@@ -170,6 +260,26 @@
    "titulo": "English language school chain AMES confirms closure of 15 centers across Vietnam",
    "date": "2026-12-09",
    "desc": "English language school chain AMES confirms closure of 15 centers across Vietnam"
+  },
+  {
+   "id": "eef3d644b9c0",
+   "img": "https://i1-english.vnecdn.net/2026/12/08/tenbangkokburjkhalifathumb1500-5665-2228-1796721421.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=3BkfQDYj4P0jVu4RUCByUg",
+   "url": "https://e.vnexpress.net/news/news/man-behind-world-s-tallest-building-unveils-5b-bangkok-project-honoring-king-rama-x-5153818.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Man behind world's tallest building unveils $5B Bangkok project honoring King Rama X",
+   "date": "2026-12-09",
+   "desc": "Man behind world's tallest building unveils $5B Bangkok project honoring King Rama X"
+  },
+  {
+   "id": "40e7c2789713",
+   "img": "https://i1-english.vnecdn.net/2026/12/08/jakarta-1796715196-1811-1796715349.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ilIluDomr3T52-w3I1Okqw",
+   "url": "https://e.vnexpress.net/news/news/brainteaser/which-southeast-asian-capital-is-the-world-s-most-populous-5153738.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Which Southeast Asian capital is the world's most populous?",
+   "date": "2026-12-09",
+   "desc": "Which Southeast Asian capital is the world's most populous?"
   },
   {
    "id": "333b4effc9db",
@@ -2890,116 +3000,6 @@
    "titulo": "Japan releases new guidelines on use of AI by Self-Defense Forces",
    "date": "2026-11-27",
    "desc": "Japan releases new guidelines on use of AI by Self-Defense Forces"
-  },
-  {
-   "id": "4d8598f6d5ac",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/27/pexels-sims1217-1795765609-4993-1795765792.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=rhEuruUhS0UUW7Gz5KdyBg",
-   "url": "https://e.vnexpress.net/news/news/environment/ho-chi-minh-city-braces-for-heavy-rain-in-middle-of-dry-season-5149657.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Ho Chi Minh City braces for heavy rain in middle of dry season",
-   "date": "2026-11-27",
-   "desc": "Ho Chi Minh City braces for heavy rain in middle of dry season"
-  },
-  {
-   "id": "8f3d55947b1f",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/11/26/1795686767565-1566247374512513913-1566247374512513913-d936af6d4a90bc3cead14cb5da476cd1-1795686834.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=h60MnBUzbEHINJJNpcYfHA",
-   "url": "https://e.vnexpress.net/photo/traffic/crowded-trains-and-full-parking-lots-mark-hcmc-metros-2nd-year-5149446.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Crowded trains and full parking lots mark HCMC metro's 2nd year",
-   "date": "2026-11-27",
-   "desc": "Crowded trains and full parking lots mark HCMC metro's 2nd year"
-  },
-  {
-   "id": "85e7f273cd44",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/27/pexelssims121712195421-1795763-4186-3861-1795763008.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=L1oyHcVpzSw5vlj5QPwsNA",
-   "url": "https://e.vnexpress.net/news/news/vietnam-s-growing-affection-for-pets-challenges-longstanding-dog-and-cat-meat-trade-5149636.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam's growing affection for pets challenges longstanding dog and cat meat trade",
-   "date": "2026-11-27",
-   "desc": "Vietnam's growing affection for pets challenges longstanding dog and cat meat trade"
-  },
-  {
-   "id": "256fd21c34b5",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/11/27/2aoborfam0xazhncdjquhpwtn00youdtpydkejg0-1795793337.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=j6QroyQ5ts-pdsxTT97VIQ",
-   "url": "https://e.vnexpress.net/photo/news/heavy-rain-at-peak-tide-leaves-ho-chi-minh-city-roads-under-half-a-meter-of-water-5149825.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Heavy rain at peak tide leaves Ho Chi Minh City roads under half a meter of water",
-   "date": "2026-11-27",
-   "desc": "Heavy rain at peak tide leaves Ho Chi Minh City roads under half a meter of water"
-  },
-  {
-   "id": "aa8629047f0f",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/575710.jpg",
-   "url": "https://www.japantimes.co.jp/culture/2026/11/28/film/the-moon-is-watching/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "‘The Moon is Watching’ stages an absurd erotica in the French countryside",
-   "date": "2026-11-27",
-   "desc": "‘The Moon is Watching’ stages an absurd erotica in the French countryside"
-  },
-  {
-   "id": "c815b0167275",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/575940.jpeg",
-   "url": "https://www.japantimes.co.jp/life/2026/11/28/travel/kyoto-tango-peninsula-silk-road-kaya-loom-house/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "A former loom house offers a quiet look into Kyoto’s bygone Silk Road",
-   "date": "2026-11-27",
-   "desc": "A former loom house offers a quiet look into Kyoto’s bygone Silk Road"
-  },
-  {
-   "id": "0b6f1c94fdca",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/27/rajahtanndatabreachthumb1500x9-5166-5721-1795773264.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=I1vVXu7VsQmcGNT3CYanRw",
-   "url": "https://e.vnexpress.net/news/news/top-singapore-law-firm-fined-for-data-breach-affecting-143-756-people-5149736.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Top Singapore law firm fined for data breach affecting 143,756 people",
-   "date": "2026-11-27",
-   "desc": "Top Singapore law firm fined for data breach affecting 143,756 people"
-  },
-  {
-   "id": "4b3faa8a315a",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/11/27/2aoborfam0xazhncdjquhpwtn00youdtpydkejg0-1795793337.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=j6QroyQ5ts-pdsxTT97VIQ",
-   "url": "https://e.vnexpress.net/photo/environment/heavy-rain-at-peak-tide-leaves-ho-chi-minh-city-roads-under-half-a-meter-of-water-5149825.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Heavy rain at peak tide leaves Ho Chi Minh City roads under half a meter of water",
-   "date": "2026-11-27",
-   "desc": "Heavy rain at peak tide leaves Ho Chi Minh City roads under half a meter of water"
-  },
-  {
-   "id": "337cd5029f3a",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/27/pexels-sims1217-1795765609-4993-1795765792.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=rhEuruUhS0UUW7Gz5KdyBg",
-   "url": "https://e.vnexpress.net/news/news/environment/ho-chi-minh-city-braces-for-heavy-rain-amid-dry-season-5149657.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Ho Chi Minh City braces for heavy rain amid dry season",
-   "date": "2026-11-27",
-   "desc": "Ho Chi Minh City braces for heavy rain amid dry season"
-  },
-  {
-   "id": "29d1f6c9dae6",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576051.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/26/world/politics/russia-ukraine-germany-merz-aid/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "‘Russia wants more than Ukraine,’ says Germany’s Merz as he defends aid for Kyiv",
-   "date": "2026-11-26",
-   "desc": "‘Russia wants more than Ukraine,’ says Germany’s Merz as he defends aid for Kyiv"
-  },
-  {
-   "id": "f16b5b0e648f",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576045.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/26/asia-pacific/xi-china-shanghai-chen-jining/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Xi unleashes China ‘earthquake’ with shock ouster of rising star",
-   "date": "2026-11-26",
-   "desc": "Xi unleashes China ‘earthquake’ with shock ouster of rising star"
   }
  ]
 }
