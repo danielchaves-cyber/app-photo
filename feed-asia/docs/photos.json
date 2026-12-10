@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T02:44:26.880Z",
+ "atualizado": "2026-12-10T19:24:46.465Z",
  "fotos": [
   {
    "id": "20714c6fa881",
@@ -90,6 +90,166 @@
    "titulo": "Vietnam International Defense Expo 2026 opens in Hanoi",
    "date": "2026-12-10",
    "desc": "Vietnam International Defense Expo 2026 opens in Hanoi"
+  },
+  {
+   "id": "54743dcb093d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578727.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/world/russia-ukraine-war-aims/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Putin doubles down on Ukraine war aims as Russians ask when it will end",
+   "date": "2026-12-10",
+   "desc": "Putin doubles down on Ukraine war aims as Russians ask when it will end"
+  },
+  {
+   "id": "e91ad63fefe2",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578726.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/society/japan-same-sex-marriage-hopes/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan’s same-sex marriage advocates pin hopes on Supreme Court",
+   "date": "2026-12-10",
+   "desc": "Japan’s same-sex marriage advocates pin hopes on Supreme Court"
+  },
+  {
+   "id": "2606888e90c6",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578716.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/world/science-health/costa-rica-blue-zone-dwindle/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Costa Rica’s famed blue zone is losing its longevity",
+   "date": "2026-12-10",
+   "desc": "Costa Rica’s famed blue zone is losing its longevity"
+  },
+  {
+   "id": "5fd3ea443294",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578677.JPG",
+   "url": "https://www.japantimes.co.jp/business/2026/12/10/private-company-trump-minerals/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "The private company at the center of Trump’s strategic minerals plan",
+   "date": "2026-12-10",
+   "desc": "The private company at the center of Trump’s strategic minerals plan"
+  },
+  {
+   "id": "cef474737e2c",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578660.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/world/russian-nuclear-blast-scientists-killed/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Russian nuclear plant blast killed scientists behind experimental military project: documents",
+   "date": "2026-12-10",
+   "desc": "Russian nuclear plant blast killed scientists behind experimental military project: documents"
+  },
+  {
+   "id": "41dc28759991",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578657.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/crime-legal/sk-chief-justice-impeach/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "South Korea parliament impeaches chief justice over martial law cases",
+   "date": "2026-12-10",
+   "desc": "South Korea parliament impeaches chief justice over martial law cases"
+  },
+  {
+   "id": "bf4bad3a3407",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578640.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/politics/north-korea-missiles-seoul-military/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "North Korea fires ballistic missiles for second straight day, Seoul says",
+   "date": "2026-12-10",
+   "desc": "North Korea fires ballistic missiles for second straight day, Seoul says"
+  },
+  {
+   "id": "1bffeb4697bf",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578648.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/victim-crime-benefits-inflation/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan to raise crime victim benefits amid inflation",
+   "date": "2026-12-10",
+   "desc": "Japan to raise crime victim benefits amid inflation"
+  },
+  {
+   "id": "16d922b8d239",
+   "img": "https://i1-vnexpress.vnecdn.net/2026/12/10/1796878222279-g281337054241674509d804e811fa05899b46726f34bdcf55-1796878466.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=y2VXKkiv_t5ORbrcc-9PMQ",
+   "url": "https://e.vnexpress.net/photo/news/vietnam-international-defense-expo-opens-with-helicopter-flypast-drone-displays-and-martial-arts-spectacle-5154634.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnam international defense expo opens with helicopter flypast, drone displays and martial arts spectacle",
+   "date": "2026-12-10",
+   "desc": "Vietnam international defense expo opens with helicopter flypast, drone displays and martial arts spectacle"
+  },
+  {
+   "id": "08ea12f7d7f8",
+   "img": "https://i1-english.vnecdn.net/2026/12/10/overseasvietnamesetaxtetthumb1-9328-7588-1796911011.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=XbW9_DHD5YqUghAv8okA_w",
+   "url": "https://e.vnexpress.net/news/news/vietnam-to-resolve-tax-problems-for-overseas-vietnamese-returning-for-lunar-new-year-5154806.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnam to resolve tax problems for overseas Vietnamese returning for Lunar New Year",
+   "date": "2026-12-10",
+   "desc": "Vietnam to resolve tax problems for overseas Vietnamese returning for Lunar New Year"
+  },
+  {
+   "id": "3293f8b45543",
+   "img": "https://i1-english.vnecdn.net/2026/12/10/eileengujackyliangthumb1500x90-9771-9850-1796903772.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=YdLXzCBapXet0RvBa82bvA",
+   "url": "https://e.vnexpress.net/news/news/olympic-champion-eileen-gu-among-top-donors-as-fund-for-slain-new-york-chef-jacky-liang-passes-10-6m-5154782.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Olympic champion Eileen Gu among top donors as fund for slain New York chef Jacky Liang passes $10.6M",
+   "date": "2026-12-10",
+   "desc": "Olympic champion Eileen Gu among top donors as fund for slain New York chef Jacky Liang passes $10.6M"
+  },
+  {
+   "id": "1554037f48cd",
+   "img": "https://i1-english.vnecdn.net/2026/12/10/michelleyeohthumb1240x744-1796-2365-7495-1796896912.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=BLnuFeG9xrqlJIrOn6ltxQ",
+   "url": "https://e.vnexpress.net/news/news/malaysian-star-michelle-yeoh-gives-25-000-to-family-of-chinese-chef-killed-in-new-york-subway-attack-5154621.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Malaysian star Michelle Yeoh gives $25,000 to family of Chinese chef killed in New York subway attack",
+   "date": "2026-12-10",
+   "desc": "Malaysian star Michelle Yeoh gives $25,000 to family of Chinese chef killed in New York subway attack"
+  },
+  {
+   "id": "2e653259e90b",
+   "img": "https://i1-english.vnecdn.net/2026/12/10/foreignoutletsdefenseexpothumb-8945-5483-1796892809.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=yobj-1Etq7S7rLe_Tf4_QA",
+   "url": "https://e.vnexpress.net/news/news/foreign-outlets-highlight-vietnam-s-push-for-self-reliant-arms-industry-at-its-largest-ever-defense-expo-5154713.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Foreign outlets highlight Vietnam's push for self-reliant arms industry at its largest-ever defense expo",
+   "date": "2026-12-10",
+   "desc": "Foreign outlets highlight Vietnam's push for self-reliant arms industry at its largest-ever defense expo"
+  },
+  {
+   "id": "3a3327ef3fac",
+   "img": "https://i1-english.vnecdn.net/2026/12/10/2hgb6frubzwws0tm6h4lplb1jdkgvo-6652-8845-1796873899.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=t9GuE9XJ5bKkJ98bgaC0LA",
+   "url": "https://e.vnexpress.net/news/news/education/french-scientist-named-rector-as-hanoi-university-targets-asia-s-top-200-5154549.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "French scientist named rector as Hanoi university targets Asia's top 200",
+   "date": "2026-12-10",
+   "desc": "French scientist named rector as Hanoi university targets Asia's top 200"
+  },
+  {
+   "id": "6d77f494cd4c",
+   "img": "https://i1-english.vnecdn.net/2026/12/10/penangdrunkdrivingthumb1500x90-3767-5791-1796886236.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=65WJqUbv_h7R6JtbTiDb2Q",
+   "url": "https://e.vnexpress.net/news/news/crime/vietnamese-woman-gets-12-years-in-malaysia-for-drunk-crash-that-killed-teen-5154614.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnamese woman gets 12 years in Malaysia for drunk crash that killed teen",
+   "date": "2026-12-10",
+   "desc": "Vietnamese woman gets 12 years in Malaysia for drunk crash that killed teen"
+  },
+  {
+   "id": "af649bfc1248",
+   "img": "https://i1-english.vnecdn.net/2026/12/09/bangkokheattouriststhumb1500x9-6479-3725-1796802602.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=QxnIDWfw1S286aniyueOxA",
+   "url": "https://e.vnexpress.net/news/news/environment/shirtless-tourists-in-bangkok-spark-debate-over-heat-and-manners-5154200.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Shirtless tourists in Bangkok spark debate over heat and manners",
+   "date": "2026-12-10",
+   "desc": "Shirtless tourists in Bangkok spark debate over heat and manners"
   },
   {
    "id": "9d882b5660c9",
@@ -2840,166 +3000,6 @@
    "titulo": "Tepco delays completion date of Niigata nuclear plant’s anti-terrorism facility",
    "date": "2026-11-27",
    "desc": "Tepco delays completion date of Niigata nuclear plant’s anti-terrorism facility"
-  },
-  {
-   "id": "e61d9ff86e1e",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576274.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/27/japan/society/older-adults-care-insurance/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Health ministry mulls raising care insurance premiums for some older adults",
-   "date": "2026-11-27",
-   "desc": "Health ministry mulls raising care insurance premiums for some older adults"
-  },
-  {
-   "id": "d5be36c97a21",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576275.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/27/japan/dolls-people-of-the-year/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Dolls depicting 2026 newsmakers showcased in Tokyo",
-   "date": "2026-11-27",
-   "desc": "Dolls depicting 2026 newsmakers showcased in Tokyo"
-  },
-  {
-   "id": "b52aa4416632",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576300.jpg",
-   "url": "https://www.japantimes.co.jp/olympics/2026/11/27/anita-defrantz-dies-ioc/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Olympic trailblazer Anita DeFrantz dies",
-   "date": "2026-11-27",
-   "desc": "Olympic trailblazer Anita DeFrantz dies"
-  },
-  {
-   "id": "24fae9b23dc0",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576258.JPG",
-   "url": "https://www.japantimes.co.jp/business/2026/11/27/australia-gas-reserve-law-lng/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Australia clears law requiring LNG exporters to keep 20% for domestic use",
-   "date": "2026-11-27",
-   "desc": "Australia clears law requiring LNG exporters to keep 20% for domestic use"
-  },
-  {
-   "id": "aca51bdd9894",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576273.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/27/economy/tokyo-inflation-november/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Faster inflation in Tokyo supports case for BOJ rate hike in December",
-   "date": "2026-11-27",
-   "desc": "Faster inflation in Tokyo supports case for BOJ rate hike in December"
-  },
-  {
-   "id": "711c34854b84",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576257.JPG",
-   "url": "https://www.japantimes.co.jp/business/2026/11/27/opec-2027-output-talks/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "OPEC+ facing tricky talks on 2027 output and capacity targets",
-   "date": "2026-11-27",
-   "desc": "OPEC+ facing tricky talks on 2027 output and capacity targets"
-  },
-  {
-   "id": "1fe6c6ac9b5e",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/26/chinapolicestationkidsthumb150-5369-2890-1795698923.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=eiaSLBGyT2EADAqhmPme5w",
-   "url": "https://e.vnexpress.net/news/news/chinese-police-station-has-watched-over-children-from-school-next-door-for-21-years-5149360.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Chinese police station has watched over children from school next door for 21 years",
-   "date": "2026-11-27",
-   "desc": "Chinese police station has watched over children from school next door for 21 years"
-  },
-  {
-   "id": "7d38f8cd8ede",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/26/malaysiaairforcemeththumb1500x-2980-1667-1795699516.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=2L8gXbmWU6_nGUineLSHWA",
-   "url": "https://e.vnexpress.net/news/news/crime/drug-syndicate-used-malaysia-s-air-force-21-times-to-smuggle-three-tonnes-of-meth-minister-5149362.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Drug syndicate used Malaysia's air force 21 times to smuggle three tonnes of meth: minister",
-   "date": "2026-11-27",
-   "desc": "Drug syndicate used Malaysia's air force 21 times to smuggle three tonnes of meth: minister"
-  },
-  {
-   "id": "d26a12ec6833",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576371.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/27/japan/kobe-vacant-condo-tax/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Kobe city government proposes tax on vacant condo units",
-   "date": "2026-11-27",
-   "desc": "Kobe city government proposes tax on vacant condo units"
-  },
-  {
-   "id": "0cb900107458",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576368.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/27/companies/suzuki-rare-metal-free-batteries/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Suzuki to domestically produce rare metal-free EV batteries",
-   "date": "2026-11-27",
-   "desc": "Suzuki to domestically produce rare metal-free EV batteries"
-  },
-  {
-   "id": "6df73ff6257d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/575672.jpg",
-   "url": "https://www.japantimes.co.jp/culture/2026/11/27/film/bunyo-ishikawa-documentary-atsunori-kawamura-interview/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "A documentarian’s painstaking portrait of Bunyo Ishikawa, the ‘Battlefield Bohemian’",
-   "date": "2026-11-27",
-   "desc": "A documentarian’s painstaking portrait of Bunyo Ishikawa, the ‘Battlefield Bohemian’"
-  },
-  {
-   "id": "8bddf41ed0b6",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576334.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/27/japan/politics/censure-motion-voted-down/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Upper House rejects censure motion against education minister",
-   "date": "2026-11-27",
-   "desc": "Upper House rejects censure motion against education minister"
-  },
-  {
-   "id": "86bb1de229c6",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576325.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/27/japan/society/japan-school-absency-record/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Number of students not attending school in Japan reaches record",
-   "date": "2026-11-27",
-   "desc": "Number of students not attending school in Japan reaches record"
-  },
-  {
-   "id": "efe3a2811edd",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576351.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/27/trump-tariff-japan/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. tariff plan has Japan asking questions and pushing back",
-   "date": "2026-11-27",
-   "desc": "U.S. tariff plan has Japan asking questions and pushing back"
-  },
-  {
-   "id": "794c1c31bca8",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576361.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/27/companies/new-sony-walkman/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Sony launches its new Walkman series, with a price tag of up to ¥655,000",
-   "date": "2026-11-27",
-   "desc": "Sony launches its new Walkman series, with a price tag of up to ¥655,000"
-  },
-  {
-   "id": "3488bcd2cfb1",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576348.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/27/japan/self-defense-forces-ai-use/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan releases new guidelines on use of AI by Self-Defense Forces",
-   "date": "2026-11-27",
-   "desc": "Japan releases new guidelines on use of AI by Self-Defense Forces"
   }
  ]
 }
