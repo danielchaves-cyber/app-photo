@@ -1,6 +1,166 @@
 {
- "atualizado": "2026-12-10T19:24:46.465Z",
+ "atualizado": "2026-12-11T10:02:58.062Z",
  "fotos": [
+  {
+   "id": "1de309d96b15",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578886.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/punch-monkey-dies/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Punch the viral monkey dies at the age of 1",
+   "date": "2026-12-11",
+   "desc": "Punch the viral monkey dies at the age of 1"
+  },
+  {
+   "id": "1b8da1b4abb1",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578881.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/11/companies/rakuten-securities-press-conference/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Rakuten Securities offers ¥2,000 to some customers affected by recent data breach",
+   "date": "2026-12-11",
+   "desc": "Rakuten Securities offers ¥2,000 to some customers affected by recent data breach"
+  },
+  {
+   "id": "eebb73c46ec2",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578853.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/sri-lankan-detainee-death-ruling/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Nagoya court awards damages in lawsuit over detained Sri Lankan woman’s death",
+   "date": "2026-12-11",
+   "desc": "Nagoya court awards damages in lawsuit over detained Sri Lankan woman’s death"
+  },
+  {
+   "id": "df9a346c763e",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578872.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/parliament-extension/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Parliament set for extension as time runs out for debate on seat-cut bill",
+   "date": "2026-12-11",
+   "desc": "Parliament set for extension as time runs out for debate on seat-cut bill"
+  },
+  {
+   "id": "495a7ed39be7",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578874.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/tax-bill-voted-down-committee/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Upper House committee likely to reject bill to cut consumption tax",
+   "date": "2026-12-11",
+   "desc": "Upper House committee likely to reject bill to cut consumption tax"
+  },
+  {
+   "id": "792549f9a522",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578867.JPG",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/11/more-sports/vikings-hold-off-patriots/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Vikings grind out 10-9 win over Patriots in defensive struggle",
+   "date": "2026-12-11",
+   "desc": "Vikings grind out 10-9 win over Patriots in defensive struggle"
+  },
+  {
+   "id": "c5925154cb8c",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578871.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/cdp-drp-reunification-talks/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "CDP and Democratic Reform Party to hold reunification talks",
+   "date": "2026-12-11",
+   "desc": "CDP and Democratic Reform Party to hold reunification talks"
+  },
+  {
+   "id": "90d51004baf7",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578866.jpg",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/11/more-sports/akira-ioane-investigation-street-violence/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Kintetsu Liners investigating former All Black Akira Ioane over violent altercation",
+   "date": "2026-12-11",
+   "desc": "Kintetsu Liners investigating former All Black Akira Ioane over violent altercation"
+  },
+  {
+   "id": "f045aef044dc",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/dji-d-1796959300.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=8FHcnEyrtZv_Btolh-ws0Q",
+   "url": "https://e.vnexpress.net/photo/traffic/steel-palm-leaf-glows-over-saigon-river-as-new-footbridge-nears-opening-5154834.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Steel palm leaf glows over Saigon River as new footbridge nears opening",
+   "date": "2026-12-11",
+   "desc": "Steel palm leaf glows over Saigon River as new footbridge nears opening"
+  },
+  {
+   "id": "1f61ef4f55e7",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/11/jahfjlad-1796979623-5396-1796979629.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=eGdI2FuPY5RDmw5qAoFMPw",
+   "url": "https://e.vnexpress.net/news/news/education/buv-honors-nearly-600-graduates-setting-benchmark-for-digital-age-skills-5154287.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "BUV honors nearly 600 graduates, setting benchmark for digital-age skills",
+   "date": "2026-12-11",
+   "desc": "BUV honors nearly 600 graduates, setting benchmark for digital-age skills"
+  },
+  {
+   "id": "248429508439",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/11/singaporeansexitbanthumb1360x8-2749-6761-1796975424.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=cHCXVPsJL-ieR9sRwwc__A",
+   "url": "https://e.vnexpress.net/news/news/52-singaporeans-barred-from-leaving-vietnam-over-tax-obligations-5155078.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "52 Singaporeans barred from leaving Vietnam over tax obligations",
+   "date": "2026-12-11",
+   "desc": "52 Singaporeans barred from leaving Vietnam over tax obligations"
+  },
+  {
+   "id": "2e6143d29b62",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/11/ap26344474434515-1796974612-9925-1796974814.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=mIYBDOg6_m4eBEYJmKvlGA",
+   "url": "https://e.vnexpress.net/news/news/environment/maldives-shuts-schools-halts-tourism-operations-ahead-of-first-cyclone-in-150-years-5155070.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Maldives shuts schools, halts tourism operations ahead of first cyclone in 150 years",
+   "date": "2026-12-11",
+   "desc": "Maldives shuts schools, halts tourism operations ahead of first cyclone in 150 years"
+  },
+  {
+   "id": "37b600cc5a93",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/11/nathanareboucasaksqbq1scuunspl-7598-6432-1796971199.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=_wZ9IDSj_utpG4nBzi4ILw",
+   "url": "https://e.vnexpress.net/news/news/crime/chinese-man-jailed-for-stealing-credit-card-on-hcmc-flight-to-singapore-5155050.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Chinese man jailed for stealing credit card on HCMC flight to Singapore",
+   "date": "2026-12-11",
+   "desc": "Chinese man jailed for stealing credit card on HCMC flight to Singapore"
+  },
+  {
+   "id": "459d5cb17ff1",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/10/phuquocphoenixterminalthumb150-7956-8361-1796912961.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=4HrXTmneICCILuvoMwxjHQ",
+   "url": "https://e.vnexpress.net/news/news/traffic/fire-phoenix-airport-terminal-takes-shape-on-vietnam-s-largest-island-ahead-of-apec-2027-5154813.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "'Fire phoenix' airport terminal takes shape on Vietnam's largest island ahead of APEC 2027",
+   "date": "2026-12-11",
+   "desc": "'Fire phoenix' airport terminal takes shape on Vietnam's largest island ahead of APEC 2027"
+  },
+  {
+   "id": "5a96d699eccf",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/11/img-jpeg-1796957656-5606-1796957929.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=zWxuDbzvAcrPkx-6qYdT-A",
+   "url": "https://e.vnexpress.net/news/news/crime/vietnamese-couple-probed-for-livestreaming-sexual-acts-for-money-5154948.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnamese couple probed for livestreaming sexual acts for money",
+   "date": "2026-12-11",
+   "desc": "Vietnamese couple probed for livestreaming sexual acts for money"
+  },
+  {
+   "id": "9f9e99633d76",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/11/siblingsdeclareddeadthumb1491x-2662-8486-1796922425.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=27_dFQR7Etve0sOgOCClGg",
+   "url": "https://e.vnexpress.net/news/news/crime/siblings-get-life-decades-in-prison-for-having-8-relatives-declared-dead-to-claim-3m-family-home-5154841.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Siblings get life, decades in prison for having 8 relatives declared dead to claim $3M family home",
+   "date": "2026-12-11",
+   "desc": "Siblings get life, decades in prison for having 8 relatives declared dead to claim $3M family home"
+  },
   {
    "id": "20714c6fa881",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578001.png",
@@ -2840,166 +3000,6 @@
    "titulo": "Floods inundate Vietnam's tourist cities Nha Trang and Quy Nhon after heavy rain",
    "date": "2026-11-28",
    "desc": "Floods inundate Vietnam's tourist cities Nha Trang and Quy Nhon after heavy rain"
-  },
-  {
-   "id": "a868d9b1a613",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/27/incheonairportaihubawardthumb1-9381-3822-1795768873.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=UI_kCACj23Ny8ozauRS-rw",
-   "url": "https://e.vnexpress.net/news/news/traffic/asian-airport-wins-global-innovation-award-for-plan-to-turn-unused-land-into-447m-ai-hub-5149681.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Asian airport wins global innovation award for plan to turn unused land into $447M AI hub",
-   "date": "2026-11-28",
-   "desc": "Asian airport wins global innovation award for plan to turn unused land into $447M AI hub"
-  },
-  {
-   "id": "3cf679ebbd03",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/28/centralvietnamfloodsthumb1500x-1966-5153-1795862729.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ortl17vpXU5yQIrBy4Jd3Q",
-   "url": "https://e.vnexpress.net/news/news/environment/nearly-1-700-homes-underwater-as-torrential-rain-lashes-central-vietnam-5149988.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Nearly 1,700 homes underwater as torrential rain lashes central Vietnam",
-   "date": "2026-11-28",
-   "desc": "Nearly 1,700 homes underwater as torrential rain lashes central Vietnam"
-  },
-  {
-   "id": "3c17f9749700",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/28/images-1795858447-2820-1795858462.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=HPAxrkBnEA1PVihZ9V2nog",
-   "url": "https://e.vnexpress.net/news/news/environment/after-decades-of-flooding-southern-ho-chi-minh-city-streets-stay-dry-as-new-gates-hold-back-high-tides-5149977.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "After decades of flooding, southern Ho Chi Minh City streets stay dry as new gates hold back high tides",
-   "date": "2026-11-28",
-   "desc": "After decades of flooding, southern Ho Chi Minh City streets stay dry as new gates hold back high tides"
-  },
-  {
-   "id": "23a6c127f435",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/11/28/anh-jfif-1795832818-7206-1795832882.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=kaFDCSoIDyWIYu7_SjA-UQ",
-   "url": "https://e.vnexpress.net/news/news/traffic/vietnam-city-plans-trial-of-flying-taxis-in-mid-2027-5149934.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam city plans trial of flying taxis in mid-2027",
-   "date": "2026-11-28",
-   "desc": "Vietnam city plans trial of flying taxis in mid-2027"
-  },
-  {
-   "id": "3efac4824a8e",
-   "img": "https://i1-english.vnecdn.net/2026/11/28/1795852228554-1795876446-3336-1795876456.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=iRy7Zkn2aScwUOSvU5zZbw",
-   "url": "https://e.vnexpress.net/news/news/politics/vietnam-pm-proposes-three-links-to-build-joint-production-base-with-cambodia-laos-myanmar-5148822.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam PM proposes three links to build joint production base with Cambodia, Laos, Myanmar",
-   "date": "2026-11-28",
-   "desc": "Vietnam PM proposes three links to build joint production base with Cambodia, Laos, Myanmar"
-  },
-  {
-   "id": "96640f98db7b",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576461.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/11/29/more-sports/ilia-malinin-nhk-trophy/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Ilia Malinin overcomes dizziness to skate to victory at NHK Trophy",
-   "date": "2026-11-28",
-   "desc": "Ilia Malinin overcomes dizziness to skate to victory at NHK Trophy"
-  },
-  {
-   "id": "606255e336ef",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576460.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/29/world/iran-starlink-us-attacks/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Iran used Starlink in attacks on U.S. forces, report says",
-   "date": "2026-11-28",
-   "desc": "Iran used Starlink in attacks on U.S. forces, report says"
-  },
-  {
-   "id": "045e4c9db972",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576453.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/29/world/earthquake-aftershocks-los-angeles/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Earthquake and multiple aftershocks rattle Los Angeles",
-   "date": "2026-11-28",
-   "desc": "Earthquake and multiple aftershocks rattle Los Angeles"
-  },
-  {
-   "id": "8ebcb763d8e7",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/575883.jpg",
-   "url": "https://www.japantimes.co.jp/life/2026/11/29/food-drink/kamikawa-taisetsu-sake-hokkaido-traditional-kioke-brewing/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "For Kamikawa Taisetsu, sake and community go hand in hand",
-   "date": "2026-11-28",
-   "desc": "For Kamikawa Taisetsu, sake and community go hand in hand"
-  },
-  {
-   "id": "95a23cccb617",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/575720.jpg",
-   "url": "https://www.japantimes.co.jp/culture/2026/11/29/film/the-day-after-sunday/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "A holiday from hell unspools in ‘The Day After Sunday’",
-   "date": "2026-11-28",
-   "desc": "A holiday from hell unspools in ‘The Day After Sunday’"
-  },
-  {
-   "id": "3619849fddcb",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576087.jpg",
-   "url": "https://www.japantimes.co.jp/life/2026/11/29/food-drink/coffee-kyoto-tofukuji-machiya-kominka/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "New coffee, old buildings in this underexplored Kyoto corner",
-   "date": "2026-11-28",
-   "desc": "New coffee, old buildings in this underexplored Kyoto corner"
-  },
-  {
-   "id": "c58311e8c08f",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576449.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/politics/taiwan-dpp-local-elections/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Taiwan’s ruling party flips key city in decade-best local vote",
-   "date": "2026-11-28",
-   "desc": "Taiwan’s ruling party flips key city in decade-best local vote"
-  },
-  {
-   "id": "a8d5a374d033",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/27/pexels-georgemorina-1795764470-1614-1795767463.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=1mv-SydWcjCCJIpJhJoT0w",
-   "url": "https://e.vnexpress.net/news/news/education/uk-student-visa-refusals-hit-decade-high-5149644.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "UK student visa refusals hit decade high",
-   "date": "2026-11-28",
-   "desc": "UK student visa refusals hit decade high"
-  },
-  {
-   "id": "3bc3773a8356",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576250.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/27/asia-pacific/ukraine-north-korea-missiles/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Ukraine says North Korea temporarily halted missile shipments to ally Russia",
-   "date": "2026-11-27",
-   "desc": "Ukraine says North Korea temporarily halted missile shipments to ally Russia"
-  },
-  {
-   "id": "7ec91be85b96",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576280.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/27/japan/society/foreign-travelers-drink-spiking/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Britain warns young male visitors of drink-spiking risk in Tokyo",
-   "date": "2026-11-27",
-   "desc": "Britain warns young male visitors of drink-spiking risk in Tokyo"
-  },
-  {
-   "id": "d522abcc70c1",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576276.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/27/companies/tepco-kashiwazaki-kariwa-delay-antiterrorism/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Tepco delays completion date of Niigata nuclear plant’s anti-terrorism facility",
-   "date": "2026-11-27",
-   "desc": "Tepco delays completion date of Niigata nuclear plant’s anti-terrorism facility"
   }
  ]
 }
