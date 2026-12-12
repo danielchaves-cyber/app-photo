@@ -1,6 +1,116 @@
 {
- "atualizado": "2026-12-11T10:02:58.062Z",
+ "atualizado": "2026-12-12T05:36:20.767Z",
  "fotos": [
+  {
+   "id": "4e9066662382",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578934.JPG",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/12/more-sports/anthony-joshua-beats-tyson-fury/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Anthony Joshua outlasts Tyson Fury as ‘Battle of Britain’ fails to live up to hype",
+   "date": "2026-12-12",
+   "desc": "Anthony Joshua outlasts Tyson Fury as ‘Battle of Britain’ fails to live up to hype"
+  },
+  {
+   "id": "dce43991d5e9",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578932.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/politics/xi-china-fourth-term-purges-analysis/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "The loneliness of power in Xi’s China",
+   "date": "2026-12-12",
+   "desc": "The loneliness of power in Xi’s China"
+  },
+  {
+   "id": "957060de1e77",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578917.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "U.S. Congress passes funding bill to avert Christmas shutdown",
+   "date": "2026-12-12",
+   "desc": "U.S. Congress passes funding bill to avert Christmas shutdown"
+  },
+  {
+   "id": "9e25ef19c9cd",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578929.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/12/japan/society/osaka-arson-victim-sister-picture-book/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "‘A kinder place’: Sister of Osaka arson victim calls for dialogue in picture book",
+   "date": "2026-12-12",
+   "desc": "‘A kinder place’: Sister of Osaka arson victim calls for dialogue in picture book"
+  },
+  {
+   "id": "2d62b50174a8",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578927.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/migrants-malaysia-myanmar/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Nearly 1,500 migrants sent back by Malaysia arrive in Myanmar",
+   "date": "2026-12-12",
+   "desc": "Nearly 1,500 migrants sent back by Malaysia arrive in Myanmar"
+  },
+  {
+   "id": "e9d3e5556cc5",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578924.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/science-health/font-frustrate-ai-bots/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Australian researchers create font to frustrate AI bots",
+   "date": "2026-12-12",
+   "desc": "Australian researchers create font to frustrate AI bots"
+  },
+  {
+   "id": "210080a0944e",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578923.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/12/world/politics/supreme-court-trump-us-attorneys/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "U.S. Supreme Court to weigh Trump’s power to tap acting U.S. attorneys",
+   "date": "2026-12-12",
+   "desc": "U.S. Supreme Court to weigh Trump’s power to tap acting U.S. attorneys"
+  },
+  {
+   "id": "4de278fc0a6e",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578925.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/12/world/science-health/france-exhume-william-the-conqueror/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "France to exhume remains of William the Conqueror in 2027",
+   "date": "2026-12-12",
+   "desc": "France to exhume remains of William the Conqueror in 2027"
+  },
+  {
+   "id": "94ab53b4599b",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/upenn4-1796117224-8426-1796117507.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=MOVF74bi2OxLrd0Q9W64TQ",
+   "url": "https://e.vnexpress.net/news/news/education/lesser-known-us-universities-outrank-harvard-princeton-in-top-25-for-high-paying-jobs-5154166.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Lesser-known US universities outrank Harvard, Princeton in top 25 for high-paying jobs",
+   "date": "2026-12-12",
+   "desc": "Lesser-known US universities outrank Harvard, Princeton in top 25 for high-paying jobs"
+  },
+  {
+   "id": "51f1930f439e",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/12/vna-potal-tong-bi-thu-chu-1797-3347-8589-1797045512.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ggfTJz6A2pWYVCq85-C-kg",
+   "url": "https://e.vnexpress.net/news/news/education/hcmc-ward-to-pilot-teaching-math-sciences-in-english-and-french-at-4-public-schools-5155333.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "HCMC ward to pilot teaching math, sciences in English and French at 4 public schools",
+   "date": "2026-12-12",
+   "desc": "HCMC ward to pilot teaching math, sciences in English and French at 4 public schools"
+  },
+  {
+   "id": "5194f21c44a8",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/12/vna-potal-tong-bi-thu-chu-1797-9944-8565-1797044516.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ufENSu_hl4bxJSIv-QcW5A",
+   "url": "https://e.vnexpress.net/news/news/politics/vietnam-top-leader-departs-for-g20-summit-bilateral-engagements-in-us-5155317.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnam top leader departs for G20 Summit, bilateral engagements in US",
+   "date": "2026-12-12",
+   "desc": "Vietnam top leader departs for G20 Summit, bilateral engagements in US"
+  },
   {
    "id": "1de309d96b15",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578886.jpg",
@@ -160,6 +270,56 @@
    "titulo": "Siblings get life, decades in prison for having 8 relatives declared dead to claim $3M family home",
    "date": "2026-12-11",
    "desc": "Siblings get life, decades in prison for having 8 relatives declared dead to claim $3M family home"
+  },
+  {
+   "id": "4f68969c37c1",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/12/9af3cfd3e967ea7bd1bbb9cdf14bce-3114-4955-1797032546.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ZS9nDj_SF3R_h2V9DO0GPg",
+   "url": "https://e.vnexpress.net/news/news/hacker-says-posts-documents-of-world-leaders-royals-and-tech-billionaires-in-immigration-breach-5153834.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Hacker says posts documents of world leaders, royals and tech billionaires in immigration breach",
+   "date": "2026-12-11",
+   "desc": "Hacker says posts documents of world leaders, royals and tech billionaires in immigration breach"
+  },
+  {
+   "id": "314580856d59",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/john-cameron-ppjpcypkzjo-unspl-4747-7926-1797031809.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=TVPxg848O2_l5ia91DQBVg",
+   "url": "https://e.vnexpress.net/news/news/traffic/vietnam-targets-domestic-production-of-high-speed-rails-5155251.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnam targets domestic production of high-speed rails",
+   "date": "2026-12-11",
+   "desc": "Vietnam targets domestic production of high-speed rails"
+  },
+  {
+   "id": "440672205971",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/04/bangkokkearneythumb1500x900-17-1274-4434-1796377184.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=vuA3breBdG8HuOqO441gIA",
+   "url": "https://e.vnexpress.net/news/news/bangkok-joins-singapore-as-southeast-asia-s-only-top-30-global-cities-5152478.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Bangkok joins Singapore as Southeast Asia's only top-30 global cities",
+   "date": "2026-12-11",
+   "desc": "Bangkok joins Singapore as Southeast Asia's only top-30 global cities"
+  },
+  {
+   "id": "fd8004e27c42",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/11/tashakostyukpkkuizxqv8unsplash-9747-2571-1796968162.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=6YMNOIHF5N7HvJF2NJA7tg",
+   "url": "https://e.vnexpress.net/news/news/singaporean-tourist-pledges-15-000-annually-to-china-hospital-after-doctors-save-his-life-5154610.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Singaporean tourist pledges $15,000 annually to China hospital after doctors save his life",
+   "date": "2026-12-11",
+   "desc": "Singaporean tourist pledges $15,000 annually to China hospital after doctors save his life"
+  },
+  {
+   "id": "48bc8884b3e7",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/10/pexelsugurtandogan34214996-179-7909-9772-1796891772.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=StCgwmCGTYBbu1AXEyyEYA",
+   "url": "https://e.vnexpress.net/news/news/brainteaser/which-asian-country-has-the-world-s-highest-proportion-of-immigrants-5154288.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Which Asian country has the world's highest proportion of immigrants?",
+   "date": "2026-12-11",
+   "desc": "Which Asian country has the world's highest proportion of immigrants?"
   },
   {
    "id": "20714c6fa881",
@@ -2840,166 +3000,6 @@
    "titulo": "Russian military flotilla bound for Libya turns around after sinking of warship",
    "date": "2026-11-28",
    "desc": "Russian military flotilla bound for Libya turns around after sinking of warship"
-  },
-  {
-   "id": "6681a2bf5764",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/28/576435.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/28/world/hackers-us-air-force-computing-platform/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Hackers breach U.S. Air Force flagship Cloud One computing platform",
-   "date": "2026-11-28",
-   "desc": "Hackers breach U.S. Air Force flagship Cloud One computing platform"
-  },
-  {
-   "id": "23b7f93e0544",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/28/576434.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/28/world/crime-legal/mexico-us-combat-drug-cartels/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Mexico and U.S. combat drug cartels together as Trump pressure looms large",
-   "date": "2026-11-28",
-   "desc": "Mexico and U.S. combat drug cartels together as Trump pressure looms large"
-  },
-  {
-   "id": "18fe4bea172a",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/28/576433.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/28/world/us-military-fires-ship-iran-blockade/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. military fires on ship violating Iran blockade",
-   "date": "2026-11-28",
-   "desc": "U.S. military fires on ship violating Iran blockade"
-  },
-  {
-   "id": "42de15396d28",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/28/576432.JPG",
-   "url": "https://www.japantimes.co.jp/business/2026/11/28/tech/openai-apple-pressured-suppliers/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "OpenAI says Apple pressured suppliers to shun its devices",
-   "date": "2026-11-28",
-   "desc": "OpenAI says Apple pressured suppliers to shun its devices"
-  },
-  {
-   "id": "0ef8c253864e",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/28/576431.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/28/world/son-hamas-chief-survives-israeli-strike/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Son of Hamas chief survives Israeli strike, militant group says",
-   "date": "2026-11-28",
-   "desc": "Son of Hamas chief survives Israeli strike, militant group says"
-  },
-  {
-   "id": "5e7a78e00768",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/27/1280px-board-of-k3-1795767728-7246-1795767737.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=oTWrCjgNC1saAom4pRfqjQ",
-   "url": "https://e.vnexpress.net/news/news/traffic/china-mongolia-russia-train-route-welcomes-passengers-again-after-six-year-suspension-5149688.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "China, Mongolia, Russia train route welcomes passengers again after six-year suspension",
-   "date": "2026-11-28",
-   "desc": "China, Mongolia, Russia train route welcomes passengers again after six-year suspension"
-  },
-  {
-   "id": "dbfce70d3303",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/27/233a9721-1795797973.webp?w=900&h=0&q=100&dpr=1&fit=crop&s=_6PR9x9bpZcB7kybV9H0Ww",
-   "url": "https://e.vnexpress.net/photo/news/inside-hcmcs-31m-exhibition-center-recently-opened-5149823.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Inside HCMC's $31M exhibition center recently opened",
-   "date": "2026-11-28",
-   "desc": "Inside HCMC's $31M exhibition center recently opened"
-  },
-  {
-   "id": "201e9bbc8a3c",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/27/norseatlanticthumb1500x900-179-9826-7075-1795768012.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=3VPuDGeyKzHigz7UwU5LaQ",
-   "url": "https://e.vnexpress.net/news/news/traffic/norwegian-long-haul-budget-airline-halts-all-flights-putting-bangkok-and-phuket-winter-services-in-doubt-5149680.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Norwegian long-haul budget airline halts all flights, putting Bangkok and Phuket winter services in doubt",
-   "date": "2026-11-28",
-   "desc": "Norwegian long-haul budget airline halts all flights, putting Bangkok and Phuket winter services in doubt"
-  },
-  {
-   "id": "a508b0afc2f5",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/25/chinaphdshighschoolthumb1080x6-1940-2165-1795591978.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=hY-D6_MmZUxyQGf-h6K31A",
-   "url": "https://e.vnexpress.net/news/news/education/chinese-phds-from-tsinghua-cambridge-are-ending-up-as-high-school-teachers-5148727.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Chinese PhDs from Tsinghua, Cambridge are ending up as high school teachers",
-   "date": "2026-11-28",
-   "desc": "Chinese PhDs from Tsinghua, Cambridge are ending up as high school teachers"
-  },
-  {
-   "id": "0208f5ba23ed",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576297.jpg",
-   "url": "https://www.japantimes.co.jp/culture/2026/11/28/tv-streaming/vivant-season-2-controversies/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "How spy drama ‘Vivant’ set off a furor — and a fervor",
-   "date": "2026-11-28",
-   "desc": "How spy drama ‘Vivant’ set off a furor — and a fervor"
-  },
-  {
-   "id": "d8389c2980ee",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/28/576447.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/28/japan/society/japan-births-rise/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Number of births in Japan rises for the first time in 11 years",
-   "date": "2026-11-28",
-   "desc": "Number of births in Japan rises for the first time in 11 years"
-  },
-  {
-   "id": "a7d3d0fee7b1",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/28/576446.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/11/28/more-sports/bronson-reed-wwe-wrestling/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "WWE star Bronson Reed dies at 38",
-   "date": "2026-11-28",
-   "desc": "WWE star Bronson Reed dies at 38"
-  },
-  {
-   "id": "91621a00b291",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/28/576444.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/28/japan/japan-nuclear-submarines-security-documents/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan expected to push for debate on nuclear subs in security document revisions",
-   "date": "2026-11-28",
-   "desc": "Japan expected to push for debate on nuclear subs in security document revisions"
-  },
-  {
-   "id": "9ef249403f6f",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/28/576440.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/28/world/science-health/deepest-explosive-volcanic-eruption/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Evidence of deepest explosive volcanic eruption found in Pacific trench",
-   "date": "2026-11-28",
-   "desc": "Evidence of deepest explosive volcanic eruption found in Pacific trench"
-  },
-  {
-   "id": "b53a5ff720aa",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/28/499925199-n-1795836021-5879-1795836458.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=2t9Ht3kbjFJ0aHAb5mKF4g",
-   "url": "https://e.vnexpress.net/news/news/education/australian-universities-cut-jobs-as-international-student-numbers-decline-5149898.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Australian universities cut jobs as international student numbers decline",
-   "date": "2026-11-28",
-   "desc": "Australian universities cut jobs as international student numbers decline"
-  },
-  {
-   "id": "516d997de257",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/11/28/1795857770420-1566247374512513913-1566247374512513913-28e47e30f25ee8004a9efbdb05a9f995-1795857803.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=yaC6x5gRtVVgYnSiiDNBRA",
-   "url": "https://e.vnexpress.net/photo/environment/floods-inundate-vietnams-tourist-cities-nha-trang-and-quy-nhon-after-heavy-rain-5150034.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Floods inundate Vietnam's tourist cities Nha Trang and Quy Nhon after heavy rain",
-   "date": "2026-11-28",
-   "desc": "Floods inundate Vietnam's tourist cities Nha Trang and Quy Nhon after heavy rain"
   }
  ]
 }
