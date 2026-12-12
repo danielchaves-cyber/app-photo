@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T05:36:20.767Z",
+ "atualizado": "2026-12-12T23:53:40.128Z",
  "fotos": [
   {
    "id": "4e9066662382",
@@ -110,6 +110,136 @@
    "titulo": "Vietnam top leader departs for G20 Summit, bilateral engagements in US",
    "date": "2026-12-12",
    "desc": "Vietnam top leader departs for G20 Summit, bilateral engagements in US"
+  },
+  {
+   "id": "42631480b84d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578935.jpeg",
+   "url": "https://www.japantimes.co.jp/life/2026/12/13/food-drink/kiyosumi-shirakawa-dining-restaurants-bars/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "What to eat and drink in Kiyosumi-Shirakawa",
+   "date": "2026-12-12",
+   "desc": "What to eat and drink in Kiyosumi-Shirakawa"
+  },
+  {
+   "id": "c2675e8bb741",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578899.jpeg",
+   "url": "https://www.japantimes.co.jp/life/2026/12/13/food-drink/saizeriya-italian-wines/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "At Saizeriya, never judge a wine by its pseudo-Renaissance art label",
+   "date": "2026-12-12",
+   "desc": "At Saizeriya, never judge a wine by its pseudo-Renaissance art label"
+  },
+  {
+   "id": "8256dc142e38",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/578939.JPG",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/13/more-sports/joshua-fury-ponder-future/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Anthony Joshua and Tyson Fury head into uncertain futures after blockbuster clash",
+   "date": "2026-12-12",
+   "desc": "Anthony Joshua and Tyson Fury head into uncertain futures after blockbuster clash"
+  },
+  {
+   "id": "0de0d4fee9b9",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/578938.jpg",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/13/more-sports/shimada-wins-grand-prix-final/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Mao Shimada captures gold at Grand Prix Final as Japan sweeps podium",
+   "date": "2026-12-12",
+   "desc": "Mao Shimada captures gold at Grand Prix Final as Japan sweeps podium"
+  },
+  {
+   "id": "97c9538f9636",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/578678.jpg",
+   "url": "https://www.japantimes.co.jp/culture/2026/12/13/stage/japanese-theater-2026/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "It was a small world for Japan’s stages in 2026",
+   "date": "2026-12-12",
+   "desc": "It was a small world for Japan’s stages in 2026"
+  },
+  {
+   "id": "7143ee72ea3a",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578937.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Blasts at Serbia factory injure hundreds and force evacuations",
+   "date": "2026-12-12",
+   "desc": "Blasts at Serbia factory injure hundreds and force evacuations"
+  },
+  {
+   "id": "9fe7e9c860a6",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578936.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/12/japan/japan-defense-spending-us-reaction/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "U.S. ‘encouraged’ by Japan defense spending plan, but says more work ahead",
+   "date": "2026-12-12",
+   "desc": "U.S. ‘encouraged’ by Japan defense spending plan, but says more work ahead"
+  },
+  {
+   "id": "b90f0256a5ca",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/12/singaporecarsunpaidfinesthumb1-1248-4477-1797048833.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=EC_z6NV9wTjuZG3lHNik1g",
+   "url": "https://e.vnexpress.net/news/news/traffic/singapore-cars-owe-malaysia-1m-in-traffic-fines-must-pay-before-leaving-from-january-5155325.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Singapore cars owe Malaysia $1M in traffic fines, must pay before leaving from January",
+   "date": "2026-12-12",
+   "desc": "Singapore cars owe Malaysia $1M in traffic fines, must pay before leaving from January"
+  },
+  {
+   "id": "fc380f58807a",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/12/l1210143-jpg-1797046049-6546-1797046412.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=McIqd2lBTSPnJif9WgXN6w",
+   "url": "https://e.vnexpress.net/news/news/ai-threatens-18-million-jobs-while-agriculture-construction-drive-employment-growth-5155102.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "AI threatens 18 million jobs while agriculture, construction drive employment growth",
+   "date": "2026-12-12",
+   "desc": "AI threatens 18 million jobs while agriculture, construction drive employment growth"
+  },
+  {
+   "id": "498a0597fb44",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/12/harvardvietnamstudiesthumb1500-2538-7827-1797043908.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=4LI9inEli4txEcx5D3gfXA",
+   "url": "https://e.vnexpress.net/news/news/education/america-s-oldest-university-launches-program-to-study-vietnam-from-business-to-city-planning-5155083.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "America's oldest university launches program to study Vietnam, from business to city planning",
+   "date": "2026-12-12",
+   "desc": "America's oldest university launches program to study Vietnam, from business to city planning"
+  },
+  {
+   "id": "fd2b1311430a",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/btt-1797058391.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=irRCn_Zm968f9q54hO6hag",
+   "url": "https://e.vnexpress.net/photo/news/thousands-queue-to-touch-missiles-tanks-and-drones-at-vietnams-largest-ever-defense-expo-5155409.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Thousands queue to touch missiles, tanks and drones at Vietnam's largest-ever defense expo",
+   "date": "2026-12-12",
+   "desc": "Thousands queue to touch missiles, tanks and drones at Vietnam's largest-ever defense expo"
+  },
+  {
+   "id": "045f8727e6ed",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/us-army-1-9-JPG-1796819773.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=5VW6SirXjbUTAhVL5WusUA",
+   "url": "https://e.vnexpress.net/photo/news/us-rocket-launcher-that-can-fire-six-guided-rockets-in-under-a-minute-makes-vietnam-debut-5155386.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "US rocket launcher that can fire six guided rockets in under a minute makes Vietnam debut",
+   "date": "2026-12-12",
+   "desc": "US rocket launcher that can fire six guided rockets in under a minute makes Vietnam debut"
+  },
+  {
+   "id": "49c350ebb432",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/11/9-jpeg-1796960931-5145-1796961135.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=vGflcy2NP7yE_5LgMyEOmA",
+   "url": "https://e.vnexpress.net/news/news/traffic/harry-potter-themed-hogwarts-express-to-arrive-at-bangkok-station-this-christmas-5154981.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Harry Potter-themed Hogwarts Express to arrive at Bangkok station this Christmas",
+   "date": "2026-12-12",
+   "desc": "Harry Potter-themed Hogwarts Express to arrive at Bangkok station this Christmas"
   },
   {
    "id": "1de309d96b15",
@@ -2870,136 +3000,6 @@
    "titulo": "Foreign residents in Japan hit the books as JLPT scores take on fresh importance",
    "date": "2026-11-29",
    "desc": "Foreign residents in Japan hit the books as JLPT scores take on fresh importance"
-  },
-  {
-   "id": "9edcd20d67ed",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576475.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/29/japan/science-health/south-koreans-buy-mounjaro-in-japan/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "South Koreans flock to Japan to buy Mounjaro with easing of import ban",
-   "date": "2026-11-29",
-   "desc": "South Koreans flock to Japan to buy Mounjaro with easing of import ban"
-  },
-  {
-   "id": "fb1833df4d9c",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576439.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/11/29/soccer/spain-morocco-world-cup-final-2030/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Spain’s plans to host 2030 World Cup final faces unexpected challenge from Morocco",
-   "date": "2026-11-29",
-   "desc": "Spain’s plans to host 2030 World Cup final faces unexpected challenge from Morocco"
-  },
-  {
-   "id": "a5f17a8e0fd4",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576545.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/politics/south-korea-china-intelligence-taiwan/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "South Korea spy agency denies offering China intel on Taiwan",
-   "date": "2026-11-29",
-   "desc": "South Korea spy agency denies offering China intel on Taiwan"
-  },
-  {
-   "id": "bf2a9530eb32",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/29/tolamphuquocapecthumb1020x612-6824-6681-1795962760.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=aMIYQ__RLYJW9cMmavJ4UQ",
-   "url": "https://e.vnexpress.net/news/news/vietnam-s-top-leader-predicts-very-large-wave-of-tourism-to-phu-quoc-after-apec-2027-5150294.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam's top leader predicts 'very large wave' of tourism to Phu Quoc after APEC 2027",
-   "date": "2026-11-29",
-   "desc": "Vietnam's top leader predicts 'very large wave' of tourism to Phu Quoc after APEC 2027"
-  },
-  {
-   "id": "a42d172b9e65",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/11/23/710745867-n-jpeg-1795425767-7316-1795426110.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=gVMvGy-n1NKalkDc9IOfiQ",
-   "url": "https://e.vnexpress.net/news/news/education/these-college-majors-have-lowest-unemployment-rates-in-us-5148117.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "These college majors have lowest unemployment rates in US",
-   "date": "2026-11-29",
-   "desc": "These college majors have lowest unemployment rates in US"
-  },
-  {
-   "id": "6cd96d92cbff",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/29/longthanhacvdefectsthumb1500x9-6606-4293-1795947774.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=vKdMsEY8ctsz413ogvSkBA",
-   "url": "https://e.vnexpress.net/news/news/traffic/developer-of-vietnam-s-largest-airport-long-thanh-ordered-to-vouch-for-every-flawed-work-item-5150251.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Developer of Vietnam's largest airport Long Thanh ordered to vouch for every flawed work item",
-   "date": "2026-11-29",
-   "desc": "Developer of Vietnam's largest airport Long Thanh ordered to vouch for every flawed work item"
-  },
-  {
-   "id": "fdf62157bc99",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/11/29/wm1-dji-fly-photo-jpg_1795934946-1795940025.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=EKe0IIk3rlDGHjp3H0xBjg",
-   "url": "https://e.vnexpress.net/photo/traffic/2000-train-passengers-switch-to-buses-as-landslide-cuts-vietnams-main-railway-5150257.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "2,000 train passengers switch to buses as landslide cuts Vietnam's main railway",
-   "date": "2026-11-29",
-   "desc": "2,000 train passengers switch to buses as landslide cuts Vietnam's main railway"
-  },
-  {
-   "id": "fef1a1fbfae1",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/29/ninhbinhchurchfirethumb960x576-6406-3077-1795931566.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Cly3ilGyM3y9yTI_9fp-Ig",
-   "url": "https://e.vnexpress.net/news/news/fire-tears-through-century-old-catholic-church-in-northern-vietnam-5150205.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Fire tears through century-old Catholic church in northern Vietnam",
-   "date": "2026-11-29",
-   "desc": "Fire tears through century-old Catholic church in northern Vietnam"
-  },
-  {
-   "id": "248eb14c6f08",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576592.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/30/world/politics/europe-spain-sanchez-defeated/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Europe loses its loudest leftwing leader as Spain’s Sanchez defeated",
-   "date": "2026-11-29",
-   "desc": "Europe loses its loudest leftwing leader as Spain’s Sanchez defeated"
-  },
-  {
-   "id": "be75e6694119",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/27/phuket7elevenitaliantouriststh-9677-5224-1795773245.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=_DFDTY7QAbzr75ml8XPH0w",
-   "url": "https://e.vnexpress.net/news/news/crime/3-italian-tourists-accused-of-shoplifting-at-phuket-7-eleven-get-cornered-by-bystanders-5149731.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "3 Italian tourists accused of shoplifting at Phuket 7-Eleven get cornered by bystanders",
-   "date": "2026-11-28",
-   "desc": "3 Italian tourists accused of shoplifting at Phuket 7-Eleven get cornered by bystanders"
-  },
-  {
-   "id": "2da817a5aeeb",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/28/576441.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/28/asia-pacific/politics/seoul-north-korea-kim-visit-china/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Seoul monitoring signs of possible visit to China by North Korea’s Kim",
-   "date": "2026-11-28",
-   "desc": "Seoul monitoring signs of possible visit to China by North Korea’s Kim"
-  },
-  {
-   "id": "eaa7cf28ba41",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/28/576437.JPG",
-   "url": "https://www.japantimes.co.jp/business/2026/11/28/tech/north-korea-money-laundering-binance/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "North Korean launderers turn to little-known crypto services to move Binance haul: researchers",
-   "date": "2026-11-28",
-   "desc": "North Korean launderers turn to little-known crypto services to move Binance haul: researchers"
-  },
-  {
-   "id": "8f1a29b724ce",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/28/576436.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/28/world/russian-military-flotilla-libya-turns-around/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Russian military flotilla bound for Libya turns around after sinking of warship",
-   "date": "2026-11-28",
-   "desc": "Russian military flotilla bound for Libya turns around after sinking of warship"
   }
  ]
 }
