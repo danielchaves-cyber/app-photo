@@ -1,6 +1,126 @@
 {
- "atualizado": "2026-12-13T12:47:03.364Z",
+ "atualizado": "2026-12-14T06:14:33.736Z",
  "fotos": [
+  {
+   "id": "cb7b40dd355c",
+   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/899c50f6-9487-4375-aa5d-4071024506a8_d1891232.jpg?itok=ZrtaahCO&v=1797217085",
+   "url": "https://www.scmp.com/news/china/politics/article/3377928/14-dead-rescuers-mobilised-after-58-magnitude-earthquake-northwest-china",
+   "flag": "🇨🇳",
+   "src": "Wendy Wu,Josephine Ma · SCMP (Xinhua)",
+   "titulo": "Xi urges ‘every effort’ to save China’s earthquake victims as death toll rises to 39",
+   "date": "2026-12-14",
+   "desc": "Xi urges ‘every effort’ to save China’s earthquake victims as death toll rises to 39"
+  },
+  {
+   "id": "3cad0f586725",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/14/579075.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/14/japan/society/2026-kanji-of-the-year/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "‘Arashi’ selected as kanji of 2026 after year of emotional highs and lows",
+   "date": "2026-12-14",
+   "desc": "‘Arashi’ selected as kanji of 2026 after year of emotional highs and lows"
+  },
+  {
+   "id": "0af4bd1365f5",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/14/579050.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Tankan shows business confidence at highest levels since 1991",
+   "date": "2026-12-14",
+   "desc": "Tankan shows business confidence at highest levels since 1991"
+  },
+  {
+   "id": "863bb49c47a4",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/14/579062.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "China’s deadliest earthquake of 2026 kills dozens in Gansu province",
+   "date": "2026-12-14",
+   "desc": "China’s deadliest earthquake of 2026 kills dozens in Gansu province"
+  },
+  {
+   "id": "ce3865244e57",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/14/579018.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/14/japan/society/osaka-pastor-ashes-arson-suspect/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Pastor who took custody of Osaka clinic arson suspect’s ashes atones on his behalf",
+   "date": "2026-12-14",
+   "desc": "Pastor who took custody of Osaka clinic arson suspect’s ashes atones on his behalf"
+  },
+  {
+   "id": "d5e6b2a9f4c9",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/575964.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/14/japan/society/aichi-festival-floats/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "How the tradition of Owari’s festival floats is handed down",
+   "date": "2026-12-14",
+   "desc": "How the tradition of Owari’s festival floats is handed down"
+  },
+  {
+   "id": "04772f9ebef3",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/14/579074.JPG",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/14/more-sports/eagles-players-back-sirianni/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Eagles players defend embattled coach Nick Sirianni after latest setback",
+   "date": "2026-12-14",
+   "desc": "Eagles players defend embattled coach Nick Sirianni after latest setback"
+  },
+  {
+   "id": "c925dcba790d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/14/579027.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/14/markets/global-trade-ai-suez-transits/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Global trade chases AI demand with Suez transits nearing normal",
+   "date": "2026-12-14",
+   "desc": "Global trade chases AI demand with Suez transits nearing normal"
+  },
+  {
+   "id": "cb9158a35619",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/14/579044.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/14/japan/politics/japan-ldp-loss-local-election/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "LDP loses 14 seats in Ibaraki assembly election",
+   "date": "2026-12-14",
+   "desc": "LDP loses 14 seats in Ibaraki assembly election"
+  },
+  {
+   "id": "3af6def276b4",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/14/httpsarchive-images-prod-globa-1784-6463-1797219023.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=FZI9Dr0XQWlkSUuvK7WUyA",
+   "url": "https://e.vnexpress.net/news/news/environment/bangkok-urges-work-from-home-arrangement-as-pm2-5-pollution-threatens-to-rise-5155854.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Bangkok urges work-from-home arrangement as PM2.5 pollution threatens to rise",
+   "date": "2026-12-14",
+   "desc": "Bangkok urges work-from-home arrangement as PM2.5 pollution threatens to rise"
+  },
+  {
+   "id": "d631c4569127",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/14/afp-xxjpbee000014-pepfn0a001-v-6944-2357-1797214639.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=_wz1ekbtKY3MYhlFzV4IIw",
+   "url": "https://e.vnexpress.net/news/news/environment/death-toll-from-china-quake-rises-to-61-5155795.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Death toll from China quake rises to 61",
+   "date": "2026-12-14",
+   "desc": "Death toll from China quake rises to 61"
+  },
+  {
+   "id": "36227530f59d",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/10/1796877040170-g898070906345918-2276-3099-1796889424.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=KjX4v6aCb6Zqa9BY3vGbrQ",
+   "url": "https://e.vnexpress.net/news/news/education/st-paul-american-school-hanoi-awards-scholarships-for-graduates-entering-qs-top-50-universities-5152327.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "St. Paul American School Hanoi awards scholarships for graduates entering QS top 50 universities",
+   "date": "2026-12-14",
+   "desc": "St. Paul American School Hanoi awards scholarships for graduates entering QS top 50 universities"
+  },
   {
    "id": "02d63e9deb40",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/578991.jpg",
@@ -2880,126 +3000,6 @@
    "titulo": "Scam texts sent to hundreds of phones in Tokyo fake cell tower case",
    "date": "2026-11-30",
    "desc": "Scam texts sent to hundreds of phones in Tokyo fake cell tower case"
-  },
-  {
-   "id": "4b628078280b",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576694.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/society/sheconomy-china-men-women/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "In the new ‘sheconomy’ of China, men are the eye candy for women",
-   "date": "2026-11-30",
-   "desc": "In the new ‘sheconomy’ of China, men are the eye candy for women"
-  },
-  {
-   "id": "bad210587af0",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/574950.jpg",
-   "url": "https://www.japantimes.co.jp/commentary/2026/11/30/world/demography-dictatorships-achilles-heel/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Demography is the Achilles’ heel of dictatorships",
-   "date": "2026-11-30",
-   "desc": "Demography is the Achilles’ heel of dictatorships"
-  },
-  {
-   "id": "ffe88fc025df",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/574954.jpg",
-   "url": "https://www.japantimes.co.jp/commentary/2026/11/30/world/ai-destroy-global-village/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "AI will have to destroy the global village to save it",
-   "date": "2026-11-30",
-   "desc": "AI will have to destroy the global village to save it"
-  },
-  {
-   "id": "96b63d67a8d7",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576341.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/artificial-snow-nagano-el-nino/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Amid unpredictable snowfall, Nagano Prefecture ski resorts turn to snow machines",
-   "date": "2026-11-30",
-   "desc": "Amid unpredictable snowfall, Nagano Prefecture ski resorts turn to snow machines"
-  },
-  {
-   "id": "be70d8712628",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/30/pexels-sims1217-1796024765-6869-1796024769.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=419O2guK7VY00P_nwW5AQg",
-   "url": "https://e.vnexpress.net/news/news/environment/thailand-passes-clean-air-bill-to-tackle-pollution-5150573.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Thailand passes clean air bill to tackle pollution",
-   "date": "2026-11-30",
-   "desc": "Thailand passes clean air bill to tackle pollution"
-  },
-  {
-   "id": "fb170c1ddeb5",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/30/klia2japanesewomanfallthumb150-2536-6991-1796024352.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=SoH1KlGaxz4oJtP6le_qsg",
-   "url": "https://e.vnexpress.net/news/news/traffic/japanese-woman-dies-at-malaysia-s-main-airport-in-terminal-s-third-fatal-fall-this-year-5150570.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Japanese woman dies at Malaysia's main airport in terminal's third fatal fall this year",
-   "date": "2026-11-30",
-   "desc": "Japanese woman dies at Malaysia's main airport in terminal's third fatal fall this year"
-  },
-  {
-   "id": "308f179691a0",
-   "img": "https://vcdn1-giadinh.vnecdn.net/2026/11/28/TUG0351-1795865870.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=vdhVslI-K01RmjfF__smwg",
-   "url": "https://e.vnexpress.net/photo/news/hundreds-of-disadvantaged-children-enjoy-games-and-gifts-in-hcmc-5150546.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Hundreds of disadvantaged children enjoy games and gifts in HCMC",
-   "date": "2026-11-30",
-   "desc": "Hundreds of disadvantaged children enjoy games and gifts in HCMC"
-  },
-  {
-   "id": "eeb4ad95078e",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/30/pexels-sims1217-1796011984-8354-1796011988.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=okpfO4mIslxfVSn8F74POg",
-   "url": "https://e.vnexpress.net/news/news/thailand-s-unemployment-rate-hits-two-year-high-5150490.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Thailand's unemployment rate hits two-year high",
-   "date": "2026-11-30",
-   "desc": "Thailand's unemployment rate hits two-year high"
-  },
-  {
-   "id": "b87ca7b26964",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/30/1122-1796030054-7860-1796030155.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Vk60P9lVRIa6vUf-r100Xg",
-   "url": "https://e.vnexpress.net/news/news/crime/how-apax-leaders-english-school-boss-conned-10-000-investors-out-of-332m-5150642.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "How Apax Leaders English school boss conned 10,000 investors out of $332M",
-   "date": "2026-11-30",
-   "desc": "How Apax Leaders English school boss conned 10,000 investors out of $332M"
-  },
-  {
-   "id": "5fffd0869fca",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576465.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/11/29/more-sports/wales-japan-nations-championship/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Wales pummels Japan to finish Nations Championship on high note",
-   "date": "2026-11-29",
-   "desc": "Wales pummels Japan to finish Nations Championship on high note"
-  },
-  {
-   "id": "e7baef43621a",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576497.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/29/japan/politics/unity-tested-icc-assembly/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Unity to be tested at ICC assembly after U.S. sanctions",
-   "date": "2026-11-29",
-   "desc": "Unity to be tested at ICC assembly after U.S. sanctions"
-  },
-  {
-   "id": "60559443744c",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576495.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/29/tech/china-aging-villages-ai-hubs/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "China’s aging villages play host to AI talent hubs",
-   "date": "2026-11-29",
-   "desc": "China’s aging villages play host to AI talent hubs"
   }
  ]
 }
