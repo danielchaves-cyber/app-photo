@@ -1,6 +1,136 @@
 {
- "atualizado": "2026-12-14T06:14:33.736Z",
+ "atualizado": "2026-12-15T04:46:30.403Z",
  "fotos": [
+  {
+   "id": "2f7798543e04",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/15/579235.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/15/japan/politics/takaichi-trump-xi-g20/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Despite no formal Trump talks, Takaichi secures Xi handshake at G20",
+   "date": "2026-12-15",
+   "desc": "Despite no formal Trump talks, Takaichi secures Xi handshake at G20"
+  },
+  {
+   "id": "9d7c43d4d4c7",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/15/579219.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/15/japan/politics/japan-pm-takaichi-uk-meet-fighter-development/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Takaichi and Burnham reaffirm commitment to GCAP fighter jet project",
+   "date": "2026-12-15",
+   "desc": "Takaichi and Burnham reaffirm commitment to GCAP fighter jet project"
+  },
+  {
+   "id": "d127099e29b8",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/15/579205.JPG",
+   "url": "https://www.japantimes.co.jp/business/2026/12/15/economy/japan-takaichi-concerns-eu-industrial-policies/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Takaichi raises fears over pending EU moves’ effect on ally trade flows",
+   "date": "2026-12-15",
+   "desc": "Takaichi raises fears over pending EU moves’ effect on ally trade flows"
+  },
+  {
+   "id": "6c1d618f3b97",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/15/579217.jpg",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/15/soccer/man-city-lawyer-appeal/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Manchester City lawyer ‘confident’ as club’s appeal of guilty verdict begins",
+   "date": "2026-12-15",
+   "desc": "Manchester City lawyer ‘confident’ as club’s appeal of guilty verdict begins"
+  },
+  {
+   "id": "86c90cdfd35c",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/15/579204.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/15/companies/mizuho-ceo-global-investment-banking/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Mizuho CEO targets 16% ROE to join ranks of top global banks",
+   "date": "2026-12-15",
+   "desc": "Mizuho CEO targets 16% ROE to join ranks of top global banks"
+  },
+  {
+   "id": "464784dc68c9",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/15/579176.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/turkey-russian-missiles-f-35-trump/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Turkey offloads Russian missiles, winning F-35 pledge from Trump",
+   "date": "2026-12-15",
+   "desc": "Turkey offloads Russian missiles, winning F-35 pledge from Trump"
+  },
+  {
+   "id": "734d329823f1",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/15/579200.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/15/world/g20-summit-putin-defensive-ukraine-war/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "G20 summit puts Putin on defensive over Ukraine war",
+   "date": "2026-12-15",
+   "desc": "G20 summit puts Putin on defensive over Ukraine war"
+  },
+  {
+   "id": "f0bde4c87788",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/15/579197.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/earthquake-deaths-china-northwest/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Earthquake kills 62 and injures over 140 people in China’s freezing northwest",
+   "date": "2026-12-15",
+   "desc": "Earthquake kills 62 and injures over 140 people in China’s freezing northwest"
+  },
+  {
+   "id": "05834cbe6e28",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/ee150ede02fe7fbe868e77546e9114-7728-5530-1797307825.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=PQxPCjx21BIPkx2SIj0iKQ",
+   "url": "https://e.vnexpress.net/news/news/traffic/seoul-launches-driverless-taxi-service-5156304.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Seoul launches driverless taxi service",
+   "date": "2026-12-15",
+   "desc": "Seoul launches driverless taxi service"
+  },
+  {
+   "id": "8af0e34f8a39",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/14/joss-broward-ev3xqhrpi-unsplas-3602-3105-1797221425.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=B-SA2itr5m-W-7d4Doix7Q",
+   "url": "https://e.vnexpress.net/news/news/education/73-higher-education-institutions-in-uk-face-collapse-putting-over-390-000-students-at-risk-5155889.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "73 higher education institutions in UK face collapse, putting over 390,000 students at risk",
+   "date": "2026-12-15",
+   "desc": "73 higher education institutions in UK face collapse, putting over 390,000 students at risk"
+  },
+  {
+   "id": "e06d3f1800a1",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/ee150ede02fe7fbe868e77546e9114-5867-3425-1797303997.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=_90ojW3KelYjCmYDCwzXQw",
+   "url": "https://e.vnexpress.net/news/news/bangkok-to-close-16-roads-near-grand-palace-for-queen-mother-s-royal-cremation-5156255.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Bangkok to close 16 roads near Grand Palace for Queen Mother's royal cremation",
+   "date": "2026-12-15",
+   "desc": "Bangkok to close 16 roads near Grand Palace for Queen Mother's royal cremation"
+  },
+  {
+   "id": "ee58b1ea9aed",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/hoang-dao-thuy_1797002119-1797041902.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=q4SZlJaf7Aj83AzqOgF3-Q",
+   "url": "https://e.vnexpress.net/photo/traffic/vietnams-capital-turns-sidewalk-space-into-extra-lanes-as-year-end-traffic-builds-5156130.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnam's capital turns sidewalk space into extra lanes as year-end traffic builds",
+   "date": "2026-12-15",
+   "desc": "Vietnam's capital turns sidewalk space into extra lanes as year-end traffic builds"
+  },
+  {
+   "id": "ad3569321f4a",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/233a2393-1797214675.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=b_Ur20UleDjmCmyYnEIzLA",
+   "url": "https://e.vnexpress.net/photo/news/emperor-bao-dais-crucifix-among-centuries-old-catholic-artifacts-on-display-in-hcmc-5155988.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Emperor Bao Dai's crucifix among centuries-old Catholic artifacts on display in HCMC",
+   "date": "2026-12-15",
+   "desc": "Emperor Bao Dai's crucifix among centuries-old Catholic artifacts on display in HCMC"
+  },
   {
    "id": "cb7b40dd355c",
    "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/899c50f6-9487-4375-aa5d-4071024506a8_d1891232.jpg?itok=ZrtaahCO&v=1797217085",
@@ -120,6 +250,46 @@
    "titulo": "St. Paul American School Hanoi awards scholarships for graduates entering QS top 50 universities",
    "date": "2026-12-14",
    "desc": "St. Paul American School Hanoi awards scholarships for graduates entering QS top 50 universities"
+  },
+  {
+   "id": "4c27fca82816",
+   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/18286c22-a3d1-47a3-807c-c535cee68a83_6bef0d8e.jpg?itok=trfqGo9V&v=1797243456",
+   "url": "https://www.scmp.com/economy/china-economy/article/3378022/xi-jinping-takes-aim-price-wars-online-platforms-amid-beijings-push-boost-demand",
+   "flag": "🇨🇳",
+   "src": "Alice Li · SCMP (Xinhua)",
+   "titulo": "Xi Jinping takes aim at price wars, online platforms amid Beijing’s push to boost demand",
+   "date": "2026-12-14",
+   "desc": "Xi Jinping takes aim at price wars, online platforms amid Beijing’s push to boost demand"
+  },
+  {
+   "id": "8d0f951a5ab2",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/saigon-1797246093-7335-1797290052.png?w=900&h=0&q=100&dpr=1&fit=crop&s=00GQ5O2KtQmZekqmUIyWgQ",
+   "url": "https://e.vnexpress.net/news/news/environment/hot-weather-persists-in-ho-chi-minh-city-as-xmas-around-the-corner-5156063.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Hot weather persists in Ho Chi Minh City as Xmas around the corner",
+   "date": "2026-12-14",
+   "desc": "Hot weather persists in Ho Chi Minh City as Xmas around the corner"
+  },
+  {
+   "id": "2f72cb00acd5",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/afp-e2gr4ne-v1-highre-17972898-6636-7142-1797289814.png?w=900&h=0&q=100&dpr=1&fit=crop&s=EtVA3hX-Y7aCH4gRdCJ6MQ",
+   "url": "https://e.vnexpress.net/news/news/politics/vietnam-s-top-leader-proposes-strategic-orientations-to-promote-growth-at-g20-summit-5156162.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnam's top leader proposes strategic orientations to promote growth at G20 Summit",
+   "date": "2026-12-14",
+   "desc": "Vietnam's top leader proposes strategic orientations to promote growth at G20 Summit"
+  },
+  {
+   "id": "8bfd64fbf770",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/233a9351-1797041067-1797041647.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=cJqq04YXuoLIp9KuyUW48g",
+   "url": "https://e.vnexpress.net/photo/news/hcmcs-pink-church-tan-dinh-gets-makeover-ahead-of-150th-anniversary-5156033.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "HCMC's pink church Tan Dinh gets makeover ahead of 150th anniversary",
+   "date": "2026-12-14",
+   "desc": "HCMC's pink church Tan Dinh gets makeover ahead of 150th anniversary"
   },
   {
    "id": "02d63e9deb40",
@@ -2830,176 +3000,6 @@
    "titulo": "Residents chase down 70-year-old gunman after deadly attack on 3 women in Vietnam",
    "date": "2026-12-01",
    "desc": "Residents chase down 70-year-old gunman after deadly attack on 3 women in Vietnam"
-  },
-  {
-   "id": "b01e47cfa0a9",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/11/30/wm1-dji-1796034901.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=BQmrzoGOyBqLNRw-xT0K2w",
-   "url": "https://e.vnexpress.net/photo/traffic/the-expanding-road-network-linking-hcmc-to-long-thanh-airport-5151032.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "The expanding road network linking HCMC to Long Thanh airport",
-   "date": "2026-12-01",
-   "desc": "The expanding road network linking HCMC to Long Thanh airport"
-  },
-  {
-   "id": "9356852b097e",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/1796028356639-ffc9fb5834e91220d59fb9462e9b0d5b-1796101251.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=5VHSLIxn04V1yrb_EiX-xg",
-   "url": "https://e.vnexpress.net/photo/traffic/giant-lotus-shaped-structures-rise-along-vietnams-first-bridge-and-tunnel-sea-crossing-5151011.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Giant lotus-shaped structures rise along Vietnam's first bridge-and-tunnel sea crossing",
-   "date": "2026-12-01",
-   "desc": "Giant lotus-shaped structures rise along Vietnam's first bridge-and-tunnel sea crossing"
-  },
-  {
-   "id": "e8cc492e11c3",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/01/elderlyvillagersonlinemarketth-6329-7833-1796108436.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=fdpO0pnW2ycsbBnauPz1zg",
-   "url": "https://e.vnexpress.net/news/news/chinese-woman-turns-village-of-elderly-farmers-into-1-2m-online-market-5150990.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Chinese woman turns village of elderly farmers into $1.2M online market",
-   "date": "2026-12-01",
-   "desc": "Chinese woman turns village of elderly farmers into $1.2M online market"
-  },
-  {
-   "id": "92e81d31e109",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/01/hanoiairpollutionthumb1500x900-2648-4594-1796107909.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=UX9QPIvZxzymocaXQ6tVjQ",
-   "url": "https://e.vnexpress.net/news/news/environment/hanoi-s-air-ranked-third-worst-among-world-s-major-cities-tuesday-morning-5150988.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Hanoi's air ranked third-worst among world's major cities Tuesday morning",
-   "date": "2026-12-01",
-   "desc": "Hanoi's air ranked third-worst among world's major cities Tuesday morning"
-  },
-  {
-   "id": "154c2502d455",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576277.jpg",
-   "url": "https://www.japantimes.co.jp/culture/2026/11/30/books/kenji-miyazawa-night-on-the-galactic-railroad-english-translation/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "A new trip into English language for Kenji Miyazawa’s beloved classic",
-   "date": "2026-11-30",
-   "desc": "A new trip into English language for Kenji Miyazawa’s beloved classic"
-  },
-  {
-   "id": "16d21e69c07b",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576590.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/30/world/politics/spain-far-right-mainstream/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "How Spain’s far right went from margins to mainstream",
-   "date": "2026-11-30",
-   "desc": "How Spain’s far right went from margins to mainstream"
-  },
-  {
-   "id": "9e08c9a63686",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576601.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/crime-legal/man-arrest-murder-tokyo/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Suspect arrested after man fatally beaten in Tokyo’s Sangenjaya",
-   "date": "2026-11-30",
-   "desc": "Suspect arrested after man fatally beaten in Tokyo’s Sangenjaya"
-  },
-  {
-   "id": "5d4e6d2a320d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576615.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/11/30/baseball/mlb/shota-imanaga-texas-rangers/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Shota Imanaga agrees to contract with Rangers",
-   "date": "2026-11-30",
-   "desc": "Shota Imanaga agrees to contract with Rangers"
-  },
-  {
-   "id": "fdca7cac88af",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576597.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/30/world/politics/israel-foreign-peacekeepers-gaza/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Israel to allow first foreign peacekeepers to deploy in Gaza",
-   "date": "2026-11-30",
-   "desc": "Israel to allow first foreign peacekeepers to deploy in Gaza"
-  },
-  {
-   "id": "1a3e00a05525",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576594.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/11/30/tech/us-chip-controls-china-hassett/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. to tighten controls if chips reached China, Hassett says",
-   "date": "2026-11-30",
-   "desc": "U.S. to tighten controls if chips reached China, Hassett says"
-  },
-  {
-   "id": "eeecb5e52dae",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576586.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/30/world/eisenkot-netanyahu-unity-government-halt/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Eisenkot and Netanyahu halt unity government deal over major gaps",
-   "date": "2026-11-30",
-   "desc": "Eisenkot and Netanyahu halt unity government deal over major gaps"
-  },
-  {
-   "id": "5813691c57a3",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/27/boliviainteligentergwbyf0suhqu-2677-3396-1795751052.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=zQ1SKyj6wZhI91rTqwv_Rg",
-   "url": "https://e.vnexpress.net/news/news/here-are-5-events-to-expect-in-2027-5149213.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Here are 5 events to expect in 2027",
-   "date": "2026-11-30",
-   "desc": "Here are 5 events to expect in 2027"
-  },
-  {
-   "id": "b890cddd3f4d",
-   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/220c843e-417c-4959-a708-88a1fa943b6c_e0a8f1a9.jpg?itok=msAqib4v&v=1796011257",
-   "url": "https://www.scmp.com/business/china-business/article/3376237/beijings-unprecedented-tone-stocks-excites-investors-hopes-state-buyer-support",
-   "flag": "🇨🇳",
-   "src": "Zhang Shidong · SCMP (Xinhua)",
-   "titulo": "Beijing’s unprecedented tone on stocks excites investors with hopes of state buyer support",
-   "date": "2026-11-30",
-   "desc": "Beijing’s unprecedented tone on stocks excites investors with hopes of state buyer support"
-  },
-  {
-   "id": "e043bcf6c791",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576750.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/nonnuclear-reference-arms-transfer-rules/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan weighs dropping nonnuclear reference from arms transfer rules",
-   "date": "2026-11-30",
-   "desc": "Japan weighs dropping nonnuclear reference from arms transfer rules"
-  },
-  {
-   "id": "2c4b2d2ef801",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576749.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/imoni-bangkok/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Tohoku’s traditional imoni gathering held in Bangkok",
-   "date": "2026-11-30",
-   "desc": "Tohoku’s traditional imoni gathering held in Bangkok"
-  },
-  {
-   "id": "fe1ae49a95bd",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576392.jpg",
-   "url": "https://www.japantimes.co.jp/commentary/2026/11/30/japan/language-infrastructure-foreign-workers/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan’s foreign-worker debate has a language problem",
-   "date": "2026-11-30",
-   "desc": "Japan’s foreign-worker debate has a language problem"
-  },
-  {
-   "id": "53a3d671a0d9",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576747.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/scam-texts-fake-cell-tower/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Scam texts sent to hundreds of phones in Tokyo fake cell tower case",
-   "date": "2026-11-30",
-   "desc": "Scam texts sent to hundreds of phones in Tokyo fake cell tower case"
   }
  ]
 }
