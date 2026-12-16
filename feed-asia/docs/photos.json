@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T15:13:38.655Z",
+ "atualizado": "2026-12-16T22:58:07.546Z",
  "fotos": [
   {
    "id": "a132cff88d5d",
@@ -250,6 +250,16 @@
    "titulo": "Dubai airport's electric air taxi makes 32-km trip to Marina in 10 minutes",
    "date": "2026-12-16",
    "desc": "Dubai airport's electric air taxi makes 32-km trip to Marina in 10 minutes"
+  },
+  {
+   "id": "7a39540b256d",
+   "img": "https://i1-suckhoe.vnecdn.net/2026/11/10/trung-1794283846-3700-1794284115.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=lHu8bY_WFXs_St_gW8IipQ",
+   "url": "https://e.vnexpress.net/news/news/15-year-old-boy-recovers-after-life-saving-heart-transplant-5156701.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "15-year-old boy recovers after life-saving heart transplant",
+   "date": "2026-12-16",
+   "desc": "15-year-old boy recovers after life-saving heart transplant"
   },
   {
    "id": "2f7798543e04",
@@ -2990,16 +3000,6 @@
    "titulo": "South Korea to launch public AI service on Dec 15",
    "date": "2026-12-03",
    "desc": "South Korea to launch public AI service on Dec 15"
-  },
-  {
-   "id": "84b8c4290de3",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/02/sirikitcrematoriumthumb1240x74-3327-2297-1796209322.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=PXYsl3wq0YIxEhdyeJpFRA",
-   "url": "https://e.vnexpress.net/news/news/thailand-to-bid-farewell-to-queen-mother-in-crematorium-decorated-with-gold-paper-5151604.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Thailand to bid farewell to queen mother in crematorium decorated with gold paper",
-   "date": "2026-12-03",
-   "desc": "Thailand to bid farewell to queen mother in crematorium decorated with gold paper"
   }
  ]
 }
