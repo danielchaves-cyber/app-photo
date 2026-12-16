@@ -1,6 +1,136 @@
 {
- "atualizado": "2026-12-15T04:46:30.403Z",
+ "atualizado": "2026-12-16T03:35:59.790Z",
  "fotos": [
+  {
+   "id": "a132cff88d5d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579356.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/g20-takeaways-russia-xi-ai/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "G20 takeaways: A boost for Russia, a warm welcome for Xi and little progress on AI",
+   "date": "2026-12-16",
+   "desc": "G20 takeaways: A boost for Russia, a warm welcome for Xi and little progress on AI"
+  },
+  {
+   "id": "586f88bdbd67",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579355.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/16/economy/taxi-ai-human-interaction/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "With AI set to transform taxi services, drivers keep faith in human connection",
+   "date": "2026-12-16",
+   "desc": "With AI set to transform taxi services, drivers keep faith in human connection"
+  },
+  {
+   "id": "6fce57b9b2b0",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579353.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/16/japan/gsdf-death-minister-responsibility/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Koizumi may be held accountable for response to GSDF officer’s death",
+   "date": "2026-12-16",
+   "desc": "Koizumi may be held accountable for response to GSDF officer’s death"
+  },
+  {
+   "id": "147b6acee34c",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579354.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/ukraine-russia-500-pow-prisoner-exchange/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Ukraine and Russia swap 500 POWs each in first day of major exchange",
+   "date": "2026-12-16",
+   "desc": "Ukraine and Russia swap 500 POWs each in first day of major exchange"
+  },
+  {
+   "id": "acfd4b14699e",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579408.jpg",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/16/soccer/messi-mls-mvp/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Messi named MLS’ most valuable player for third time",
+   "date": "2026-12-16",
+   "desc": "Messi named MLS’ most valuable player for third time"
+  },
+  {
+   "id": "78c5a5741449",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579389.JPG",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/16/soccer/man-city-bradford-league-cup/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Man City romp past 10-man Bradford into League Cup semis",
+   "date": "2026-12-16",
+   "desc": "Man City romp past 10-man Bradford into League Cup semis"
+  },
+  {
+   "id": "e8b89062ec9f",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579352.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/canada-brazil-mexico-ties-g20/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Canada, Brazil and Mexico to deepen trade ties after G20 talks",
+   "date": "2026-12-16",
+   "desc": "Canada, Brazil and Mexico to deepen trade ties after G20 talks"
+  },
+  {
+   "id": "9e4ff8e49dc1",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579387.JPG",
+   "url": "https://www.japantimes.co.jp/olympics/2026/12/16/olympics-sports-slots-golf/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Queensland says IOC will consider 2032 preparations in sports selection",
+   "date": "2026-12-16",
+   "desc": "Queensland says IOC will consider 2032 preparations in sports selection"
+  },
+  {
+   "id": "cb607db09afe",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/KenhThamLuong11797320134692117-5354-7835-1797324873.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=iyXTsoWVfD_WITAZfP7lZA",
+   "url": "https://e.vnexpress.net/news/news/two-kilometer-stretch-of-ho-chi-minh-city-s-tham-luong-canal-transformed-after-renovation-5156459.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Two-kilometer stretch of Ho Chi Minh City's Tham Luong Canal transformed after renovation",
+   "date": "2026-12-16",
+   "desc": "Two-kilometer stretch of Ho Chi Minh City's Tham Luong Canal transformed after renovation"
+  },
+  {
+   "id": "5746cce0bedb",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/ap26180693854568x1151-17973828-2897-4336-1797382967.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=N_5bYW4b3-xDcHyO3acM8A",
+   "url": "https://e.vnexpress.net/news/news/thai-princess-says-she-is-anti-ai-and-has-deleted-chatgpt-5156498.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Thai princess says she is 'anti-AI' and has deleted ChatGPT",
+   "date": "2026-12-16",
+   "desc": "Thai princess says she is 'anti-AI' and has deleted ChatGPT"
+  },
+  {
+   "id": "605361698c91",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/kyoto-geisha-paparazzi-thumb-1-3398-9557-1797329728.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=cgCA4viO9tZsmrMVkAvTWw",
+   "url": "https://e.vnexpress.net/news/news/kyoto-s-largest-geisha-quarter-tells-tourists-to-stop-playing-paparazzi-as-some-follow-women-home-5156500.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Kyoto's largest geisha quarter tells tourists to stop 'playing paparazzi' as some follow women home",
+   "date": "2026-12-16",
+   "desc": "Kyoto's largest geisha quarter tells tourists to stop 'playing paparazzi' as some follow women home"
+  },
+  {
+   "id": "e81fe8399212",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/c66e42c3-aaf5a0d-b39b-dabc07-1-8780-2799-1797383332.webp?w=900&h=0&q=100&dpr=1&fit=crop&s=n4gelb-do83qwYFkQQ7k0A",
+   "url": "https://e.vnexpress.net/news/news/shiba-inu-in-china-spends-two-years-learning-to-write-calligraphy-with-a-brush-in-its-mouth-5156385.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Shiba Inu in China spends two years learning to write calligraphy with a brush in its mouth",
+   "date": "2026-12-16",
+   "desc": "Shiba Inu in China spends two years learning to write calligraphy with a brush in its mouth"
+  },
+  {
+   "id": "3d133ca71a02",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/afp-e2mb6rx-v2-highres-topshot-3069-1913-1797383892.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=eF5U7Y03M9AcVOzktjGYKQ",
+   "url": "https://e.vnexpress.net/news/news/thailand-bids-grand-farewell-to-late-queen-mother-sirikit-5156605.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Thailand bids grand farewell to late Queen Mother Sirikit",
+   "date": "2026-12-16",
+   "desc": "Thailand bids grand farewell to late Queen Mother Sirikit"
+  },
   {
    "id": "2f7798543e04",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/15/579235.jpg",
@@ -130,6 +260,36 @@
    "titulo": "Emperor Bao Dai's crucifix among centuries-old Catholic artifacts on display in HCMC",
    "date": "2026-12-15",
    "desc": "Emperor Bao Dai's crucifix among centuries-old Catholic artifacts on display in HCMC"
+  },
+  {
+   "id": "263fb4e4003b",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/hcmcmetroline4thumb1125x675-17-1638-4550-1797329973.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=5j3AwaWA1qv-PDaSSsCo3w",
+   "url": "https://e.vnexpress.net/news/news/traffic/vietjet-s-founding-shareholder-proposes-7-8b-driverless-metro-across-ho-chi-minh-city-5156497.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietjet's founding shareholder proposes $7.8B driverless metro across Ho Chi Minh City",
+   "date": "2026-12-15",
+   "desc": "Vietjet's founding shareholder proposes $7.8B driverless metro across Ho Chi Minh City"
+  },
+  {
+   "id": "5e05efce53a2",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/gyalwadokhampathumb1462x877-17-7850-3242-1797326619.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=eJWifSQEd5dsV-XfNRNQWg",
+   "url": "https://e.vnexpress.net/news/news/drukpa-regent-gyalwa-dokhampa-returns-to-vietnam-for-new-year-ceremonies-5156472.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Drukpa regent Gyalwa Dokhampa returns to Vietnam for New Year ceremonies",
+   "date": "2026-12-15",
+   "desc": "Drukpa regent Gyalwa Dokhampa returns to Vietnam for New Year ceremonies"
+  },
+  {
+   "id": "3904ddc068af",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/nguyensinthumb1500x900-1797324-2646-5594-1797324951.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=JxDhNdTG2xNRSIDqw7Qhsg",
+   "url": "https://e.vnexpress.net/news/news/crime/vietnamese-influencer-with-2-2-million-followers-arrested-for-insulting-police-usury-5156448.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnamese influencer with 2.2 million followers arrested for insulting police, usury",
+   "date": "2026-12-15",
+   "desc": "Vietnamese influencer with 2.2 million followers arrested for insulting police, usury"
   },
   {
    "id": "cb7b40dd355c",
@@ -2840,166 +3000,6 @@
    "titulo": "Chinese men detained after violent brawl at coffee shop near Ha Long Bay",
    "date": "2026-12-02",
    "desc": "Chinese men detained after violent brawl at coffee shop near Ha Long Bay"
-  },
-  {
-   "id": "b4a2a8319ad2",
-   "img": "https://vcdn1-suckhoe.vnecdn.net/2026/12/02/cauthuongcat-jpg-1796185547-8388-1796185552.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=-9LXiKOG4APB8FDuYgxTaQ",
-   "url": "https://e.vnexpress.net/news/news/environment/one-morning-in-hanoi-s-toxic-air-can-harm-lungs-like-smoking-two-packs-of-cigarettes-expert-5151522.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "One morning in Hanoi's toxic air can harm lungs like smoking two packs of cigarettes: expert",
-   "date": "2026-12-02",
-   "desc": "One morning in Hanoi's toxic air can harm lungs like smoking two packs of cigarettes: expert"
-  },
-  {
-   "id": "9be8f1da6c04",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/02/4za5o7pzbbozhg6nz2zoqk2zdu-179-2054-3818-1796198674.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Sihh6BXMgVe6QNTZLBDnFQ",
-   "url": "https://e.vnexpress.net/news/news/politics/singapore-pm-lawrence-wong-to-visit-ho-chi-minh-city-5151491.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Singapore PM Lawrence Wong to visit Ho Chi Minh City",
-   "date": "2026-12-02",
-   "desc": "Singapore PM Lawrence Wong to visit Ho Chi Minh City"
-  },
-  {
-   "id": "876e83a81b55",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/01/576864.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/modi-expand-india-parliament/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Modi pushes ahead with historic expansion of India’s parliament",
-   "date": "2026-12-01",
-   "desc": "Modi pushes ahead with historic expansion of India’s parliament"
-  },
-  {
-   "id": "34e9bec28707",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/01/576910.JPG",
-   "url": "https://www.japantimes.co.jp/environment/2026/12/01/climate-change/scientists-un-climate-reports/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "More than 250 scientists call for U.N. climate reports to be released urgently",
-   "date": "2026-12-01",
-   "desc": "More than 250 scientists call for U.N. climate reports to be released urgently"
-  },
-  {
-   "id": "1393690824c9",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/01/576904.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/01/world/aid-cuts-afghan-families-hungry/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Massive aid cuts leave Afghan families going hungry",
-   "date": "2026-12-01",
-   "desc": "Massive aid cuts leave Afghan families going hungry"
-  },
-  {
-   "id": "a91622c5fbf1",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/01/576841.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/china-taiwan-opposition-reunification/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "China hosts Taiwan opposition after election setback and repeats call for ‘reunification’",
-   "date": "2026-12-01",
-   "desc": "China hosts Taiwan opposition after election setback and repeats call for ‘reunification’"
-  },
-  {
-   "id": "9f674f8d01ae",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/01/576913.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/01/democrats-trump-tariffs/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. Democrats weigh Trump tariff clawback but signal some will stay",
-   "date": "2026-12-01",
-   "desc": "U.S. Democrats weigh Trump tariff clawback but signal some will stay"
-  },
-  {
-   "id": "a0cbf709d1da",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/01/576896.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/01/soccer/pochettino-man-utd-transfers/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Pochettino warns Man Utd cannot spend its way out of trouble",
-   "date": "2026-12-01",
-   "desc": "Pochettino warns Man Utd cannot spend its way out of trouble"
-  },
-  {
-   "id": "ac61ce98dcf9",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/01/576860.jpeg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/01/japan/society/japan-buzzword-2026-figure-skating/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Figure skating pair ’RikuRyu’ named 2026 buzzword of the year",
-   "date": "2026-12-01",
-   "desc": "Figure skating pair ’RikuRyu’ named 2026 buzzword of the year"
-  },
-  {
-   "id": "3433b106d23b",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/01/576893.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/01/more-sports/panthers-bucs-mnf/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Panthers rout Buccaneers to close in on playoff berth",
-   "date": "2026-12-01",
-   "desc": "Panthers rout Buccaneers to close in on playoff berth"
-  },
-  {
-   "id": "34068107c6ac",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/30/sunjaykapurtrustdisputethumb15-9115-3872-1796028992.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=f_6kT6nI_muPUososWrGlg",
-   "url": "https://e.vnexpress.net/news/news/mother-widow-of-indian-billionaire-who-died-after-swallowing-a-bee-head-to-court-over-3-2b-trust-5150613.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Mother, widow of Indian billionaire who died after swallowing a bee head to court over $3.2B trust",
-   "date": "2026-12-01",
-   "desc": "Mother, widow of Indian billionaire who died after swallowing a bee head to court over $3.2B trust"
-  },
-  {
-   "id": "eeba53cf904b",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/01/belba-1796092986-3265-1796093008.webp?w=900&h=0&q=100&dpr=1&fit=crop&s=BvaA2pwCEVVquzfk74_pWA",
-   "url": "https://e.vnexpress.net/news/news/hcmc-promotes-city-s-image-in-new-york-melbourne-and-berlin-5150868.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "HCMC promotes city's image in New York, Melbourne and Berlin",
-   "date": "2026-12-01",
-   "desc": "HCMC promotes city's image in New York, Melbourne and Berlin"
-  },
-  {
-   "id": "63804f7b1f4f",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/01/apec2-1796090558-7326-1796090568.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=46i28FqzyGIBI4kDldy6ug",
-   "url": "https://e.vnexpress.net/news/news/traffic/incomplete-facilities-connectivity-long-thanh-airport-s-december-start-faces-hurdles-5150838.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Incomplete facilities, connectivity: Long Thanh airport's December start faces hurdles",
-   "date": "2026-12-01",
-   "desc": "Incomplete facilities, connectivity: Long Thanh airport's December start faces hurdles"
-  },
-  {
-   "id": "e06b745fa03c",
-   "img": "https://vcdn1-english.vnecdn.net/2026/11/30/vietnamworkpermitexemptionsthu-5731-9729-1796051267.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=JDr5Urt-YDoETqxmP5icKw",
-   "url": "https://e.vnexpress.net/news/news/foreign-tech-experts-can-work-in-vietnam-without-a-permit-starting-dec-5-5150749.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Foreign tech experts can work in Vietnam without a permit starting Dec 5",
-   "date": "2026-12-01",
-   "desc": "Foreign tech experts can work in Vietnam without a permit starting Dec 5"
-  },
-  {
-   "id": "5d165ec60fd0",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/01/apec-1796090338-7315-1796090683.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=NbpYKask7m_NMHT7tRwZ9g",
-   "url": "https://e.vnexpress.net/news/news/vietnam-s-top-leader-calls-on-phu-quoc-to-become-model-of-island-urban-development-as-apec-2027-approaches-5150811.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam's top leader calls on Phu Quoc to become model of island urban development as APEC 2027 approaches",
-   "date": "2026-12-01",
-   "desc": "Vietnam's top leader calls on Phu Quoc to become model of island urban development as APEC 2027 approaches"
-  },
-  {
-   "id": "e5ddaf3292f7",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/01/haiphongshootingthumb1125x675-6334-6744-1796138622.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=3rTQant3-2J4yO-2gZER5A",
-   "url": "https://e.vnexpress.net/news/news/crime/residents-chase-down-70-year-old-gunman-after-deadly-attack-on-3-women-in-vietnam-5151206.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Residents chase down 70-year-old gunman after deadly attack on 3 women in Vietnam",
-   "date": "2026-12-01",
-   "desc": "Residents chase down 70-year-old gunman after deadly attack on 3 women in Vietnam"
   }
  ]
 }
