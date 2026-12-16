@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T03:35:59.790Z",
+ "atualizado": "2026-12-16T15:13:38.655Z",
  "fotos": [
   {
    "id": "a132cff88d5d",
@@ -130,6 +130,126 @@
    "titulo": "Thailand bids grand farewell to late Queen Mother Sirikit",
    "date": "2026-12-16",
    "desc": "Thailand bids grand farewell to late Queen Mother Sirikit"
+  },
+  {
+   "id": "b264c77afc0c",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579573.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/16/japan/lee-takaichi-g20-summit-miami/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "South Korea’s Lee meets with Takaichi at G20 summit in Miami",
+   "date": "2026-12-16",
+   "desc": "South Korea’s Lee meets with Takaichi at G20 summit in Miami"
+  },
+  {
+   "id": "de045e00d69e",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579567.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/north-korea-missiles-g20-south-korea/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "North Korea fires at least one ballistic missile, Seoul says",
+   "date": "2026-12-16",
+   "desc": "North Korea fires at least one ballistic missile, Seoul says"
+  },
+  {
+   "id": "b42e015e8ff1",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579563.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/16/companies/nidec-delisting-risk-grows/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Nidec fails to get auditor nod again as delisting risk grows",
+   "date": "2026-12-16",
+   "desc": "Nidec fails to get auditor nod again as delisting risk grows"
+  },
+  {
+   "id": "d819ab05302f",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579531.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/16/japan/foreign-visitors-november/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Visitors from Asia prop up Japan’s tourist arrivals by 3% in November",
+   "date": "2026-12-16",
+   "desc": "Visitors from Asia prop up Japan’s tourist arrivals by 3% in November"
+  },
+  {
+   "id": "8c4335c0c31f",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579538.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/16/japan/crime-legal/osaka-arson-victims-compensation/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Families of Osaka arson victims call for government to cover unpaid compensation",
+   "date": "2026-12-16",
+   "desc": "Families of Osaka arson victims call for government to cover unpaid compensation"
+  },
+  {
+   "id": "27fd87e42109",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579543.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/16/japan/school-figure-survey/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Elementary and junior high school enrollment in Japan falls to record lows",
+   "date": "2026-12-16",
+   "desc": "Elementary and junior high school enrollment in Japan falls to record lows"
+  },
+  {
+   "id": "522e11aaadbf",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579560.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/16/japan/politics/china-japan-xi-takaichi-talks/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Takaichi’s 90-second chat with Xi marks small step forward amid strained ties",
+   "date": "2026-12-16",
+   "desc": "Takaichi’s 90-second chat with Xi marks small step forward amid strained ties"
+  },
+  {
+   "id": "082315f64c19",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579506.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/16/companies/japan-chip-stocks-threat/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "China-exposed Japan chip stocks at risk from America’s Match Act",
+   "date": "2026-12-16",
+   "desc": "China-exposed Japan chip stocks at risk from America’s Match Act"
+  },
+  {
+   "id": "d9d802bc0fb8",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/179741374612154170487579515078-2462-4250-1797418303.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=7Oq4FaYGNx5ut0vBubp0TA",
+   "url": "https://e.vnexpress.net/news/news/fire-at-ho-chi-minh-city-tourist-park-kills-one-5156895.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Fire at Ho Chi Minh City tourist park kills one",
+   "date": "2026-12-16",
+   "desc": "Fire at Ho Chi Minh City tourist park kills one"
+  },
+  {
+   "id": "9a155236cf0e",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/ynmuj6bplrn7vlb3mhjxqcq53u-179-2090-2942-1797413023.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=VEl9UQEq8qeEjgtJqJ6vXQ",
+   "url": "https://e.vnexpress.net/news/news/uk-govt-proposes-fee-on-all-households-to-fund-bbc-5156881.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "UK govt proposes fee on all households to fund BBC",
+   "date": "2026-12-16",
+   "desc": "UK govt proposes fee on all households to fund BBC"
+  },
+  {
+   "id": "15481c1a62e0",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/crystalmethdurianthumb1477x886-6338-6037-1797410055.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=6ZGzODjJ1PiyMrDFWV1A7g",
+   "url": "https://e.vnexpress.net/news/news/crime/nearly-400-kg-of-crystal-meth-turns-up-in-freeze-dried-durian-packets-on-thailand-s-border-with-laos-5156843.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Nearly 400 kg of crystal meth turns up in freeze-dried durian packets on Thailand's border with Laos",
+   "date": "2026-12-16",
+   "desc": "Nearly 400 kg of crystal meth turns up in freeze-dried durian packets on Thailand's border with Laos"
+  },
+  {
+   "id": "f3b97b57f1e4",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/videocapture1797393867008-1797-1214-3306-1797393914.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=fvwZDvekiOspyTv91dXtyw",
+   "url": "https://e.vnexpress.net/news/news/traffic/dubai-airport-s-electric-air-taxi-makes-32-km-trip-to-marina-in-10-minutes-5156743.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Dubai airport's electric air taxi makes 32-km trip to Marina in 10 minutes",
+   "date": "2026-12-16",
+   "desc": "Dubai airport's electric air taxi makes 32-km trip to Marina in 10 minutes"
   },
   {
    "id": "2f7798543e04",
@@ -2880,126 +3000,6 @@
    "titulo": "Thailand to bid farewell to queen mother in crematorium decorated with gold paper",
    "date": "2026-12-03",
    "desc": "Thailand to bid farewell to queen mother in crematorium decorated with gold paper"
-  },
-  {
-   "id": "1ecbe09a3ddf",
-   "img": "https://vcdn1-suckhoe.vnecdn.net/2026/12/03/2aoborgfuk5jjizky0hljv7sv1bepc-7884-9232-1796263391.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=NBuf5KEFhaIybxEYjvGwPg",
-   "url": "https://e.vnexpress.net/news/news/motorcyclist-develops-severe-skin-irritation-after-spending-10-hours-daily-on-hanoi-s-polluted-streets-5152012.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Motorcyclist develops severe skin irritation after spending 10 hours daily on Hanoi's polluted streets",
-   "date": "2026-12-03",
-   "desc": "Motorcyclist develops severe skin irritation after spending 10 hours daily on Hanoi's polluted streets"
-  },
-  {
-   "id": "36b76d79a901",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577125.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/02/tech/xi-robot-curbs-trump-china/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Xi’s robot curbs show Trump that China has cards to play",
-   "date": "2026-12-02",
-   "desc": "Xi’s robot curbs show Trump that China has cards to play"
-  },
-  {
-   "id": "5dd07ec52394",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577138.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/02/world/politics/epstein-disclosure-house-doj/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "New Epstein disclosure bill passes House in rebuke to DOJ",
-   "date": "2026-12-02",
-   "desc": "New Epstein disclosure bill passes House in rebuke to DOJ"
-  },
-  {
-   "id": "2884b6e9d796",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577082.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/science-health/newborn-surgery-umbilical-cord/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Hospital performs Japan’s first lung surgery on newborn with umbilical cord intact",
-   "date": "2026-12-02",
-   "desc": "Hospital performs Japan’s first lung surgery on newborn with umbilical cord intact"
-  },
-  {
-   "id": "cd0050457a65",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577066.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/02/tax-free-sales-dive-november/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Department store tax-free sales dive in November",
-   "date": "2026-12-02",
-   "desc": "Department store tax-free sales dive in November"
-  },
-  {
-   "id": "2283a7c5e51f",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577077.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/foreign-ministry-pacific-islands-division/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Foreign Ministry creates Pacific islands policy division",
-   "date": "2026-12-02",
-   "desc": "Foreign Ministry creates Pacific islands policy division"
-  },
-  {
-   "id": "7caf8fa1723d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577058.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/02/markets/tokyo-commodity-exchange-european-brokers/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan’s Tocom draws European interest in power futures trading",
-   "date": "2026-12-02",
-   "desc": "Japan’s Tocom draws European interest in power futures trading"
-  },
-  {
-   "id": "580c48e760f9",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577064.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/crime-legal/station-push-platform-doors/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Suspect in fatal push incident chose station with no platform screen doors",
-   "date": "2026-12-02",
-   "desc": "Suspect in fatal push incident chose station with no platform screen doors"
-  },
-  {
-   "id": "f904bed6f6ae",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577053.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/crime-legal/nissan-greg-kelly-ruling-finalized/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Former Ghosn aide’s guilty ruling to be finalized",
-   "date": "2026-12-02",
-   "desc": "Former Ghosn aide’s guilty ruling to be finalized"
-  },
-  {
-   "id": "6aaa0a36aa19",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/02/dji-d-1796181079-4391-1796181088.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=1be9sg84zycGt0rerdJ_HA",
-   "url": "https://e.vnexpress.net/news/news/traffic/vietnam-airlines-vietjet-seek-delay-to-long-thanh-airport-operations-5151352.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam Airlines, Vietjet seek delay to Long Thanh airport operations",
-   "date": "2026-12-02",
-   "desc": "Vietnam Airlines, Vietjet seek delay to Long Thanh airport operations"
-  },
-  {
-   "id": "01264a365e5d",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/02/btt-1796182673.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=BGC6m46uH_Y2BqEN6IimFQ",
-   "url": "https://e.vnexpress.net/photo/environment/haze-so-thick-in-hanoi-that-drivers-struggle-to-read-road-signs-10-m-away-5151408.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Haze so thick in Hanoi that drivers struggle to read road signs 10 m away",
-   "date": "2026-12-02",
-   "desc": "Haze so thick in Hanoi that drivers struggle to read road signs 10 m away"
-  },
-  {
-   "id": "643d66b3e2cb",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/1796111408742f6bad78a01db4d2c5-4086-1520-1796114602.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=vA3fTiplY7A_zt5Duywh4w",
-   "url": "https://e.vnexpress.net/news/news/crime/chinese-men-detained-after-violent-brawl-at-coffee-shop-near-ha-long-bay-5151235.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Chinese men detained after violent brawl at coffee shop near Ha Long Bay",
-   "date": "2026-12-02",
-   "desc": "Chinese men detained after violent brawl at coffee shop near Ha Long Bay"
   }
  ]
 }
