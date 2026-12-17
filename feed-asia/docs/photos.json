@@ -1,6 +1,126 @@
 {
- "atualizado": "2026-12-16T22:58:07.546Z",
+ "atualizado": "2026-12-17T05:22:05.279Z",
  "fotos": [
+  {
+   "id": "c39911e42954",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579639.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/russia-ukraine-pow-swap-2/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Hundreds freed in second part of major Russia-Ukraine POW swap",
+   "date": "2026-12-17",
+   "desc": "Hundreds freed in second part of major Russia-Ukraine POW swap"
+  },
+  {
+   "id": "54c53a930757",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579644.jpg",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/17/soccer/fifa-peace-prize-rework/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "FIFA to revamp Peace Prize after criticism of award going to Donald Trump",
+   "date": "2026-12-17",
+   "desc": "FIFA to revamp Peace Prize after criticism of award going to Donald Trump"
+  },
+  {
+   "id": "64ae427f1c02",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579641.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/17/tech/google-1-billion-schools-ai-search/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Google to pay $1 billion and let U.S. schools limit AI in searches",
+   "date": "2026-12-17",
+   "desc": "Google to pay $1 billion and let U.S. schools limit AI in searches"
+  },
+  {
+   "id": "0ae7f435df9c",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579615.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/takaichi-rare-earth-commercial-use/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Takaichi says government aims to start commercial use of rare-earth mud in 2031",
+   "date": "2026-12-17",
+   "desc": "Takaichi says government aims to start commercial use of rare-earth mud in 2031"
+  },
+  {
+   "id": "2496e886286e",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579636.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/potential-tokyo-snowfall/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Tokyo could see first snowfall of the season this weekend",
+   "date": "2026-12-17",
+   "desc": "Tokyo could see first snowfall of the season this weekend"
+  },
+  {
+   "id": "ed413bb9d808",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579637.jpg",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/17/basketball/nba/nba-expansion-seattle-vegas/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "NBA moving toward adding expansion teams in Las Vegas and Seattle",
+   "date": "2026-12-17",
+   "desc": "NBA moving toward adding expansion teams in Las Vegas and Seattle"
+  },
+  {
+   "id": "d9ce1d79461d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579640.JPG",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/17/more-sports/bucky-irving-social-media-posts/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Buccaneers excuse Bucky Irving from practice amid questions about future",
+   "date": "2026-12-17",
+   "desc": "Buccaneers excuse Bucky Irving from practice amid questions about future"
+  },
+  {
+   "id": "4eebf25b3f3f",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579597.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/17/companies/chubu-electric-shareholders-demand/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Shareholders urge Chubu Electric to sue former execs over nuclear plant scandal",
+   "date": "2026-12-17",
+   "desc": "Shareholders urge Chubu Electric to sue former execs over nuclear plant scandal"
+  },
+  {
+   "id": "5751638d96c9",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/educationcommitteevisathumb150-7900-4070-1797409923.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=S5tfcSG_1Y1di-fDbbVetA",
+   "url": "https://e.vnexpress.net/news/news/education/students-are-being-refused-uk-visas-for-not-knowing-when-their-university-was-founded-mps-say-5156842.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Students are being refused UK visas for not knowing when their university was founded, MPs say",
+   "date": "2026-12-17",
+   "desc": "Students are being refused UK visas for not knowing when their university was founded, MPs say"
+  },
+  {
+   "id": "198937caba1e",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/932611364173166232232990429013-9746-3994-1797474910.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=5PRHUcf48D6EVFku90eAtw",
+   "url": "https://e.vnexpress.net/news/news/thai-king-and-queen-attend-royal-cremation-ceremony-for-queen-mother-sirikit-in-tiger-guards-uniforms-5157047.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Thai King and Queen attend royal cremation ceremony for Queen Mother Sirikit in Tiger Guards uniforms",
+   "date": "2026-12-17",
+   "desc": "Thai King and Queen attend royal cremation ceremony for Queen Mother Sirikit in Tiger Guards uniforms"
+  },
+  {
+   "id": "e77f2265ffb6",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/1797394011383-1797474937-6947-1797475096.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=kRhfh-DfmJA_40rgBoiB8w",
+   "url": "https://e.vnexpress.net/news/news/crime/frenchman-wanted-by-interpol-arrested-at-vietnam-border-gate-5157068.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Frenchman wanted by Interpol arrested at Vietnam border gate",
+   "date": "2026-12-17",
+   "desc": "Frenchman wanted by Interpol arrested at Vietnam border gate"
+  },
+  {
+   "id": "de9e8ed62796",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/malaysianssingaporecausewaythu-4148-1451-1797421356.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=CCJvTz6cXXAB8rBoxlQp_Q",
+   "url": "https://e.vnexpress.net/news/news/more-than-54-000-malaysians-have-given-up-their-citizenship-to-become-singaporeans-since-2022-5156921.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "More than 54,000 Malaysians have given up their citizenship to become Singaporeans since 2022",
+   "date": "2026-12-17",
+   "desc": "More than 54,000 Malaysians have given up their citizenship to become Singaporeans since 2022"
+  },
   {
    "id": "a132cff88d5d",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579356.jpg",
@@ -260,6 +380,36 @@
    "titulo": "15-year-old boy recovers after life-saving heart transplant",
    "date": "2026-12-16",
    "desc": "15-year-old boy recovers after life-saving heart transplant"
+  },
+  {
+   "id": "156b741efd6d",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/dji-1797384694.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=wYDGOr_WucRW9uWaxfAV4g",
+   "url": "https://e.vnexpress.net/photo/traffic/ho-chi-minh-citys-first-elevated-road-nears-completion-paving-way-for-long-thanh-airport-link-5156759.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Ho Chi Minh City's first elevated road nears completion, paving way for Long Thanh airport link",
+   "date": "2026-12-16",
+   "desc": "Ho Chi Minh City's first elevated road nears completion, paving way for Long Thanh airport link"
+  },
+  {
+   "id": "23f24808d494",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/videocapture-1797395116-2957-1797395120.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=qS_Uk-01NjGWf1bpAGnYiw",
+   "url": "https://e.vnexpress.net/news/news/education/99-year-old-forced-to-drop-out-of-school-at-13-graduates-from-college-5156752.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "99-year-old forced to drop out of school at 13 graduates from college",
+   "date": "2026-12-16",
+   "desc": "99-year-old forced to drop out of school at 13 graduates from college"
+  },
+  {
+   "id": "b99217f2e075",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/vitalygarievngxk5h3fvyqunsplas-5817-1929-1797314276.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Pd_KbgZ7noq3KNu0ZaRHtA",
+   "url": "https://e.vnexpress.net/news/news/brainteaser/which-country-has-asia-s-top-mathematics-university-5156315.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Which country has Asia's top mathematics university?",
+   "date": "2026-12-16",
+   "desc": "Which country has Asia's top mathematics university?"
   },
   {
    "id": "2f7798543e04",
@@ -2850,156 +3000,6 @@
    "titulo": "U.S. ex-National Security Adviser John Bolton sentenced to six months in prison",
    "date": "2026-12-04",
    "desc": "U.S. ex-National Security Adviser John Bolton sentenced to six months in prison"
-  },
-  {
-   "id": "5f70fdec4cbd",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/04/chinesemuaythaicoachthumb1500x-3601-3824-1796368278.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=uKDGwKpqpYkgZp22dNZpsw",
-   "url": "https://e.vnexpress.net/news/news/chinese-muay-thai-coach-faces-deportation-from-thailand-after-calling-it-dirty-and-dangerous-5152376.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Chinese Muay Thai coach faces deportation from Thailand after calling it dirty and dangerous",
-   "date": "2026-12-04",
-   "desc": "Chinese Muay Thai coach faces deportation from Thailand after calling it dirty and dangerous"
-  },
-  {
-   "id": "f01e4721b751",
-   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/1c10d7a5-2751-486c-a8af-cd341a7399c5_5106ac15.jpg?itok=ESDZe2q6&v=1796291054",
-   "url": "https://www.scmp.com/news/china/military/article/3376738/loyalty-first-china-overhauls-military-promotions-root-out-two-faced-brass",
-   "flag": "🇨🇳",
-   "src": "William Zheng · SCMP (Xinhua)",
-   "titulo": "Loyalty first: China overhauls military promotions to root out ‘two-faced’ brass",
-   "date": "2026-12-03",
-   "desc": "Loyalty first: China overhauls military promotions to root out ‘two-faced’ brass"
-  },
-  {
-   "id": "a021483ad4b6",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/577394.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/03/tech/tech-companies-advanced-encryption-warning/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. tech firms urge adoption of advanced encryption ‘as soon as possible’",
-   "date": "2026-12-03",
-   "desc": "U.S. tech firms urge adoption of advanced encryption ‘as soon as possible’"
-  },
-  {
-   "id": "a2630096c7a6",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/576951.jpg",
-   "url": "https://www.japantimes.co.jp/culture/2026/12/03/film/chain-of-roses/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "‘The Chain of Roses’ delivers comic rhythms with crackling tension",
-   "date": "2026-12-03",
-   "desc": "‘The Chain of Roses’ delivers comic rhythms with crackling tension"
-  },
-  {
-   "id": "c3f27a88833d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/576940.jpg",
-   "url": "https://www.japantimes.co.jp/culture/2026/12/03/film/my-crazy-feminist-girlfriend/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "‘My Crazy Feminist Girlfriend’: Middling adaptation of hit novel retains real-world relevance",
-   "date": "2026-12-03",
-   "desc": "‘My Crazy Feminist Girlfriend’: Middling adaptation of hit novel retains real-world relevance"
-  },
-  {
-   "id": "f7f42d8f2ae1",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/577391.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/03/companies/sakana-bloomberg-invest-ai/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Time is right for sovereign AI in Japan, Sakana AI CEO says",
-   "date": "2026-12-03",
-   "desc": "Time is right for sovereign AI in Japan, Sakana AI CEO says"
-  },
-  {
-   "id": "976bc5485d31",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/577217.JPG",
-   "url": "https://www.japantimes.co.jp/commentary/2026/12/03/world/france-radical-right-radical-left/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "France caught between the radical right and radical left",
-   "date": "2026-12-03",
-   "desc": "France caught between the radical right and radical left"
-  },
-  {
-   "id": "92773478c5c7",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/577370.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/crime-legal/south-korea-court-first-lady-gifts/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "South Korea top court upholds ex-first lady’s 5-year-term in jobs-for-gifts case",
-   "date": "2026-12-03",
-   "desc": "South Korea top court upholds ex-first lady’s 5-year-term in jobs-for-gifts case"
-  },
-  {
-   "id": "d7cad702075b",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/577283.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/03/tech/ai-jobs-workers-wef/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "AI set to create millions of jobs, but many workers may struggle, WEF says",
-   "date": "2026-12-03",
-   "desc": "AI set to create millions of jobs, but many workers may struggle, WEF says"
-  },
-  {
-   "id": "ff663b1a4b79",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/577372.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/03/japan/crime-legal/japan-state-minister-nakasone-speech-icc/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan proposes reform of ICC’s Prosecutors’ Office",
-   "date": "2026-12-03",
-   "desc": "Japan proposes reform of ICC’s Prosecutors’ Office"
-  },
-  {
-   "id": "c1afdfdb3f2f",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/03/f25974a0548d402fa8922862936407-3057-2603-1796286056.gif?w=900&h=0&q=100&dpr=1&fit=crop&s=6jtk6oS4-GqGQ3LlXE0cXw&t=image",
-   "url": "https://e.vnexpress.net/news/news/traffic/man-risks-life-to-pull-unconscious-motorcyclist-from-rail-tracks-seconds-before-train-arrives-5151991.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Man risks life to pull unconscious motorcyclist from rail tracks seconds before train arrives",
-   "date": "2026-12-03",
-   "desc": "Man risks life to pull unconscious motorcyclist from rail tracks seconds before train arrives"
-  },
-  {
-   "id": "390cc245e75d",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/03/z7880830076606-d04900e2dde-179-7678-5235-1796282817.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=iODiAWxI0Y4JHCLSUydpvg",
-   "url": "https://e.vnexpress.net/news/news/education/vietnam-proposes-barring-schools-from-teaching-international-curricula-until-grade-10-5151913.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam proposes barring schools from teaching international curricula until grade 10",
-   "date": "2026-12-03",
-   "desc": "Vietnam proposes barring schools from teaching international curricula until grade 10"
-  },
-  {
-   "id": "5d480b7333b1",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/01/vladimir-haltakov-nd7fuif0hnu-5206-9179-1796117132.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=SgtnPins0_n954lm8xOizg",
-   "url": "https://e.vnexpress.net/news/news/education/australia-faces-tough-2027-as-international-student-recruitment-starts-slowly-5151108.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Australia faces tough 2027 as international student recruitment starts slowly",
-   "date": "2026-12-03",
-   "desc": "Australia faces tough 2027 as international student recruitment starts slowly"
-  },
-  {
-   "id": "5d64c735ed1b",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/03/img-jpg-1796269255-3049-1796269272.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=lspT_xW6kh9W1sAIZ-bW9A",
-   "url": "https://e.vnexpress.net/news/news/education/english-to-become-compulsory-from-grade-1-in-vietnam-5151830.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "English to become compulsory from grade 1 in Vietnam",
-   "date": "2026-12-03",
-   "desc": "English to become compulsory from grade 1 in Vietnam"
-  },
-  {
-   "id": "15006c895cd0",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/03/img6976jpg-1796263544-1616-1796267569.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=4o77tCROEzyvtD0jkBM07g",
-   "url": "https://e.vnexpress.net/news/news/south-korea-to-launch-public-ai-service-on-dec-15-5151746.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "South Korea to launch public AI service on Dec 15",
-   "date": "2026-12-03",
-   "desc": "South Korea to launch public AI service on Dec 15"
   }
  ]
 }
