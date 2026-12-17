@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T14:58:15.175Z",
+ "atualizado": "2026-12-17T20:25:09.911Z",
  "fotos": [
   {
    "id": "c39911e42954",
@@ -280,6 +280,16 @@
    "titulo": "China's C919 passenger jet upgraded with free Wi-Fi at 10,000 meters",
    "date": "2026-12-17",
    "desc": "China's C919 passenger jet upgraded with free Wi-Fi at 10,000 meters"
+  },
+  {
+   "id": "3e9313e74661",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/highspeedrailway2027thumb1199x-5660-6491-1797521630.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=WmjpOG88iqq6uIIPybC_Ng",
+   "url": "https://e.vnexpress.net/news/news/traffic/work-on-vietnam-s-67b-bullet-train-could-start-in-late-2027-5157392.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Work on Vietnam's $67B bullet train could start in late 2027",
+   "date": "2026-12-17",
+   "desc": "Work on Vietnam's $67B bullet train could start in late 2027"
   },
   {
    "id": "a132cff88d5d",
@@ -2990,16 +3000,6 @@
    "titulo": "Turkish man spotted begging from tourists on Thai island had overstayed by 2,440 days",
    "date": "2026-12-04",
    "desc": "Turkish man spotted begging from tourists on Thai island had overstayed by 2,440 days"
-  },
-  {
-   "id": "bbf12d1ec3a2",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/03/melakajonkerstreetthumb1500x90-3360-2291-1796286693.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=CEwWyXviN_BGaRzRodv-kQ",
-   "url": "https://e.vnexpress.net/news/news/crime/man-faces-up-to-10-years-in-jail-for-groping-american-tourist-on-malaysian-street-5151978.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Man faces up to 10 years in jail for groping American tourist on Malaysian street",
-   "date": "2026-12-04",
-   "desc": "Man faces up to 10 years in jail for groping American tourist on Malaysian street"
   }
  ]
 }
