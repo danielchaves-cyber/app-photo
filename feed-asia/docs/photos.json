@@ -1,6 +1,106 @@
 {
- "atualizado": "2026-12-17T20:25:09.911Z",
+ "atualizado": "2026-12-18T04:48:16.494Z",
  "fotos": [
+  {
+   "id": "6d7436a56011",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579915.jpg",
+   "url": "https://www.japantimes.co.jp/environment/2026/12/18/wildlife/ibis-odyssey/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Under their wing: the human ‘mothers’ who led an ibis odyssey",
+   "date": "2026-12-18",
+   "desc": "Under their wing: the human ‘mothers’ who led an ibis odyssey"
+  },
+  {
+   "id": "b4aa12d5810b",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579890.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/18/companies/kidults-japan-toy-market/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "‘Kidults’ make their mark on toy market",
+   "date": "2026-12-18",
+   "desc": "‘Kidults’ make their mark on toy market"
+  },
+  {
+   "id": "169ea0da5b9c",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579909.JPG",
+   "url": "https://www.japantimes.co.jp/business/2026/12/18/companies/china-companies-us-data-centers/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Chinese companies hunt for access to AI chips in cat-and-mouse game with U.S.",
+   "date": "2026-12-18",
+   "desc": "Chinese companies hunt for access to AI chips in cat-and-mouse game with U.S."
+  },
+  {
+   "id": "a50dce715b26",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579919.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Bank of Japan takes rates to a 31-year high",
+   "date": "2026-12-18",
+   "desc": "Bank of Japan takes rates to a 31-year high"
+  },
+  {
+   "id": "f852a8da7872",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579897.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/18/world/society/egypt-stray-dogs/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Stray dogs a growing menace in Egypt as human and canine populations rise",
+   "date": "2026-12-18",
+   "desc": "Stray dogs a growing menace in Egypt as human and canine populations rise"
+  },
+  {
+   "id": "cca63f0c6082",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579910.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/18/world/crime-legal/bondi-attacks-inquiry/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
+   "date": "2026-12-18",
+   "desc": "Jewish Australians still at risk after Bondi attacks, inquiry finds"
+  },
+  {
+   "id": "26c25f5b8f4d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579892.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Iran hits at least eight oil tankers in a day, sources say",
+   "date": "2026-12-18",
+   "desc": "Iran hits at least eight oil tankers in a day, sources say"
+  },
+  {
+   "id": "676e9b6a1dd7",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579873.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/crime-legal/student-lawsuit-police-nagasaki/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "High school student sues Nagasaki Prefecture over police questioning",
+   "date": "2026-12-18",
+   "desc": "High school student sues Nagasaki Prefecture over police questioning"
+  },
+  {
+   "id": "c955219683d0",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/18/img-jpg-1797560662-2891-1797560677.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Trtyd63vWZFQIBSHkzNmlg",
+   "url": "https://e.vnexpress.net/news/news/hanoi-plans-to-reduce-population-in-core-area-by-36-in-20-years-5157490.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Hanoi plans to reduce population in core area by 36% in 20 years",
+   "date": "2026-12-18",
+   "desc": "Hanoi plans to reduce population in core area by 36% in 20 years"
+  },
+  {
+   "id": "eccdbfecf8ee",
+   "img": "https://vcdn1-giadinh.vnecdn.net/2026/12/06/1-1796558089-4148-1796569080.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=hb7MMwKh-d1IS9YViC3fPw",
+   "url": "https://e.vnexpress.net/news/news/770-students-share-eight-aging-toilets-at-cao-bang-school-5156702.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "770 students share eight aging toilets at Cao Bang school",
+   "date": "2026-12-18",
+   "desc": "770 students share eight aging toilets at Cao Bang school"
+  },
   {
    "id": "c39911e42954",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579639.jpg",
@@ -2900,106 +3000,6 @@
    "titulo": "Japan aims for ‘swift dissolution’ of loss-making Cool Japan Fund",
    "date": "2026-12-04",
    "desc": "Japan aims for ‘swift dissolution’ of loss-making Cool Japan Fund"
-  },
-  {
-   "id": "1f5a234fa902",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577588.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/us-forces-japan-tighter-rules/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. forces in Japan to impose stricter rules to tackle growing ‘misbehavior’",
-   "date": "2026-12-04",
-   "desc": "U.S. forces in Japan to impose stricter rules to tackle growing ‘misbehavior’"
-  },
-  {
-   "id": "98fe0bcc5705",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577583.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/04/asia-pacific/north-korea-nuclear-submarine/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "North Korea’s first nuclear-powered submarine in final construction stage, Seoul says",
-   "date": "2026-12-04",
-   "desc": "North Korea’s first nuclear-powered submarine in final construction stage, Seoul says"
-  },
-  {
-   "id": "ae60475fe255",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577594.jpeg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/uforce-drone-japan/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Ukraine-founded drone maker plans Japan production hub in 2027",
-   "date": "2026-12-04",
-   "desc": "Ukraine-founded drone maker plans Japan production hub in 2027"
-  },
-  {
-   "id": "00ccd0505f39",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577577.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/society/foreign-professional-visa-tighten/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan set to raise income requirements for ‘Highly Skilled Professional’ visa",
-   "date": "2026-12-04",
-   "desc": "Japan set to raise income requirements for ‘Highly Skilled Professional’ visa"
-  },
-  {
-   "id": "adb3f7107993",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577504.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/04/jtb-domestic-trips-new-year/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan’s domestic New Year travelers to log first drop in six years",
-   "date": "2026-12-04",
-   "desc": "Japan’s domestic New Year travelers to log first drop in six years"
-  },
-  {
-   "id": "3c11ec1e70a0",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577566.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/04/more-sports/chiefs-rams-tnf/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Kansas City Chiefs stifle Rams for 17-10 victory",
-   "date": "2026-12-04",
-   "desc": "Kansas City Chiefs stifle Rams for 17-10 victory"
-  },
-  {
-   "id": "d7644bf4e0fa",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/03/huy-copy-1796315172-9620-1796315311.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=z3v8ruVTwb37gN0LKWuUMQ",
-   "url": "https://e.vnexpress.net/news/news/education/vietnam-proposes-restricting-international-curricula-to-prioritize-national-language-and-history-education-5152295.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam proposes restricting international curricula to prioritize national language and history education",
-   "date": "2026-12-04",
-   "desc": "Vietnam proposes restricting international curricula to prioritize national language and history education"
-  },
-  {
-   "id": "d2a0a8fe368c",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/04/banophanvungvaquyhoachsudungat-4735-2900-1796356340.png?w=900&h=0&q=100&dpr=1&fit=crop&s=yTmS8IuieKcKcwjnDUdaEQ",
-   "url": "https://e.vnexpress.net/news/news/where-do-you-fit-into-ho-chi-minh-citys-100-year-master-plan-5152287.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Where do you fit into Ho Chi Minh City's 100-year master plan?",
-   "date": "2026-12-04",
-   "desc": "Where do you fit into Ho Chi Minh City's 100-year master plan?"
-  },
-  {
-   "id": "2fd87b17ec66",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/04/incheonairportstrikethumb1240x-7607-9162-1796323086.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=pMtNK5yHBJnwBUhkYgxMPw",
-   "url": "https://e.vnexpress.net/news/news/traffic/back-to-back-night-shifts-spark-strike-threat-at-south-korea-s-main-airport-ahead-of-year-end-holidays-5152127.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Back-to-back night shifts spark strike threat at South Korea's main airport ahead of year-end holidays",
-   "date": "2026-12-04",
-   "desc": "Back-to-back night shifts spark strike threat at South Korea's main airport ahead of year-end holidays"
-  },
-  {
-   "id": "f1fa52df4c66",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/04/kohphanganturkishoverstaythumb-1223-5418-1796323080.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=7MpOa5w9qB2Y1SHDsd5Igg",
-   "url": "https://e.vnexpress.net/news/news/crime/turkish-man-spotted-begging-from-tourists-on-thai-island-had-overstayed-by-2-440-days-5152126.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Turkish man spotted begging from tourists on Thai island had overstayed by 2,440 days",
-   "date": "2026-12-04",
-   "desc": "Turkish man spotted begging from tourists on Thai island had overstayed by 2,440 days"
   }
  ]
 }
