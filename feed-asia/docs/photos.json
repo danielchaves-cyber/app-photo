@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T14:49:42.793Z",
+ "atualizado": "2026-12-18T20:25:24.171Z",
  "fotos": [
   {
    "id": "6d7436a56011",
@@ -230,6 +230,16 @@
    "titulo": "Hanoi committee proposes cutting population in city center by 36% over 20 years",
    "date": "2026-12-18",
    "desc": "Hanoi committee proposes cutting population in city center by 36% over 20 years"
+  },
+  {
+   "id": "e9de19668f4f",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/18/longthanhairportthumb1195x717-5767-4786-1797598926.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=_hVgPU8SVnIf9PXn0_B0kA",
+   "url": "https://e.vnexpress.net/news/news/traffic/days-before-its-scheduled-opening-vietnam-s-long-thanh-airport-may-be-pushed-back-to-october-2027-5157758.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Days before its scheduled opening, Vietnam's Long Thanh airport may be pushed back to October 2027",
+   "date": "2026-12-18",
+   "desc": "Days before its scheduled opening, Vietnam's Long Thanh airport may be pushed back to October 2027"
   },
   {
    "id": "c39911e42954",
@@ -2990,16 +3000,6 @@
    "titulo": "Outgoing Japan envoy to Russia regrets lack of peace talks progress",
    "date": "2026-12-05",
    "desc": "Outgoing Japan envoy to Russia regrets lack of peace talks progress"
-  },
-  {
-   "id": "821da6cdf34a",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/577673.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/05/world/russia-military-finland-analysis/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Russia expands military sites near Finland as tensions with Europe mount",
-   "date": "2026-12-05",
-   "desc": "Russia expands military sites near Finland as tensions with Europe mount"
   }
  ]
 }
