@@ -1,6 +1,116 @@
 {
- "atualizado": "2026-12-18T20:25:24.171Z",
+ "atualizado": "2026-12-19T04:39:26.949Z",
  "fotos": [
+  {
+   "id": "0139d23d2733",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580048.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
+   "date": "2026-12-19",
+   "desc": "Trump threatens to pull U.S. troops from South Korea over trade deficit"
+  },
+  {
+   "id": "4ca708815a36",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580038.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Huge quake advisory issued after Hokkaido temblor",
+   "date": "2026-12-19",
+   "desc": "Huge quake advisory issued after Hokkaido temblor"
+  },
+  {
+   "id": "95db056d74b6",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580047.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/19/world/politics/us-progressives-presidential-candidate/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Bernie? Ro? U.S. progressives scour for presidential candidate after AOC chooses Senate.",
+   "date": "2026-12-19",
+   "desc": "Bernie? Ro? U.S. progressives scour for presidential candidate after AOC chooses Senate."
+  },
+  {
+   "id": "98609ae00612",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580046.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/19/world/politics/trump-republicans-weakened-epstein-veto/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Trump’s grip on Republicans weakened by Epstein veto",
+   "date": "2026-12-19",
+   "desc": "Trump’s grip on Republicans weakened by Epstein veto"
+  },
+  {
+   "id": "c36a0bb26b7a",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580045.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/19/tech/trump-labels-taiwan-chips-china/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Trump labels Taiwan-made chips as ‘made in China’",
+   "date": "2026-12-19",
+   "desc": "Trump labels Taiwan-made chips as ‘made in China’"
+  },
+  {
+   "id": "2aab555be119",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580044.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/19/tech/nvidia-madison-huang/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Nvidia’s Madison Huang turns on charm to rebuild father’s status",
+   "date": "2026-12-19",
+   "desc": "Nvidia’s Madison Huang turns on charm to rebuild father’s status"
+  },
+  {
+   "id": "3f4ef2ed6a84",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580043.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/19/world/crime-legal/luigi-mangione-sentenced-35-years/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+   "date": "2026-12-19",
+   "desc": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO"
+  },
+  {
+   "id": "62bfd83421d8",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580041.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/politics/upper-house-debates-seat-cut-bill/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "LDP drops plan to start Upper House debates on seat cut bill Monday",
+   "date": "2026-12-19",
+   "desc": "LDP drops plan to start Upper House debates on seat cut bill Monday"
+  },
+  {
+   "id": "59777dc596a9",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/18/philippineseaturtledeathsthumb-8705-8451-1797598939.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=XuAP6kDiO4MciTKu2dg97w",
+   "url": "https://e.vnexpress.net/news/news/environment/dead-sea-turtles-keep-washing-ashore-in-philippines-in-record-die-off-5157759.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Dead sea turtles keep washing ashore in Philippines in record die-off",
+   "date": "2026-12-19",
+   "desc": "Dead sea turtles keep washing ashore in Philippines in record die-off"
+  },
+  {
+   "id": "09184a6380ec",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/18/singaporedrugcouriersthumb1379-4791-5071-1797595619.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=zlkQtQDnS_lAE0fGsrhK8A",
+   "url": "https://e.vnexpress.net/news/news/crime/free-flights-and-hotel-stays-lure-16-singaporeans-into-carrying-470-kg-of-cannabis-for-drug-syndicate-5157755.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Free flights and hotel stays lure 16 Singaporeans into carrying 470 kg of cannabis for drug syndicate",
+   "date": "2026-12-19",
+   "desc": "Free flights and hotel stays lure 16 Singaporeans into carrying 470 kg of cannabis for drug syndicate"
+  },
+  {
+   "id": "95165a6a151a",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/pexels-olia-danilevich-1797388-2515-6436-1797388348.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=K2RsafJa-twPvLutDhaTfw",
+   "url": "https://e.vnexpress.net/news/news/education/66-of-international-students-stay-to-work-in-canada-compared-to-44-in-us-report-5156467.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "66% of international students stay to work in Canada, compared to 44% in US: report",
+   "date": "2026-12-19",
+   "desc": "66% of international students stay to work in Canada, compared to 44% in US: report"
+  },
   {
    "id": "6d7436a56011",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579915.jpg",
@@ -240,6 +350,26 @@
    "titulo": "Days before its scheduled opening, Vietnam's Long Thanh airport may be pushed back to October 2027",
    "date": "2026-12-18",
    "desc": "Days before its scheduled opening, Vietnam's Long Thanh airport may be pushed back to October 2027"
+  },
+  {
+   "id": "8cac07ddb066",
+   "img": "https://vcdn1-suckhoe.vnecdn.net/2026/12/18/1-1797566050-4105-1797566100.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=-Lr38F6fe4MdtghhMldNkg",
+   "url": "https://e.vnexpress.net/news/news/13-yo-girl-hospitalized-in-hanoi-after-being-punished-with-250-squats-at-school-5157677.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "13-yo girl hospitalized in Hanoi after being punished with 250 squats at school",
+   "date": "2026-12-18",
+   "desc": "13-yo girl hospitalized in Hanoi after being punished with 250 squats at school"
+  },
+  {
+   "id": "629f3be71a55",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/thitotnghiepthpt-1797498725-2423-1797498899.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=H6YNZLalcEJbDvSX2fziZw",
+   "url": "https://e.vnexpress.net/news/news/education/business-and-engineering-lead-vietnam-s-university-major-choices-mathematics-among-least-favored-5157285.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Business and engineering lead Vietnam's university major choices, mathematics among least favored",
+   "date": "2026-12-18",
+   "desc": "Business and engineering lead Vietnam's university major choices, mathematics among least favored"
   },
   {
    "id": "c39911e42954",
@@ -2870,136 +3000,6 @@
    "titulo": "Man arrested at Bondi beach as community gathers to remember attack",
    "date": "2026-12-06",
    "desc": "Man arrested at Bondi beach as community gathers to remember attack"
-  },
-  {
-   "id": "74ab2761f390",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/06/subzz-1796565045-1744-1796565090.webp?w=900&h=0&q=100&dpr=1&fit=crop&s=4OmHcnqBW4bp0hywtEukeA",
-   "url": "https://e.vnexpress.net/news/news/new-yorkers-march-across-brooklyn-bridge-to-honor-chinese-chef-killed-on-subway-5153041.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
-   "date": "2026-12-06",
-   "desc": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway"
-  },
-  {
-   "id": "e7eeaee63368",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577820.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/07/world/mi6-russia-disinformation-europe/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "MI6 head warns Russia plans to ramp up disinformation in Europe",
-   "date": "2026-12-06",
-   "desc": "MI6 head warns Russia plans to ramp up disinformation in Europe"
-  },
-  {
-   "id": "c6e6393cc7dd",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577644.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/politics/russia-spy-japan-return/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Russian spy sanctioned by U.K. is back living and working in Japan",
-   "date": "2026-12-05",
-   "desc": "Russian spy sanctioned by U.K. is back living and working in Japan"
-  },
-  {
-   "id": "a3f4ae4464cf",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/577670.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-cut-gsdf-personnel-10000-decade/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan to slash GSDF personnel by 10,000 in 10 years",
-   "date": "2026-12-05",
-   "desc": "Japan to slash GSDF personnel by 10,000 in 10 years"
-  },
-  {
-   "id": "db958d1f981b",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/577666.JPG",
-   "url": "https://www.japantimes.co.jp/business/2026/12/05/markets/yen-risks-us-japan-talks/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Yen risks further slide after U.S.-Japan talks as jobs data looms",
-   "date": "2026-12-05",
-   "desc": "Yen risks further slide after U.S.-Japan talks as jobs data looms"
-  },
-  {
-   "id": "1d9555184278",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/577664.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/politics/takaichi-political-funds-top-earner/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Takaichi top political funds earner among party chiefs in 2025",
-   "date": "2026-12-05",
-   "desc": "Takaichi top political funds earner among party chiefs in 2025"
-  },
-  {
-   "id": "4e63e0cbca39",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/577663.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/05/world/us-f-16-fighter-jet-down-iran/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Trump says pilot rescued after F-16 lost near Iran",
-   "date": "2026-12-05",
-   "desc": "Trump says pilot rescued after F-16 lost near Iran"
-  },
-  {
-   "id": "3d5144be51d8",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/05/cbfaaee40df4438f894d023b1314ed-4914-9623-1796436680.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ifycDxECgJ5Fh4Y26KYIMA",
-   "url": "https://e.vnexpress.net/news/news/traffic/fire-breaks-out-in-chinese-traffic-tunnel-killing-22-5152624.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Fire breaks out in Chinese traffic tunnel, killing 22",
-   "date": "2026-12-05",
-   "desc": "Fire breaks out in Chinese traffic tunnel, killing 22"
-  },
-  {
-   "id": "106d533e77f9",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/05/2aoborhf8tu8jra5dvgabluvqp-179-9541-2899-1796429329.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Gmd_jBgYRc_q6T_aA5SUXQ",
-   "url": "https://e.vnexpress.net/news/news/hcmc-eatery-collapses-in-suspected-gas-explosion-injuring-6-5152587.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "HCMC eatery collapses in suspected gas explosion, injuring 6",
-   "date": "2026-12-05",
-   "desc": "HCMC eatery collapses in suspected gas explosion, injuring 6"
-  },
-  {
-   "id": "f4ef6e891632",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577410.jpg",
-   "url": "https://www.japantimes.co.jp/culture/2026/12/05/art/claude-monet-japan-paintings/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "How Japan shaped Monet —and how he shaped Japan",
-   "date": "2026-12-05",
-   "desc": "How Japan shaped Monet —and how he shaped Japan"
-  },
-  {
-   "id": "51a91f92c2a9",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/577677.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/trump-mike-waltz-white-house-press-secretary/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Trump names U.N. Ambassador Mike Waltz as White House press secretary",
-   "date": "2026-12-05",
-   "desc": "Trump names U.N. Ambassador Mike Waltz as White House press secretary"
-  },
-  {
-   "id": "629dfc6aab97",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/577676.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/05/world/crime-legal/ice-agent-shoots-man-texas/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "ICE agent shoots man in Texas, leaving him hospitalized",
-   "date": "2026-12-05",
-   "desc": "ICE agent shoots man in Texas, leaving him hospitalized"
-  },
-  {
-   "id": "d63f16f14217",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/577675.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/politics/outgoing-japan-envoy-russia/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Outgoing Japan envoy to Russia regrets lack of peace talks progress",
-   "date": "2026-12-05",
-   "desc": "Outgoing Japan envoy to Russia regrets lack of peace talks progress"
   }
  ]
 }
