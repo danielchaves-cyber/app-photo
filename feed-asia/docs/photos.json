@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T04:39:26.949Z",
+ "atualizado": "2026-12-19T13:57:28.947Z",
  "fotos": [
   {
    "id": "0139d23d2733",
@@ -110,6 +110,116 @@
    "titulo": "66% of international students stay to work in Canada, compared to 44% in US: report",
    "date": "2026-12-19",
    "desc": "66% of international students stay to work in Canada, compared to 44% in US: report"
+  },
+  {
+   "id": "c95d3f4b95dc",
+   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/d250f1b9-70be-4803-81ff-b25ca0a2a488_eb6b9be4.jpg?itok=U-YKyCsO&v=1797676192",
+   "url": "https://www.scmp.com/news/china/military/article/3378715/china-issues-first-rules-joint-military-training-foreign-forces",
+   "flag": "🇨🇳",
+   "src": "Liu Zhen · SCMP (Xinhua)",
+   "titulo": "China issues first rules for joint military training with foreign forces",
+   "date": "2026-12-19",
+   "desc": "China issues first rules for joint military training with foreign forces"
+  },
+  {
+   "id": "452a4e193885",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580052.JPG",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/19/soccer/whitecaps-win-mls-cup/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Whitecaps capture first MLS Cup title amid uncertainty about team’s future",
+   "date": "2026-12-19",
+   "desc": "Whitecaps capture first MLS Cup title amid uncertainty about team’s future"
+  },
+  {
+   "id": "1216df1ac91a",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580051.JPG",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/19/more-sports/byu-beats-indiana-cfp/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "BYU knocks off defending champion Indiana to open College Football Playoff",
+   "date": "2026-12-19",
+   "desc": "BYU knocks off defending champion Indiana to open College Football Playoff"
+  },
+  {
+   "id": "6b599e44fdce",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580049.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Trump says to meet North Korea’s Kim ‘sometime next year’",
+   "date": "2026-12-19",
+   "desc": "Trump says to meet North Korea’s Kim ‘sometime next year’"
+  },
+  {
+   "id": "da8f706f1f1a",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/1-1797574625.png?w=900&h=0&q=100&dpr=1&fit=crop&s=kc-liTaUjC0lyHHyE5FiTQ",
+   "url": "https://e.vnexpress.net/photo/traffic/winding-overpasses-glowing-towers-and-elevated-toll-road-planned-for-ho-chi-minh-citys-southern-gateway-5157949.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Winding overpasses, glowing towers and elevated toll road planned for Ho Chi Minh City's southern gateway",
+   "date": "2026-12-19",
+   "desc": "Winding overpasses, glowing towers and elevated toll road planned for Ho Chi Minh City's southern gateway"
+  },
+  {
+   "id": "19701a7f643e",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/19/screenshot-1797660173-8254-1797660390.png?w=900&h=0&q=100&dpr=1&fit=crop&s=bBTdx98nZpsCGRag0rLVvA",
+   "url": "https://e.vnexpress.net/news/news/education/student-who-once-dropped-to-class-s-bottom-group-aces-south-korea-s-university-entrance-exam-5157919.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Student who once dropped to class's bottom group aces South Korea's university entrance exam",
+   "date": "2026-12-19",
+   "desc": "Student who once dropped to class's bottom group aces South Korea's university entrance exam"
+  },
+  {
+   "id": "f8f40c80226f",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/18/harvardmath55thumb1500x900-179-1213-2888-1797595542.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Jdaz7GUIJ7CwaF9czDBF0g",
+   "url": "https://e.vnexpress.net/news/news/education/students-flock-to-world-s-hardest-math-class-even-as-ai-shakes-up-mathematics-5157756.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Students flock to 'world's hardest math class' even as AI shakes up mathematics",
+   "date": "2026-12-19",
+   "desc": "Students flock to 'world's hardest math class' even as AI shakes up mathematics"
+  },
+  {
+   "id": "d72cda61ef24",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/19/loiex2721-frame-atm0s-17976544-2015-3888-1797654537.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=yN-ov139Yu8KET3yEpXznQ",
+   "url": "https://e.vnexpress.net/news/news/education/four-teams-advance-to-new-generation-students-finale-after-refining-tech-projects-5157892.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Four teams advance to New Generation Students finale after refining tech projects",
+   "date": "2026-12-19",
+   "desc": "Four teams advance to New Generation Students finale after refining tech projects"
+  },
+  {
+   "id": "30af1ae2b215",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/18/koreastudentsparttimethumb1500-1447-6017-1797579418.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=gNxdvP-nEYrrH2ir36iWQw",
+   "url": "https://e.vnexpress.net/news/news/education/south-korea-may-bar-foreign-students-with-weak-korean-from-part-time-jobs-5157638.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "South Korea may bar foreign students with weak Korean from part-time jobs",
+   "date": "2026-12-19",
+   "desc": "South Korea may bar foreign students with weak Korean from part-time jobs"
+  },
+  {
+   "id": "e85a3cb7388b",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/koreaintlstudenttuitionthumb13-2987-6770-1797329671.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=TWxzQ_TQIADBmClRAMVeYw",
+   "url": "https://e.vnexpress.net/news/news/education/foreign-students-at-seoul-s-top-universities-protest-tuition-hikes-double-those-for-koreans-5156499.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Foreign students at Seoul's top universities protest tuition hikes double those for Koreans",
+   "date": "2026-12-19",
+   "desc": "Foreign students at Seoul's top universities protest tuition hikes double those for Koreans"
+  },
+  {
+   "id": "e4a5e097aab0",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/19/wm12aoborkxdiqjx45n3yeeaohvmzb-2375-6631-1797658013.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=H7Z-meD5rwpRYp5XwYZVJg",
+   "url": "https://e.vnexpress.net/news/news/midnight-fire-destroys-houses-kills-5-family-members-in-vietnam-s-can-tho-5157817.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Midnight fire destroys houses, kills 5 family members in Vietnam's Can Tho",
+   "date": "2026-12-19",
+   "desc": "Midnight fire destroys houses, kills 5 family members in Vietnam's Can Tho"
   },
   {
    "id": "6d7436a56011",
@@ -2890,116 +3000,6 @@
    "titulo": "Honda to promote 49-year-old Mahito Shikama to president",
    "date": "2026-12-06",
    "desc": "Honda to promote 49-year-old Mahito Shikama to president"
-  },
-  {
-   "id": "319e1b9269fa",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577696.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/politics/15-million-income-foreign-biz-managers/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan to set ¥15 million income requirement for ‘Highly Skilled Professional’ visa",
-   "date": "2026-12-06",
-   "desc": "Japan to set ¥15 million income requirement for ‘Highly Skilled Professional’ visa"
-  },
-  {
-   "id": "cadf60e8acdf",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577695.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/data-breaches-outsourced-services/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Data breaches via outsourced services surge in Japan",
-   "date": "2026-12-06",
-   "desc": "Data breaches via outsourced services surge in Japan"
-  },
-  {
-   "id": "dda62877cd1b",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577693.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/06/soccer/manchester-united-end-winless-run/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Manchester United end winless run after protest delays kickoff",
-   "date": "2026-12-06",
-   "desc": "Manchester United end winless run after protest delays kickoff"
-  },
-  {
-   "id": "b8d78b887cc4",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577775.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/chuck-schumer-to-retire/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT",
-   "date": "2026-12-06",
-   "desc": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT"
-  },
-  {
-   "id": "0beb05e53bba",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577772.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/takaichi-defends-makeup-expenses/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Takaichi defends makeup expenses in political funds report",
-   "date": "2026-12-06",
-   "desc": "Takaichi defends makeup expenses in political funds report"
-  },
-  {
-   "id": "0fc345edc822",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577771.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/china-expels-japanese-fishing-boat-senkakus/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "China Coast Guard expels Japanese fishing boat from disputed waters",
-   "date": "2026-12-06",
-   "desc": "China Coast Guard expels Japanese fishing boat from disputed waters"
-  },
-  {
-   "id": "2674a534da80",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577768.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/israel-eisenkot-deadline-netanyahu-era/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era",
-   "date": "2026-12-06",
-   "desc": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era"
-  },
-  {
-   "id": "2f505955a53e",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577765.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/meloni-le-pen-ties-europe-electoral-gains/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Meloni and Le Pen seek to mend ties as Europe’s right eyes electoral gains",
-   "date": "2026-12-06",
-   "desc": "Meloni and Le Pen seek to mend ties as Europe’s right eyes electoral gains"
-  },
-  {
-   "id": "87e9b8dec70d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/576719.jpg",
-   "url": "https://www.japantimes.co.jp/environment/2026/12/06/energy/steel-carbon-capture-project/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "In Chiba, world’s first carbon capture for steel faces cost and community challenges",
-   "date": "2026-12-06",
-   "desc": "In Chiba, world’s first carbon capture for steel faces cost and community challenges"
-  },
-  {
-   "id": "fec4cf818690",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577764.JPG",
-   "url": "https://www.japantimes.co.jp/business/2026/12/06/tech/anthropic-openai-cryptography-weakness/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Anthropic and OpenAI find cryptography ‘weaknesses’ but rule out immediate threat",
-   "date": "2026-12-06",
-   "desc": "Anthropic and OpenAI find cryptography ‘weaknesses’ but rule out immediate threat"
-  },
-  {
-   "id": "2bf1ec3605f8",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577762.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/crime-legal/man-arrested-bondi-beach-attack/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Man arrested at Bondi beach as community gathers to remember attack",
-   "date": "2026-12-06",
-   "desc": "Man arrested at Bondi beach as community gathers to remember attack"
   }
  ]
 }
