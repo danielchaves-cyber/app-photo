@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T13:57:28.947Z",
+ "atualizado": "2026-12-19T19:39:03.178Z",
  "fotos": [
   {
    "id": "0139d23d2733",
@@ -220,6 +220,16 @@
    "titulo": "Midnight fire destroys houses, kills 5 family members in Vietnam's Can Tho",
    "date": "2026-12-19",
    "desc": "Midnight fire destroys houses, kills 5 family members in Vietnam's Can Tho"
+  },
+  {
+   "id": "f30fd192021f",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/19/koreantouristlauonghoangthumb1-6267-8311-1797690000.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=SNE8HoKN0SmjK65tDDSgvw",
+   "url": "https://e.vnexpress.net/news/news/south-korean-tourist-slips-off-cliff-edge-trail-while-taking-photos-in-vietnam-5158027.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "South Korean tourist slips off cliff-edge trail while taking photos in Vietnam",
+   "date": "2026-12-19",
+   "desc": "South Korean tourist slips off cliff-edge trail while taking photos in Vietnam"
   },
   {
    "id": "6d7436a56011",
@@ -2990,16 +3000,6 @@
    "titulo": "Japan’s foreign minister makes first-ever visit to Tonga",
    "date": "2026-12-06",
    "desc": "Japan’s foreign minister makes first-ever visit to Tonga"
-  },
-  {
-   "id": "82103a89873a",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577700.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/06/companies/honda-shikama-president/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Honda to promote 49-year-old Mahito Shikama to president",
-   "date": "2026-12-06",
-   "desc": "Honda to promote 49-year-old Mahito Shikama to president"
   }
  ]
 }
