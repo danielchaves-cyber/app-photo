@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T14:12:45.487Z",
+ "atualizado": "2026-12-20T19:52:54.210Z",
  "fotos": [
   {
    "id": "c47827aee7bc",
@@ -170,6 +170,26 @@
    "titulo": "Three Chinese nationals arrested at Vietnam airport over robbery in debt dispute",
    "date": "2026-12-20",
    "desc": "Three Chinese nationals arrested at Vietnam airport over robbery in debt dispute"
+  },
+  {
+   "id": "9a1c659f1104",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580020.jpg",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/20/world/japan-needs-stronger-voice/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan needs a stronger voice in a fractured world",
+   "date": "2026-12-20",
+   "desc": "Japan needs a stronger voice in a fractured world"
+  },
+  {
+   "id": "3a7839e4738d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580007.jpg",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/20/world/japans-drones-cant-wait/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan’s drone wingmen can’t wait until 2035",
+   "date": "2026-12-20",
+   "desc": "Japan’s drone wingmen can’t wait until 2035"
   },
   {
    "id": "0139d23d2733",
@@ -2980,26 +3000,6 @@
    "titulo": "Tech stocks dominate trading as Wall Street’s 23-hour day begins",
    "date": "2026-12-07",
    "desc": "Tech stocks dominate trading as Wall Street’s 23-hour day begins"
-  },
-  {
-   "id": "981cdd80bccc",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577355.jpg",
-   "url": "https://www.japantimes.co.jp/commentary/2026/12/07/japan/japan-indo-pacific-order/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan must help rebuild the Indo-Pacific order",
-   "date": "2026-12-07",
-   "desc": "Japan must help rebuild the Indo-Pacific order"
-  },
-  {
-   "id": "506f9e932f87",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577987.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/japan-school-curricula-revamp/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan to revamp school curricula in response to AI, evolving labor market",
-   "date": "2026-12-07",
-   "desc": "Japan to revamp school curricula in response to AI, evolving labor market"
   }
  ]
 }
