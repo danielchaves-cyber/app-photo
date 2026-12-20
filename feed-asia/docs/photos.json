@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T19:52:54.210Z",
+ "atualizado": "2026-12-20T23:14:50.975Z",
  "fotos": [
   {
    "id": "c47827aee7bc",
@@ -190,6 +190,16 @@
    "titulo": "Japan’s drone wingmen can’t wait until 2035",
    "date": "2026-12-20",
    "desc": "Japan’s drone wingmen can’t wait until 2035"
+  },
+  {
+   "id": "5ebc5c9be77c",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/21/579337.png",
+   "url": "https://www.japantimes.co.jp/culture/2026/12/21/film/christmas-film-japan-taniguchi-oshima-mifune-sakamoto-bowie/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "A different kind of Christmas classic for the holidays",
+   "date": "2026-12-20",
+   "desc": "A different kind of Christmas classic for the holidays"
   },
   {
    "id": "0139d23d2733",
@@ -2990,16 +3000,6 @@
    "titulo": "U.S. to allow Chinese critical minerals despite Trump ban",
    "date": "2026-12-07",
    "desc": "U.S. to allow Chinese critical minerals despite Trump ban"
-  },
-  {
-   "id": "1eb107502cde",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577986.JPG",
-   "url": "https://www.japantimes.co.jp/business/2026/12/07/markets/tech-stocks-wall-street-23hour/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Tech stocks dominate trading as Wall Street’s 23-hour day begins",
-   "date": "2026-12-07",
-   "desc": "Tech stocks dominate trading as Wall Street’s 23-hour day begins"
   }
  ]
 }
