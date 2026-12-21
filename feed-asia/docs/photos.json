@@ -1,6 +1,106 @@
 {
- "atualizado": "2026-12-20T23:14:50.975Z",
+ "atualizado": "2026-12-21T04:54:31.967Z",
  "fotos": [
+  {
+   "id": "fe25fbf9f108",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/579685.jpg",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/21/world/james-bond-plot-twist/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "The James Bond plot twist that has U.S. allies shaken — and stirred",
+   "date": "2026-12-21",
+   "desc": "The James Bond plot twist that has U.S. allies shaken — and stirred"
+  },
+  {
+   "id": "01e04a72efe6",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/21/580218.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/society/mounjaro-weight-loss-health-risks/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Mounjaro use for weight loss poses life-threatening risks, health ministry warns",
+   "date": "2026-12-21",
+   "desc": "Mounjaro use for weight loss poses life-threatening risks, health ministry warns"
+  },
+  {
+   "id": "af4efc711188",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/21/580140.JPG",
+   "url": "https://www.japantimes.co.jp/environment/2026/12/21/sustainability/mexican-water-waste-tequila-industry/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Mexican waterways choked with waste from booming tequila industry",
+   "date": "2026-12-21",
+   "desc": "Mexican waterways choked with waste from booming tequila industry"
+  },
+  {
+   "id": "a3cfdeba3142",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/21/580210.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/asia-pacific/politics/philippine-graft-scandal-politics/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Vast Philippine graft scandal may get overtaken by campaign politics",
+   "date": "2026-12-21",
+   "desc": "Vast Philippine graft scandal may get overtaken by campaign politics"
+  },
+  {
+   "id": "7dfb819cd00b",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/21/580240.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/tokyo-first-snow/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Tokyo sees first snow of the season",
+   "date": "2026-12-21",
+   "desc": "Tokyo sees first snow of the season"
+  },
+  {
+   "id": "0a0e2026291f",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/21/580198.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/gsdf-officer-assault-penalty/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "GSDF officer faced concentrated assault in ‘private training,’ sources say",
+   "date": "2026-12-21",
+   "desc": "GSDF officer faced concentrated assault in ‘private training,’ sources say"
+  },
+  {
+   "id": "88ca2649f242",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578016.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/society/doctors-cosmetic-medicine/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "More doctors enter cosmetic medicine after residency, raising concerns",
+   "date": "2026-12-21",
+   "desc": "More doctors enter cosmetic medicine after residency, raising concerns"
+  },
+  {
+   "id": "d739cff17206",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/21/580235.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/21/tokyo-condo-price-cuts-record-margin/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Tokyo condo price cuts hit record, surpassing Lehman-era levels",
+   "date": "2026-12-21",
+   "desc": "Tokyo condo price cuts hit record, surpassing Lehman-era levels"
+  },
+  {
+   "id": "2b6fd04180ec",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/21/19dec26-nr-photo4-jpeg-1797824-2563-4290-1797824965.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=z4vH8fBM2eTOiyIEivzjww",
+   "url": "https://e.vnexpress.net/news/news/singapore-becomes-first-southeast-asian-nation-to-unveil-f-35-stealth-fighter-5158380.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Singapore becomes first Southeast Asian nation to unveil F-35 stealth fighter",
+   "date": "2026-12-21",
+   "desc": "Singapore becomes first Southeast Asian nation to unveil F-35 stealth fighter"
+  },
+  {
+   "id": "fb8abcc3f07d",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/21/thai-jpeg-1797820770-3204-1797820917.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=rAiqjIkx9Lja6PaiGDuFJA",
+   "url": "https://e.vnexpress.net/news/news/thai-queen-mother-s-crematorium-opens-for-public-viewing-5158310.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Thai Queen Mother's crematorium opens for public viewing",
+   "date": "2026-12-21",
+   "desc": "Thai Queen Mother's crematorium opens for public viewing"
+  },
   {
    "id": "c47827aee7bc",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580098.JPG",
@@ -2900,106 +3000,6 @@
    "titulo": "U.S. frustrates Japanese push to expand Patriot missile production",
    "date": "2026-12-07",
    "desc": "U.S. frustrates Japanese push to expand Patriot missile production"
-  },
-  {
-   "id": "202cb9a2f6df",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577800.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/hiroshima-atomic-bomb-dome-world-heritage-listing-30-years/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Hiroshima marks 30th anniversary of A-Bomb Dome’s UNESCO listing",
-   "date": "2026-12-07",
-   "desc": "Hiroshima marks 30th anniversary of A-Bomb Dome’s UNESCO listing"
-  },
-  {
-   "id": "7b312e5120e7",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577798.JPG",
-   "url": "https://www.japantimes.co.jp/business/2026/12/07/markets/round-the-clock-trading/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Round-the-clock trading looms, bringing headaches and opportunities",
-   "date": "2026-12-07",
-   "desc": "Round-the-clock trading looms, bringing headaches and opportunities"
-  },
-  {
-   "id": "e44418f0b830",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577796.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/07/world/politics/israeli-military-hamas-chief-gaza/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Israeli military kills chief of Hamas’ armed wing in Gaza strike",
-   "date": "2026-12-07",
-   "desc": "Israeli military kills chief of Hamas’ armed wing in Gaza strike"
-  },
-  {
-   "id": "6255f89a228d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577830.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/bluefin-tuna-quota-hike/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan secures 25% hike in larger Pacific bluefin tuna quota",
-   "date": "2026-12-07",
-   "desc": "Japan secures 25% hike in larger Pacific bluefin tuna quota"
-  },
-  {
-   "id": "61abff354f81",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577799.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/07/world/politics/brazil-court-jair-bolsonaro-sentence/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Brazil top court clears way to reduce Jair Bolsonaro’s sentence",
-   "date": "2026-12-07",
-   "desc": "Brazil top court clears way to reduce Jair Bolsonaro’s sentence"
-  },
-  {
-   "id": "b17791a88fc5",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577802.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/crime-legal/christel-takigawa-car-accident/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "TV announcer Christel Takigawa, wife of Shinjiro Koizumi, involved in traffic accident",
-   "date": "2026-12-07",
-   "desc": "TV announcer Christel Takigawa, wife of Shinjiro Koizumi, involved in traffic accident"
-  },
-  {
-   "id": "bc8eef47053c",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/04/airasiacarbonsurchargethumb150-9140-6176-1796377419.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=daupBrltrw5C0CVXPZhHeA",
-   "url": "https://e.vnexpress.net/news/news/traffic/airasia-to-add-carbon-surcharge-to-international-fares-double-for-flatbed-seats-5152479.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "AirAsia to add carbon surcharge to international fares, double for flatbed seats",
-   "date": "2026-12-07",
-   "desc": "AirAsia to add carbon surcharge to international fares, double for flatbed seats"
-  },
-  {
-   "id": "5334a0d6cfa7",
-   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/07/237d2a2e-d4ba-41da-9052-00ea48af26fd_b404ec85.jpg?itok=AR9xQpdK&v=1796632377",
-   "url": "https://www.scmp.com/business/china-business/article/3377124/china-property-stocks-rally-politburo-pledge-stabilise-housing-market",
-   "flag": "🇨🇳",
-   "src": "Peggy Ye · SCMP (Xinhua)",
-   "titulo": "China property stocks rally on Politburo pledge to stabilise housing market",
-   "date": "2026-12-07",
-   "desc": "China property stocks rally on Politburo pledge to stabilise housing market"
-  },
-  {
-   "id": "02653f17093a",
-   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/07/73dae1e8-28d6-4ccd-9753-cc7acc0e5dfd_bd055629.jpg?itok=-yoMJx6W&v=1796624897",
-   "url": "https://www.scmp.com/economy/china-economy/article/3377096/politburo-vows-secure-jobs-stabilise-economy-amid-domestic-global-uncertainty",
-   "flag": "🇨🇳",
-   "src": "Sylvia Ma · SCMP (Xinhua)",
-   "titulo": "China’s Politburo vows to secure jobs, stabilise economy ahead of 21st party congress",
-   "date": "2026-12-07",
-   "desc": "China’s Politburo vows to secure jobs, stabilise economy ahead of 21st party congress"
-  },
-  {
-   "id": "c1d98ebde3b9",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577988.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/07/world/us-chinese-critical-minerals-waiver/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. to allow Chinese critical minerals despite Trump ban",
-   "date": "2026-12-07",
-   "desc": "U.S. to allow Chinese critical minerals despite Trump ban"
   }
  ]
 }
