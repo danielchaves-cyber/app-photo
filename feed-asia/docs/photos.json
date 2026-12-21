@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T04:54:31.967Z",
+ "atualizado": "2026-12-21T17:44:40.582Z",
  "fotos": [
   {
    "id": "fe25fbf9f108",
@@ -100,6 +100,106 @@
    "titulo": "Thai Queen Mother's crematorium opens for public viewing",
    "date": "2026-12-21",
    "desc": "Thai Queen Mother's crematorium opens for public viewing"
+  },
+  {
+   "id": "d297f478b7d9",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/21/580333.JPG",
+   "url": "https://www.japantimes.co.jp/business/2026/12/21/japan-chip-gear-stocks-us-curbs/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan chip-gear stocks fall on worries over U.S. export curbs",
+   "date": "2026-12-21",
+   "desc": "Japan chip-gear stocks fall on worries over U.S. export curbs"
+  },
+  {
+   "id": "19def1ce6670",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/21/580332.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/gsdf-member-arrest-hotel-assault/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "GSDF member arrested for allegedly assaulting hotel worker",
+   "date": "2026-12-21",
+   "desc": "GSDF member arrested for allegedly assaulting hotel worker"
+  },
+  {
+   "id": "de3255c95998",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/21/580265.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/society/hokkaido-kelp-fishing-tradition/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Kelp harvester in Hokkaido works to keep the industry running",
+   "date": "2026-12-21",
+   "desc": "Kelp harvester in Hokkaido works to keep the industry running"
+  },
+  {
+   "id": "8d516c887a59",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/579440.jpg",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/21/japan/defense-fight-japan-needs/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Hawk vs. hawk is the defense fight Japan needs",
+   "date": "2026-12-21",
+   "desc": "Hawk vs. hawk is the defense fight Japan needs"
+  },
+  {
+   "id": "b3e7b8061b9d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/21/580329.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/supreme-court-overturn-voting-ban-ruling/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan’s Supreme Court dismisses appeal by former inmate seeking voting rights",
+   "date": "2026-12-21",
+   "desc": "Japan’s Supreme Court dismisses appeal by former inmate seeking voting rights"
+  },
+  {
+   "id": "606cd8f21eb4",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/579207.jpg",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/21/world/no-right-wing-wave/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Is there really a right-wing wave?",
+   "date": "2026-12-21",
+   "desc": "Is there really a right-wing wave?"
+  },
+  {
+   "id": "cd60e17c0250",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/21/580316.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/educators-misconduct-survey/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Cases of teacher sexual misconduct involving students rise over 25% in Japan",
+   "date": "2026-12-21",
+   "desc": "Cases of teacher sexual misconduct involving students rise over 25% in Japan"
+  },
+  {
+   "id": "d8970a9392fc",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/21/ogunlesiharvardthumb1500x900-1-2613-1786-1797838455.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=BbcY-zEoBF7CZOwNnfQXeQ",
+   "url": "https://e.vnexpress.net/news/news/education/nigerian-billionaire-has-spent-50-years-looking-for-harvard-woman-he-wants-to-repay-5158487.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Nigerian billionaire has spent 50 years looking for Harvard woman he wants to repay",
+   "date": "2026-12-21",
+   "desc": "Nigerian billionaire has spent 50 years looking for Harvard woman he wants to repay"
+  },
+  {
+   "id": "b2cc6e0c86f6",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/21/ningboyunhushellsthumb1260x756-1843-1708-1797838519.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=pPNj91JZG0tYMc9v0vfNSg",
+   "url": "https://e.vnexpress.net/news/news/drill-cores-from-deep-beneath-chinese-port-city-reveal-people-living-off-the-sea-10-000-years-ago-5158486.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Drill cores from deep beneath Chinese port city reveal people living off the sea 10,000 years ago",
+   "date": "2026-12-21",
+   "desc": "Drill cores from deep beneath Chinese port city reveal people living off the sea 10,000 years ago"
+  },
+  {
+   "id": "331bf93a3d8b",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/21/mazuboardingpassthumb1500x900-5088-4879-1797838336.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=T_OQYH6ELno8gLnuS2xdZQ",
+   "url": "https://e.vnexpress.net/news/news/chinese-sea-goddess-flies-to-thailand-as-vip-passenger-with-her-own-boarding-pass-5158484.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Chinese sea goddess flies to Thailand as VIP passenger with her own boarding pass",
+   "date": "2026-12-21",
+   "desc": "Chinese sea goddess flies to Thailand as VIP passenger with her own boarding pass"
   },
   {
    "id": "c47827aee7bc",
@@ -2900,106 +3000,6 @@
    "titulo": "Japan business failures up 14.6% in November",
    "date": "2026-12-08",
    "desc": "Japan business failures up 14.6% in November"
-  },
-  {
-   "id": "070cd59dbf6f",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578210.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/crime-legal/miyagi-man-fresh-arrest-warrant/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Man served fresh warrant for dumping girl’s body in Miyagi Prefecture",
-   "date": "2026-12-08",
-   "desc": "Man served fresh warrant for dumping girl’s body in Miyagi Prefecture"
-  },
-  {
-   "id": "5a8e89d0e766",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578198.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/crime-legal/sdf-death-private-training/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "GSDF member dies covered in wounds after ‘private training,’ report says",
-   "date": "2026-12-08",
-   "desc": "GSDF member dies covered in wounds after ‘private training,’ report says"
-  },
-  {
-   "id": "c6fb2a72eaf5",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/577991.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Trump threatens troops and Ukraine aid cuts if government shuts down",
-   "date": "2026-12-08",
-   "desc": "Trump threatens troops and Ukraine aid cuts if government shuts down"
-  },
-  {
-   "id": "67c00706e36d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578194.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/mounjaro-prescription-foreigners/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan investigates increasing Mounjaro prescriptions for foreign tourists",
-   "date": "2026-12-08",
-   "desc": "Japan investigates increasing Mounjaro prescriptions for foreign tourists"
-  },
-  {
-   "id": "d2739a15a920",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/HUY-5058-copy-1796713747.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ASm97gStqvAq7KPaznOm-w",
-   "url": "https://e.vnexpress.net/photo/news/vietnamese-folk-hero-rides-iron-horse-at-defense-expo-rehearsal-5153826.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnamese folk hero rides iron horse at defense expo rehearsal",
-   "date": "2026-12-08",
-   "desc": "Vietnamese folk hero rides iron horse at defense expo rehearsal"
-  },
-  {
-   "id": "77b26624dd99",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/08/chinesescamringtrialthumb1386x-9848-1771-1796734992.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=401h-0pdglRkHAVhK2-w5g",
-   "url": "https://e.vnexpress.net/news/news/crime/31-chinese-nationals-go-on-trial-in-vietnam-for-posing-as-women-online-to-scam-japanese-men-seeking-love-5153895.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "31 Chinese nationals go on trial in Vietnam for posing as women online to scam Japanese men seeking love",
-   "date": "2026-12-08",
-   "desc": "31 Chinese nationals go on trial in Vietnam for posing as women online to scam Japanese men seeking love"
-  },
-  {
-   "id": "22e739cde435",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/07/to-duy-quang-jpeg-1796616866-2905-1796616889.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Z5G2f4KB_RuINgMaC0lNjA",
-   "url": "https://e.vnexpress.net/news/news/education/vietnamese-physicist-returns-home-from-us-under-hanoi-talent-program-5153202.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnamese physicist returns home from US under Hanoi talent program",
-   "date": "2026-12-08",
-   "desc": "Vietnamese physicist returns home from US under Hanoi talent program"
-  },
-  {
-   "id": "0671da463cab",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/08/1791887575692d86a3c64c99905c64-2935-7410-1796704232.webp?w=900&h=0&q=100&dpr=1&fit=crop&s=vvaohHcD0BIKez72YK1tjw",
-   "url": "https://e.vnexpress.net/news/news/ho-chi-minh-city-to-host-asean-learning-cities-conference-5153670.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Ho Chi Minh City to host ASEAN learning cities conference",
-   "date": "2026-12-08",
-   "desc": "Ho Chi Minh City to host ASEAN learning cities conference"
-  },
-  {
-   "id": "8424fc7725df",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/08/xebuyt-1796704765-2712-1796704907.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=5vw3bAaaHnlTqXuJny9opw",
-   "url": "https://e.vnexpress.net/news/news/japan-s-first-female-pm-takaichi-named-world-s-most-powerful-woman-5153679.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Japan's first female PM Takaichi named world's most powerful woman",
-   "date": "2026-12-08",
-   "desc": "Japan's first female PM Takaichi named world's most powerful woman"
-  },
-  {
-   "id": "6edd5d9baa3c",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577816.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/patriot-production-us-japan/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. frustrates Japanese push to expand Patriot missile production",
-   "date": "2026-12-07",
-   "desc": "U.S. frustrates Japanese push to expand Patriot missile production"
   }
  ]
 }
