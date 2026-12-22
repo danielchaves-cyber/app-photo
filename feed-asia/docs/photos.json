@@ -1,6 +1,66 @@
 {
- "atualizado": "2026-12-21T17:44:40.582Z",
+ "atualizado": "2026-12-22T02:00:35.987Z",
  "fotos": [
+  {
+   "id": "187093fba01d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/22/580369.JPG",
+   "url": "https://www.japantimes.co.jp/environment/2026/12/22/climate-change/carney-climate-canada-economy/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Carney faces climate backlash as he tries to protect Canada’s economy",
+   "date": "2026-12-22",
+   "desc": "Carney faces climate backlash as he tries to protect Canada’s economy"
+  },
+  {
+   "id": "72db2bf845db",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/22/580362.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/22/world/politics/europe-defense-firms-russia/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Bodyguards and burner phones: European defense firms step up security over Russia threat",
+   "date": "2026-12-22",
+   "desc": "Bodyguards and burner phones: European defense firms step up security over Russia threat"
+  },
+  {
+   "id": "aa62b99e937f",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/22/580340.JPG",
+   "url": "https://www.japantimes.co.jp/business/2026/12/22/tech/ai-chip-curbs-congress-nvidia/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "AI chip curbs passed by U.S. Congress in wake of Nvidia scandal",
+   "date": "2026-12-22",
+   "desc": "AI chip curbs passed by U.S. Congress in wake of Nvidia scandal"
+  },
+  {
+   "id": "9badbe9996d7",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/22/580339.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/22/world/vance-trump-young-right/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Vance’s quest to emerge from Trump’s shadow meets skepticism on the young right",
+   "date": "2026-12-22",
+   "desc": "Vance’s quest to emerge from Trump’s shadow meets skepticism on the young right"
+  },
+  {
+   "id": "6585ffee8588",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/22/580337.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/22/world/politics/israeli-pm-trump-ally/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Israel’s Eisenkot seeks to show Trump he’s the right kind of ally",
+   "date": "2026-12-22",
+   "desc": "Israel’s Eisenkot seeks to show Trump he’s the right kind of ally"
+  },
+  {
+   "id": "436de9760520",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/22/579170.jpeg",
+   "url": "https://www.japantimes.co.jp/community/2026/12/22/our-lives/foreign-residents-holiday-loneliness/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "No place like home: For foreign residents in Japan, the holidays can be a lonely occasion",
+   "date": "2026-12-22",
+   "desc": "No place like home: For foreign residents in Japan, the holidays can be a lonely occasion"
+  },
   {
    "id": "fe25fbf9f108",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/579685.jpg",
@@ -200,6 +260,36 @@
    "titulo": "Chinese sea goddess flies to Thailand as VIP passenger with her own boarding pass",
    "date": "2026-12-21",
    "desc": "Chinese sea goddess flies to Thailand as VIP passenger with her own boarding pass"
+  },
+  {
+   "id": "6afb1efd14a5",
+   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/3deff49e-f286-4517-bd7d-572ad2e8dffb_507367fd.jpg?itok=hd-64ngp&v=1797896881",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3378912/why-no-us-readout-trump-xi-miami-meeting-even-after-6-days",
+   "flag": "🇨🇳",
+   "src": "Nayan Seth · SCMP (Xinhua)",
+   "titulo": "Why no US readout of the Trump-Xi Miami meeting even after 6 days?",
+   "date": "2026-12-21",
+   "desc": "Why no US readout of the Trump-Xi Miami meeting even after 6 days?"
+  },
+  {
+   "id": "20931dfdd580",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/salariesworklifebalancethumb15-2519-4094-1797319343.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=DABDLa830MTcsgF9GxTvrQ",
+   "url": "https://e.vnexpress.net/news/news/singapore-joins-us-cities-in-work-hard-pay-well-group-in-global-ranking-5156386.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Singapore joins US cities in work-hard-pay-well group in global ranking",
+   "date": "2026-12-21",
+   "desc": "Singapore joins US cities in work-hard-pay-well group in global ranking"
+  },
+  {
+   "id": "8dd549591e5d",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/18/tallestdamquizthumb1200x720-17-7536-9390-1797592982.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=rM2L4XXi7vaPYdQ13bdU6g",
+   "url": "https://e.vnexpress.net/news/news/brainteaser/which-asian-country-has-the-world-s-tallest-hydropower-dam-5157723.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Which Asian country has the world's tallest hydropower dam?",
+   "date": "2026-12-21",
+   "desc": "Which Asian country has the world's tallest hydropower dam?"
   },
   {
    "id": "c47827aee7bc",
@@ -2910,96 +3000,6 @@
    "titulo": "Asia dominates list of world's safest places",
    "date": "2026-12-08",
    "desc": "Asia dominates list of world's safest places"
-  },
-  {
-   "id": "2441b948842b",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/07/githubdohmkethumb1500x900-1796-8482-6187-1796634587.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=hj7W8aGhiZpfhf9usCJb4g",
-   "url": "https://e.vnexpress.net/news/news/education/former-boss-of-world-s-largest-code-hosting-platform-hires-14-year-old-boy-to-work-alongside-his-engineers-5153382.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Former boss of world's largest code-hosting platform hires 14-year-old boy to work alongside his engineers",
-   "date": "2026-12-08",
-   "desc": "Former boss of world's largest code-hosting platform hires 14-year-old boy to work alongside his engineers"
-  },
-  {
-   "id": "83531fcb3128",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/08/xebuyt-1796699556-3652-1796699570.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=oR9tWKgDRQDQdZyMq-v7Ag",
-   "url": "https://e.vnexpress.net/news/news/traffic/hcmc-mulls-over-extending-free-public-bus-rides-through-2027-5153613.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "HCMC mulls over extending free public bus rides through 2027",
-   "date": "2026-12-08",
-   "desc": "HCMC mulls over extending free public bus rides through 2027"
-  },
-  {
-   "id": "0adeb1e09461",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/07/japaninternshiplawsuitthumb150-1277-1400-1796632920.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=zQXuNYO45qq-JFgA_-aaOg",
-   "url": "https://e.vnexpress.net/news/news/education/vietnamese-student-set-to-sue-after-restaurant-management-internship-in-japan-turns-into-dishwashing-5153356.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnamese student set to sue after restaurant management internship in Japan turns into dishwashing",
-   "date": "2026-12-08",
-   "desc": "Vietnamese student set to sue after restaurant management internship in Japan turns into dishwashing"
-  },
-  {
-   "id": "3c60bac77dd2",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/07/hcmcfakebeefthumb1199x719-1796-6353-4253-1796629528.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=xrayA7T9-kYOgKN0q6UF1A",
-   "url": "https://e.vnexpress.net/news/news/crime/how-18-tons-of-fake-beef-made-from-sow-meat-reached-pho-shops-in-vietnam-s-most-populous-city-5153325.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "How 18 tons of fake beef made from sow meat reached pho shops in Vietnam's most populous city",
-   "date": "2026-12-08",
-   "desc": "How 18 tons of fake beef made from sow meat reached pho shops in Vietnam's most populous city"
-  },
-  {
-   "id": "ca3039988192",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/07/57f5f470eebb6-b2b3-b7782fe8b1c-2267-8093-1796638856.png?w=900&h=0&q=100&dpr=1&fit=crop&s=Q8XZ7A907ZkIgwu5dus55g",
-   "url": "https://e.vnexpress.net/news/news/education/ai-reshapes-hiring-standards-for-a-new-generation-of-graduates-5151807.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "AI reshapes hiring standards for a new generation of graduates",
-   "date": "2026-12-08",
-   "desc": "AI reshapes hiring standards for a new generation of graduates"
-  },
-  {
-   "id": "87147dd2f846",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578223.jpg",
-   "url": "https://www.japantimes.co.jp/culture/2026/12/08/entertainment-news/vivant-film-opening-weekend/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "‘Vivant’ sets Japanese box-office records with blockbuster opening",
-   "date": "2026-12-08",
-   "desc": "‘Vivant’ sets Japanese box-office records with blockbuster opening"
-  },
-  {
-   "id": "ed5a43d6ec73",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578222.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/08/asia-pacific/china-iran-sanctioned-machinery/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Chinese experts installed machinery at Iranian factory run by U.S.-sanctioned aerospace firm, sources say",
-   "date": "2026-12-08",
-   "desc": "Chinese experts installed machinery at Iranian factory run by U.S.-sanctioned aerospace firm, sources say"
-  },
-  {
-   "id": "1903822b6ea3",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578221.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/afd-eastern-state-win/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "German far right takes power in eastern state for first time",
-   "date": "2026-12-08",
-   "desc": "German far right takes power in eastern state for first time"
-  },
-  {
-   "id": "4f6ccafe0ea9",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578211.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/08/business-failures-up-november/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan business failures up 14.6% in November",
-   "date": "2026-12-08",
-   "desc": "Japan business failures up 14.6% in November"
   }
  ]
 }
