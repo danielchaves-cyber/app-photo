@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T11:13:28.154Z",
+ "atualizado": "2026-12-22T18:59:43.625Z",
  "fotos": [
   {
    "id": "187093fba01d",
@@ -220,6 +220,36 @@
    "titulo": "Strongest El Nino on record could make Bangkok feel like 55 C next year, scientist warns",
    "date": "2026-12-22",
    "desc": "Strongest El Nino on record could make Bangkok feel like 55 C next year, scientist warns"
+  },
+  {
+   "id": "55b9d457d5e3",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/22/580155.jpg",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/22/world/trumps-energy-dominance-doctrine/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Trump’s ‘energy dominance’ doctrine clashes with reality",
+   "date": "2026-12-22",
+   "desc": "Trump’s ‘energy dominance’ doctrine clashes with reality"
+  },
+  {
+   "id": "8e69ff699796",
+   "img": "https://i1-english.vnecdn.net/2026/12/22/hanoiridehailingbanthumb1500x9-6663-5244-1797947758.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=i1259cVltFGEE8V2mfm9Zw",
+   "url": "https://e.vnexpress.net/news/news/traffic/gasoline-ride-hailing-motorbikes-banned-in-hanoi-s-old-quarter-from-2027-5159060.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Gasoline ride-hailing motorbikes banned in Hanoi's Old Quarter from 2027",
+   "date": "2026-12-22",
+   "desc": "Gasoline ride-hailing motorbikes banned in Hanoi's Old Quarter from 2027"
+  },
+  {
+   "id": "dba0fe91f53c",
+   "img": "https://i1-english.vnecdn.net/2026/12/22/wm1-8-1797947325.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=gNdSA68ITa5XETLRgnE8XA",
+   "url": "https://e.vnexpress.net/photo/environment/ho-chi-minh-city-swelters-in-unusually-warm-december-as-hanoi-shivers-in-cold-spell-5158698.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Ho Chi Minh City swelters in unusually warm December as Hanoi shivers in cold spell",
+   "date": "2026-12-22",
+   "desc": "Ho Chi Minh City swelters in unusually warm December as Hanoi shivers in cold spell"
   },
   {
    "id": "fe25fbf9f108",
@@ -2970,36 +3000,6 @@
    "titulo": "U.S. calls on Congo to do more as it halts contributions to Ebola hazard bonuses",
    "date": "2026-12-09",
    "desc": "U.S. calls on Congo to do more as it halts contributions to Ebola hazard bonuses"
-  },
-  {
-   "id": "079fe7bdb1f8",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/09/pattayasuitcasetrialthumb1500x-6060-8153-1796802653.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=m9ojrkhaN0XnCGTuB4TpVg",
-   "url": "https://e.vnexpress.net/news/news/crime/thai-teen-found-in-suitcase-may-have-been-alive-when-put-inside-police-say-as-australian-stands-trial-5154196.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Thai teen found in suitcase may have been alive when put inside, police say as Australian stands trial",
-   "date": "2026-12-09",
-   "desc": "Thai teen found in suitcase may have been alive when put inside, police say as Australian stands trial"
-  },
-  {
-   "id": "ebb21137595e",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/09/phu-quoc-bangladeshi-workers-t-3155-9174-1796810233.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=4w-_MkF4LdscCJUT2irD2w",
-   "url": "https://e.vnexpress.net/news/news/crime/woman-faces-charges-for-hiding-7-bangladeshi-visa-overstayers-on-vietnam-s-phu-quoc-island-5154195.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Woman faces charges for hiding 7 Bangladeshi visa overstayers on Vietnam's Phu Quoc island",
-   "date": "2026-12-09",
-   "desc": "Woman faces charges for hiding 7 Bangladeshi visa overstayers on Vietnam's Phu Quoc island"
-  },
-  {
-   "id": "a786565c74e0",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/09/dji003921496127224734916707663-6278-1660-1796806554.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=rfN6PVeKjrFUvWeH4ZmkLw",
-   "url": "https://e.vnexpress.net/news/news/education/these-10-vietnamese-universities-attract-the-most-foreign-lecturers-5154298.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "These 10 Vietnamese universities attract the most foreign lecturers",
-   "date": "2026-12-09",
-   "desc": "These 10 Vietnamese universities attract the most foreign lecturers"
   }
  ]
 }
