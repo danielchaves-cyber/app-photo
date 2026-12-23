@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T11:17:43.406Z",
+ "atualizado": "2026-12-23T18:52:27.556Z",
  "fotos": [
   {
    "id": "ebad3e2fb311",
@@ -150,6 +150,36 @@
    "titulo": "Thailand waives admission fees at museums, historical sites for New Year",
    "date": "2026-12-23",
    "desc": "Thailand waives admission fees at museums, historical sites for New Year"
+  },
+  {
+   "id": "3fef830d3009",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/580813.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/jimmy-lai-hospital-hong-kong/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Hong Kong democracy activist Jimmy Lai hospitalized, FT says",
+   "date": "2026-12-23",
+   "desc": "Hong Kong democracy activist Jimmy Lai hospitalized, FT says"
+  },
+  {
+   "id": "54c8866a1aa8",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/580809.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/showa-station-antarctic-research-vessel/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan’s Antarctic research vessel berths off Showa Station",
+   "date": "2026-12-23",
+   "desc": "Japan’s Antarctic research vessel berths off Showa Station"
+  },
+  {
+   "id": "8367942cb28b",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/580807.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/japanese-red-cross-100-years/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japanese Red Cross marks 100 years of lifesaving training",
+   "date": "2026-12-23",
+   "desc": "Japanese Red Cross marks 100 years of lifesaving training"
   },
   {
    "id": "187093fba01d",
@@ -2970,36 +3000,6 @@
    "titulo": "South Korea parliament impeaches chief justice over martial law cases",
    "date": "2026-12-10",
    "desc": "South Korea parliament impeaches chief justice over martial law cases"
-  },
-  {
-   "id": "bf4bad3a3407",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578640.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/politics/north-korea-missiles-seoul-military/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "North Korea fires ballistic missiles for second straight day, Seoul says",
-   "date": "2026-12-10",
-   "desc": "North Korea fires ballistic missiles for second straight day, Seoul says"
-  },
-  {
-   "id": "1bffeb4697bf",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578648.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/victim-crime-benefits-inflation/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan to raise crime victim benefits amid inflation",
-   "date": "2026-12-10",
-   "desc": "Japan to raise crime victim benefits amid inflation"
-  },
-  {
-   "id": "16d922b8d239",
-   "img": "https://i1-vnexpress.vnecdn.net/2026/12/10/1796878222279-g281337054241674509d804e811fa05899b46726f34bdcf55-1796878466.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=y2VXKkiv_t5ORbrcc-9PMQ",
-   "url": "https://e.vnexpress.net/photo/news/vietnam-international-defense-expo-opens-with-helicopter-flypast-drone-displays-and-martial-arts-spectacle-5154634.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam international defense expo opens with helicopter flypast, drone displays and martial arts spectacle",
-   "date": "2026-12-10",
-   "desc": "Vietnam international defense expo opens with helicopter flypast, drone displays and martial arts spectacle"
   }
  ]
 }
