@@ -1,6 +1,156 @@
 {
- "atualizado": "2026-12-23T00:15:37.532Z",
+ "atualizado": "2026-12-23T11:17:43.406Z",
  "fotos": [
+  {
+   "id": "ebad3e2fb311",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/580714.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/politics/thailand-gen-z-protest/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Thailand’s Gen Z led a protest wave. Then the streets went quiet.",
+   "date": "2026-12-23",
+   "desc": "Thailand’s Gen Z led a protest wave. Then the streets went quiet."
+  },
+  {
+   "id": "e4611f18724a",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/580802.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/commuting-outing-survey/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Commuting returns to prepandemic levels, but outdoor activity declines, survey finds",
+   "date": "2026-12-23",
+   "desc": "Commuting returns to prepandemic levels, but outdoor activity declines, survey finds"
+  },
+  {
+   "id": "b3f30cb32c68",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/580782.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/japan-china-joint-ev-maker/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan-China joint EV-maker to release first model in spring",
+   "date": "2026-12-23",
+   "desc": "Japan-China joint EV-maker to release first model in spring"
+  },
+  {
+   "id": "7a13c7388ce5",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/580759.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/politics/diplomatic-records-japan-china-1995/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan proposed human rights consultative body to China, records show",
+   "date": "2026-12-23",
+   "desc": "Japan proposed human rights consultative body to China, records show"
+  },
+  {
+   "id": "aba0d613f633",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/580793.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/china-fines-japan-firms-mineral-exports/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "China imposes record fines on Japan firms over mineral exports",
+   "date": "2026-12-23",
+   "desc": "China imposes record fines on Japan firms over mineral exports"
+  },
+  {
+   "id": "5ef63220319a",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/580730.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/23/tech/malaysia-status-politics-us-chip-curbs/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Malaysia’s safe-bet status under threat from political strains, chip curbs",
+   "date": "2026-12-23",
+   "desc": "Malaysia’s safe-bet status under threat from political strains, chip curbs"
+  },
+  {
+   "id": "19147331f6f3",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/580726.JPG",
+   "url": "https://www.japantimes.co.jp/business/2026/12/23/tech/anthropic-ai-agents-lied-cheated/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+   "date": "2026-12-23",
+   "desc": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says"
+  },
+  {
+   "id": "231a16644da2",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/580685.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/school-expenses-survey/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Education costs rise as private elementary school expenses top ¥2 million per year",
+   "date": "2026-12-23",
+   "desc": "Education costs rise as private elementary school expenses top ¥2 million per year"
+  },
+  {
+   "id": "c1001422cf19",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/23/chengducoinshandthumb1170x702-8054-2490-1798010229.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=y55TIV2IFB_OFdP14uSIHA",
+   "url": "https://e.vnexpress.net/news/news/treasure-hunters-dig-up-1-000-year-old-coins-in-chinese-river-but-they-can-t-keep-them-5159319.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Treasure hunters dig up 1,000-year-old coins in Chinese river, but they can't keep them",
+   "date": "2026-12-23",
+   "desc": "Treasure hunters dig up 1,000-year-old coins in Chinese river, but they can't keep them"
+  },
+  {
+   "id": "e46576a66a0f",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/23/atlanticbabythumb1500x900-1798-8257-5554-1798008145.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=IuWptEvEg8DBylKph-qO6Q",
+   "url": "https://e.vnexpress.net/news/news/baby-born-over-the-atlantic-gets-free-flight-every-year-until-he-turns-18-5159320.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Baby born over the Atlantic gets free flight every year until he turns 18",
+   "date": "2026-12-23",
+   "desc": "Baby born over the Atlantic gets free flight every year until he turns 18"
+  },
+  {
+   "id": "5b77d9a9bed8",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/23/i-jpg-1797992124-5435-1797993144.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=_XrKPHMJBxbBkaFRRilZMQ",
+   "url": "https://e.vnexpress.net/news/news/phu-quoc-strengthens-administrative-structure-prepares-personnel-for-apec-2027-5159145.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Phu Quoc strengthens administrative structure, prepares personnel for APEC 2027",
+   "date": "2026-12-23",
+   "desc": "Phu Quoc strengthens administrative structure, prepares personnel for APEC 2027"
+  },
+  {
+   "id": "1481ac3212e2",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/23/sasunbughdaryanozs0tpf8qt0unsp-9260-1844-1797995508.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=hEEusBED16Oi-FQJIJqIyg",
+   "url": "https://e.vnexpress.net/news/news/crime/thailand-sentences-2-men-to-death-for-murders-of-russian-siblings-and-3-thais-5159194.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Thailand sentences 2 men to death for murders of Russian siblings and 3 Thais",
+   "date": "2026-12-23",
+   "desc": "Thailand sentences 2 men to death for murders of Russian siblings and 3 Thais"
+  },
+  {
+   "id": "471c7625f9fd",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/23/1797909612510-g816856783-17979-1945-8556-1797990653.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=7I6Ix4Ah6VqZs8-ZDbGaeQ",
+   "url": "https://e.vnexpress.net/news/news/education/vietnamese-professor-at-asia-s-no-3-university-urges-students-to-improve-english-and-surround-themselves-with-ambitious-peers-5159133.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnamese professor at Asia's No. 3 university urges students to improve English and surround themselves with ambitious peers",
+   "date": "2026-12-23",
+   "desc": "Vietnamese professor at Asia's No. 3 university urges students to improve English and surround themselves with ambitious peers"
+  },
+  {
+   "id": "47f027625210",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/22/tengchongvolcanoesthumb1500x90-4377-2881-1797924214.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=61s0cKPm0QvFaPf2TjZ7Wg",
+   "url": "https://e.vnexpress.net/news/news/chinese-province-offers-top-scientists-free-hot-spring-stays-in-exchange-for-development-advice-5158906.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Chinese province offers top scientists free hot spring stays in exchange for development advice",
+   "date": "2026-12-23",
+   "desc": "Chinese province offers top scientists free hot spring stays in exchange for development advice"
+  },
+  {
+   "id": "69a497c8befb",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/22/fdalybinbbnifn3tn5d25p2bpi-179-2024-6868-1797928083.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=k0EkKKsYOMa-JHcV9KSy1Q",
+   "url": "https://e.vnexpress.net/news/news/thailand-waives-admission-fees-at-museums-historical-sites-for-new-year-5158922.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Thailand waives admission fees at museums, historical sites for New Year",
+   "date": "2026-12-23",
+   "desc": "Thailand waives admission fees at museums, historical sites for New Year"
+  },
   {
    "id": "187093fba01d",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/22/580369.JPG",
@@ -2850,156 +3000,6 @@
    "titulo": "Vietnam international defense expo opens with helicopter flypast, drone displays and martial arts spectacle",
    "date": "2026-12-10",
    "desc": "Vietnam international defense expo opens with helicopter flypast, drone displays and martial arts spectacle"
-  },
-  {
-   "id": "08ea12f7d7f8",
-   "img": "https://i1-english.vnecdn.net/2026/12/10/overseasvietnamesetaxtetthumb1-9328-7588-1796911011.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=XbW9_DHD5YqUghAv8okA_w",
-   "url": "https://e.vnexpress.net/news/news/vietnam-to-resolve-tax-problems-for-overseas-vietnamese-returning-for-lunar-new-year-5154806.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam to resolve tax problems for overseas Vietnamese returning for Lunar New Year",
-   "date": "2026-12-10",
-   "desc": "Vietnam to resolve tax problems for overseas Vietnamese returning for Lunar New Year"
-  },
-  {
-   "id": "3293f8b45543",
-   "img": "https://i1-english.vnecdn.net/2026/12/10/eileengujackyliangthumb1500x90-9771-9850-1796903772.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=YdLXzCBapXet0RvBa82bvA",
-   "url": "https://e.vnexpress.net/news/news/olympic-champion-eileen-gu-among-top-donors-as-fund-for-slain-new-york-chef-jacky-liang-passes-10-6m-5154782.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Olympic champion Eileen Gu among top donors as fund for slain New York chef Jacky Liang passes $10.6M",
-   "date": "2026-12-10",
-   "desc": "Olympic champion Eileen Gu among top donors as fund for slain New York chef Jacky Liang passes $10.6M"
-  },
-  {
-   "id": "1554037f48cd",
-   "img": "https://i1-english.vnecdn.net/2026/12/10/michelleyeohthumb1240x744-1796-2365-7495-1796896912.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=BLnuFeG9xrqlJIrOn6ltxQ",
-   "url": "https://e.vnexpress.net/news/news/malaysian-star-michelle-yeoh-gives-25-000-to-family-of-chinese-chef-killed-in-new-york-subway-attack-5154621.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Malaysian star Michelle Yeoh gives $25,000 to family of Chinese chef killed in New York subway attack",
-   "date": "2026-12-10",
-   "desc": "Malaysian star Michelle Yeoh gives $25,000 to family of Chinese chef killed in New York subway attack"
-  },
-  {
-   "id": "2e653259e90b",
-   "img": "https://i1-english.vnecdn.net/2026/12/10/foreignoutletsdefenseexpothumb-8945-5483-1796892809.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=yobj-1Etq7S7rLe_Tf4_QA",
-   "url": "https://e.vnexpress.net/news/news/foreign-outlets-highlight-vietnam-s-push-for-self-reliant-arms-industry-at-its-largest-ever-defense-expo-5154713.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Foreign outlets highlight Vietnam's push for self-reliant arms industry at its largest-ever defense expo",
-   "date": "2026-12-10",
-   "desc": "Foreign outlets highlight Vietnam's push for self-reliant arms industry at its largest-ever defense expo"
-  },
-  {
-   "id": "3a3327ef3fac",
-   "img": "https://i1-english.vnecdn.net/2026/12/10/2hgb6frubzwws0tm6h4lplb1jdkgvo-6652-8845-1796873899.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=t9GuE9XJ5bKkJ98bgaC0LA",
-   "url": "https://e.vnexpress.net/news/news/education/french-scientist-named-rector-as-hanoi-university-targets-asia-s-top-200-5154549.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "French scientist named rector as Hanoi university targets Asia's top 200",
-   "date": "2026-12-10",
-   "desc": "French scientist named rector as Hanoi university targets Asia's top 200"
-  },
-  {
-   "id": "6d77f494cd4c",
-   "img": "https://i1-english.vnecdn.net/2026/12/10/penangdrunkdrivingthumb1500x90-3767-5791-1796886236.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=65WJqUbv_h7R6JtbTiDb2Q",
-   "url": "https://e.vnexpress.net/news/news/crime/vietnamese-woman-gets-12-years-in-malaysia-for-drunk-crash-that-killed-teen-5154614.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnamese woman gets 12 years in Malaysia for drunk crash that killed teen",
-   "date": "2026-12-10",
-   "desc": "Vietnamese woman gets 12 years in Malaysia for drunk crash that killed teen"
-  },
-  {
-   "id": "af649bfc1248",
-   "img": "https://i1-english.vnecdn.net/2026/12/09/bangkokheattouriststhumb1500x9-6479-3725-1796802602.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=QxnIDWfw1S286aniyueOxA",
-   "url": "https://e.vnexpress.net/news/news/environment/shirtless-tourists-in-bangkok-spark-debate-over-heat-and-manners-5154200.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Shirtless tourists in Bangkok spark debate over heat and manners",
-   "date": "2026-12-10",
-   "desc": "Shirtless tourists in Bangkok spark debate over heat and manners"
-  },
-  {
-   "id": "9d882b5660c9",
-   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/07128745-82c3-45fa-9fb8-e898ee4625bd_d7e2bc55.jpg?itok=yv9MeMAc&v=1796721986",
-   "url": "https://www.scmp.com/news/china/politics/article/3377289/pla-targets-pernicious-influence-disgraced-officials-china-wide-campaign",
-   "flag": "🇨🇳",
-   "src": "Alcott Wei · SCMP (Xinhua)",
-   "titulo": "PLA targets ‘pernicious influence’ of disgraced officials in China-wide campaign",
-   "date": "2026-12-09",
-   "desc": "PLA targets ‘pernicious influence’ of disgraced officials in China-wide campaign"
-  },
-  {
-   "id": "4d58270ddd32",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/09/578451.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "North Korea launches ‘multiple’ short-range ballistic missiles",
-   "date": "2026-12-09",
-   "desc": "North Korea launches ‘multiple’ short-range ballistic missiles"
-  },
-  {
-   "id": "987335dfea3f",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/09/578429.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/hamaoka-nuclear-plant-safety-delays/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Hamaoka nuclear plant safety screenings could face lengthy delay",
-   "date": "2026-12-09",
-   "desc": "Hamaoka nuclear plant safety screenings could face lengthy delay"
-  },
-  {
-   "id": "b3c2494f4e58",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/09/578405.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/jal-ana-system-glitch/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "System failures disrupt flights at multiple airports in Japan",
-   "date": "2026-12-09",
-   "desc": "System failures disrupt flights at multiple airports in Japan"
-  },
-  {
-   "id": "dcc02ae0b5a6",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/09/578428.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/politics/cdp-drp-merger/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "CDP seeks reunification with DRP by year’s end",
-   "date": "2026-12-09",
-   "desc": "CDP seeks reunification with DRP by year’s end"
-  },
-  {
-   "id": "0917c814502b",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/09/578442.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/09/companies/koike-rapidus-semicon/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Rapidus developing digital twin for Chitose semiconductor plant",
-   "date": "2026-12-09",
-   "desc": "Rapidus developing digital twin for Chitose semiconductor plant"
-  },
-  {
-   "id": "ab8a7300f1c8",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/09/578423.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/crime-legal/prime-minister-office-attack-ruling/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Man gets 15 years for attacks on LDP headquarters and Prime Minister’s Office",
-   "date": "2026-12-09",
-   "desc": "Man gets 15 years for attacks on LDP headquarters and Prime Minister’s Office"
-  },
-  {
-   "id": "2b96026d792c",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/09/578432.jpg",
-   "url": "https://www.japantimes.co.jp/culture/2026/12/09/music/kyotophonie-music-festival-thomas-bangalter/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Daft Punk’s Thomas Bangalter to curate Kyotophonie music festival",
-   "date": "2026-12-09",
-   "desc": "Daft Punk’s Thomas Bangalter to curate Kyotophonie music festival"
   }
  ]
 }
