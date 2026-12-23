@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T18:59:43.625Z",
+ "atualizado": "2026-12-23T00:15:37.532Z",
  "fotos": [
   {
    "id": "187093fba01d",
@@ -250,6 +250,16 @@
    "titulo": "Ho Chi Minh City swelters in unusually warm December as Hanoi shivers in cold spell",
    "date": "2026-12-22",
    "desc": "Ho Chi Minh City swelters in unusually warm December as Hanoi shivers in cold spell"
+  },
+  {
+   "id": "32d62820e33c",
+   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/0a412814-ae21-48ce-b722-7f3965270571_63f39635.jpg?itok=QJgdDkiZ&v=1797971953",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3379045/chinas-top-diplomat-encourages-eu-treat-beijing-partner-not-rival",
+   "flag": "🇨🇳",
+   "src": "Mark Magnier · SCMP (Xinhua)",
+   "titulo": "China’s top diplomat Wang Yi urges EU to treat Beijing as partner, not rival",
+   "date": "2026-12-22",
+   "desc": "China’s top diplomat Wang Yi urges EU to treat Beijing as partner, not rival"
   },
   {
    "id": "fe25fbf9f108",
@@ -2990,16 +3000,6 @@
    "titulo": "Daft Punk’s Thomas Bangalter to curate Kyotophonie music festival",
    "date": "2026-12-09",
    "desc": "Daft Punk’s Thomas Bangalter to curate Kyotophonie music festival"
-  },
-  {
-   "id": "36f82a50cffb",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/09/578312.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/09/world/politics/us-ebola-hazard-bonuses-drc/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. calls on Congo to do more as it halts contributions to Ebola hazard bonuses",
-   "date": "2026-12-09",
-   "desc": "U.S. calls on Congo to do more as it halts contributions to Ebola hazard bonuses"
   }
  ]
 }
