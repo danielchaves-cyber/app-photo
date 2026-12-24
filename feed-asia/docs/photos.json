@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T18:52:27.556Z",
+ "atualizado": "2026-12-24T00:04:18.966Z",
  "fotos": [
   {
    "id": "ebad3e2fb311",
@@ -180,6 +180,46 @@
    "titulo": "Japanese Red Cross marks 100 years of lifesaving training",
    "date": "2026-12-23",
    "desc": "Japanese Red Cross marks 100 years of lifesaving training"
+  },
+  {
+   "id": "878b81925123",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/23/trashkingverdictthumb1482x889-6681-1562-1798043766.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=D68GQkZ2tt3_UQkXNPY0xw",
+   "url": "https://e.vnexpress.net/news/news/crime/vietnamese-trash-king-faces-up-to-75-years-in-us-prison-for-fraud-bribery-5159502.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnamese 'trash king' faces up to 75 years in US prison for fraud, bribery",
+   "date": "2026-12-23",
+   "desc": "Vietnamese 'trash king' faces up to 75 years in US prison for fraud, bribery"
+  },
+  {
+   "id": "ecf947728fc2",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/21/1ebd053f-ccb1-b17dc-1797840393-4324-1797840410.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=UibUmWaUBOZ1h1j_jVdCvQ",
+   "url": "https://e.vnexpress.net/news/news/education/vietnamese-teacher-leaves-home-with-383-lands-harvard-medical-ai-role-5158516.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnamese teacher leaves home with $383, lands Harvard medical AI role",
+   "date": "2026-12-23",
+   "desc": "Vietnamese teacher leaves home with $383, lands Harvard medical AI role"
+  },
+  {
+   "id": "77182d6ad31f",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/23/koreauniversityaitrapthumb1280-9418-8498-1798008165.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ZyAfzm58ybKLIJCEQKqaqQ",
+   "url": "https://e.vnexpress.net/news/news/education/120-students-at-top-korean-university-admit-ai-cheating-after-professor-s-trap-question-5159321.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "120 students at top Korean university admit AI cheating after professor's trap question",
+   "date": "2026-12-23",
+   "desc": "120 students at top Korean university admit AI cheating after professor's trap question"
+  },
+  {
+   "id": "575e1e72dc72",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/23/thaitraditionaldressdaythumb13-8082-3998-1798008215.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=664AkzWFNQeH21yea7uH8w",
+   "url": "https://e.vnexpress.net/news/news/thailand-picks-princess-s-birthday-for-national-traditional-dress-day-5159318.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Thailand picks princess's birthday for national traditional dress day",
+   "date": "2026-12-23",
+   "desc": "Thailand picks princess's birthday for national traditional dress day"
   },
   {
    "id": "187093fba01d",
@@ -2960,46 +3000,6 @@
    "titulo": "Japan’s same-sex marriage advocates pin hopes on Supreme Court",
    "date": "2026-12-10",
    "desc": "Japan’s same-sex marriage advocates pin hopes on Supreme Court"
-  },
-  {
-   "id": "2606888e90c6",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578716.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/10/world/science-health/costa-rica-blue-zone-dwindle/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Costa Rica’s famed blue zone is losing its longevity",
-   "date": "2026-12-10",
-   "desc": "Costa Rica’s famed blue zone is losing its longevity"
-  },
-  {
-   "id": "5fd3ea443294",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578677.JPG",
-   "url": "https://www.japantimes.co.jp/business/2026/12/10/private-company-trump-minerals/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "The private company at the center of Trump’s strategic minerals plan",
-   "date": "2026-12-10",
-   "desc": "The private company at the center of Trump’s strategic minerals plan"
-  },
-  {
-   "id": "cef474737e2c",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578660.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/10/world/russian-nuclear-blast-scientists-killed/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Russian nuclear plant blast killed scientists behind experimental military project: documents",
-   "date": "2026-12-10",
-   "desc": "Russian nuclear plant blast killed scientists behind experimental military project: documents"
-  },
-  {
-   "id": "41dc28759991",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578657.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/crime-legal/sk-chief-justice-impeach/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "South Korea parliament impeaches chief justice over martial law cases",
-   "date": "2026-12-10",
-   "desc": "South Korea parliament impeaches chief justice over martial law cases"
   }
  ]
 }
