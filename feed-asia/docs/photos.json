@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T11:16:20.971Z",
+ "atualizado": "2026-12-24T18:32:33.516Z",
  "fotos": [
   {
    "id": "d693b07a19d1",
@@ -180,6 +180,46 @@
    "titulo": "Vietnam joins Asian countries attracting more international students",
    "date": "2026-12-24",
    "desc": "Vietnam joins Asian countries attracting more international students"
+  },
+  {
+   "id": "29323351f6de",
+   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/e24a9c90-bfae-44e7-b184-a4c91ef24b77_094ed1f3.jpg?itok=rc419YFj&v=1798103984",
+   "url": "https://www.scmp.com/news/china/politics/article/3379265/forget-christmas-eve-chinese-state-media-pushes-korean-war-victory-date",
+   "flag": "🇨🇳",
+   "src": "Lexi Tian · SCMP (Xinhua)",
+   "titulo": "Forget Christmas Eve? Chinese state media pushes Korean war victory date",
+   "date": "2026-12-24",
+   "desc": "Forget Christmas Eve? Chinese state media pushes Korean war victory date"
+  },
+  {
+   "id": "65ff3bdaa2bf",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/581003.JPG",
+   "url": "https://www.japantimes.co.jp/business/2026/12/24/toyota-sales-fall-tenth-month/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Toyota car sales fall for tenth month as China slump worsens",
+   "date": "2026-12-24",
+   "desc": "Toyota car sales fall for tenth month as China slump worsens"
+  },
+  {
+   "id": "53ae1b5e7333",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/580998.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/24/japan/recovery-work-train-derailment-tokyo/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Recovery work continues after train derailment in Tokyo",
+   "date": "2026-12-24",
+   "desc": "Recovery work continues after train derailment in Tokyo"
+  },
+  {
+   "id": "ba816de94295",
+   "img": "https://i1-vnexpress.vnecdn.net/2026/12/24/wm1-2aoborlmmse1bpjnrnwhzsnchnsfowvqwpxw0klc-1798121652.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=fsmk5y-A0i0AaWhWa9BwGA",
+   "url": "https://e.vnexpress.net/photo/news/thousands-pack-churches-as-christmas-eve-crowds-fill-vietnams-streets-5159911.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Thousands pack churches as Christmas Eve crowds fill Vietnam's streets",
+   "date": "2026-12-24",
+   "desc": "Thousands pack churches as Christmas Eve crowds fill Vietnam's streets"
   },
   {
    "id": "ebad3e2fb311",
@@ -2960,46 +3000,6 @@
    "titulo": "BUV honors nearly 600 graduates, setting benchmark for digital-age skills",
    "date": "2026-12-11",
    "desc": "BUV honors nearly 600 graduates, setting benchmark for digital-age skills"
-  },
-  {
-   "id": "248429508439",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/11/singaporeansexitbanthumb1360x8-2749-6761-1796975424.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=cHCXVPsJL-ieR9sRwwc__A",
-   "url": "https://e.vnexpress.net/news/news/52-singaporeans-barred-from-leaving-vietnam-over-tax-obligations-5155078.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "52 Singaporeans barred from leaving Vietnam over tax obligations",
-   "date": "2026-12-11",
-   "desc": "52 Singaporeans barred from leaving Vietnam over tax obligations"
-  },
-  {
-   "id": "2e6143d29b62",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/11/ap26344474434515-1796974612-9925-1796974814.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=mIYBDOg6_m4eBEYJmKvlGA",
-   "url": "https://e.vnexpress.net/news/news/environment/maldives-shuts-schools-halts-tourism-operations-ahead-of-first-cyclone-in-150-years-5155070.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Maldives shuts schools, halts tourism operations ahead of first cyclone in 150 years",
-   "date": "2026-12-11",
-   "desc": "Maldives shuts schools, halts tourism operations ahead of first cyclone in 150 years"
-  },
-  {
-   "id": "37b600cc5a93",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/11/nathanareboucasaksqbq1scuunspl-7598-6432-1796971199.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=_wZ9IDSj_utpG4nBzi4ILw",
-   "url": "https://e.vnexpress.net/news/news/crime/chinese-man-jailed-for-stealing-credit-card-on-hcmc-flight-to-singapore-5155050.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Chinese man jailed for stealing credit card on HCMC flight to Singapore",
-   "date": "2026-12-11",
-   "desc": "Chinese man jailed for stealing credit card on HCMC flight to Singapore"
-  },
-  {
-   "id": "459d5cb17ff1",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/10/phuquocphoenixterminalthumb150-7956-8361-1796912961.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=4HrXTmneICCILuvoMwxjHQ",
-   "url": "https://e.vnexpress.net/news/news/traffic/fire-phoenix-airport-terminal-takes-shape-on-vietnam-s-largest-island-ahead-of-apec-2027-5154813.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "'Fire phoenix' airport terminal takes shape on Vietnam's largest island ahead of APEC 2027",
-   "date": "2026-12-11",
-   "desc": "'Fire phoenix' airport terminal takes shape on Vietnam's largest island ahead of APEC 2027"
   }
  ]
 }
