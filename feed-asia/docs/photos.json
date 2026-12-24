@@ -1,6 +1,186 @@
 {
- "atualizado": "2026-12-24T00:04:18.966Z",
+ "atualizado": "2026-12-24T11:16:20.971Z",
  "fotos": [
+  {
+   "id": "d693b07a19d1",
+   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/ef8958eb-2d47-4b38-ab91-537b39e4482f_f6bcab61.jpg?itok=w9Ir-pD3&v=1798103919",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3379263/china-patrols-near-sabina-shoal-push-routine-presence-contested-waters",
+   "flag": "🇨🇳",
+   "src": "Carol Yang,Alyssa Chen · SCMP (Xinhua)",
+   "titulo": "China patrols near Sabina Shoal in push for routine presence in contested waters",
+   "date": "2026-12-24",
+   "desc": "China patrols near Sabina Shoal in push for routine presence in contested waters"
+  },
+  {
+   "id": "6527ae18e6ba",
+   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/d9f47fbb-0546-4db1-90c7-bc69208aa7e0_4176aca5.jpg?itok=ZysUUSOn&v=1798084251",
+   "url": "https://www.scmp.com/economy/china-economy/article/3379202/effort-woo-super-individuals-shanghai-offers-token-credits-solo-ai-founders",
+   "flag": "🇨🇳",
+   "src": "Emma Ma · SCMP (Xinhua)",
+   "titulo": "In effort to woo ‘super individuals’, Shanghai offers token credits to solo AI founders",
+   "date": "2026-12-24",
+   "desc": "In effort to woo ‘super individuals’, Shanghai offers token credits to solo AI founders"
+  },
+  {
+   "id": "9a4648dee694",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/580869.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/24/economy/japan-labor-productivity/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan’s labor productivity ranked at record low, below South Korea and Poland",
+   "date": "2026-12-24",
+   "desc": "Japan’s labor productivity ranked at record low, below South Korea and Poland"
+  },
+  {
+   "id": "441bb11f3efb",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/580982.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/24/japan/crime-legal/japan-dbs-launch/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan to launch sex offense check system for people working with children",
+   "date": "2026-12-24",
+   "desc": "Japan to launch sex offense check system for people working with children"
+  },
+  {
+   "id": "69cc73619c67",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/580931.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/24/world/2027-year-unfinished-wars/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "2027: The year of unfinished wars?",
+   "date": "2026-12-24",
+   "desc": "2027: The year of unfinished wars?"
+  },
+  {
+   "id": "669bd4abb796",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/580883.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/24/japan/crime-legal/chinese-embassy-ruling/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Ex-GSDF officer gets 18-month suspended sentence over Chinese Embassy incident",
+   "date": "2026-12-24",
+   "desc": "Ex-GSDF officer gets 18-month suspended sentence over Chinese Embassy incident"
+  },
+  {
+   "id": "88a5145da804",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/580943.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/24/japan/us-pfas-polluted-water-okinawa/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "1.8 million in Okinawa likely affected by PFAS-polluted water, report finds",
+   "date": "2026-12-24",
+   "desc": "1.8 million in Okinawa likely affected by PFAS-polluted water, report finds"
+  },
+  {
+   "id": "4126780f084f",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/580922.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/kim-arms-pipeline-putin/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Kim’s arms pipeline to Putin dries up as Ukraine war shifts",
+   "date": "2026-12-24",
+   "desc": "Kim’s arms pipeline to Putin dries up as Ukraine war shifts"
+  },
+  {
+   "id": "823ac43c768d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/580646.jpg",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/24/japan/boj-joins-normies/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "The Bank of Japan is now among the ranks of the normies",
+   "date": "2026-12-24",
+   "desc": "The Bank of Japan is now among the ranks of the normies"
+  },
+  {
+   "id": "6222cd35c754",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/580894.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/24/japan/politics/takaichi-raps-late-gsdf-death-report/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Takaichi critical of delay in defense ministry report of GSDF officer’s death",
+   "date": "2026-12-24",
+   "desc": "Takaichi critical of delay in defense ministry report of GSDF officer’s death"
+  },
+  {
+   "id": "09bc44d7651c",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/24/hkairportsurveythumb1500x900-1-6415-2063-1798099729.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=NBI93HmoeQntbp0aZfd2wA",
+   "url": "https://e.vnexpress.net/news/news/traffic/hong-kong-airport-drops-contractor-over-alleged-rigging-of-world-s-best-airport-survey-5159767.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Hong Kong airport drops contractor over alleged rigging of world's best airport survey",
+   "date": "2026-12-24",
+   "desc": "Hong Kong airport drops contractor over alleged rigging of world's best airport survey"
+  },
+  {
+   "id": "7c2c07fa9dbb",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/24/americanairlinesshanghaithumb1-9293-3690-1798099721.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=xpbcjl0H-RGrVxWQqN6q6Q",
+   "url": "https://e.vnexpress.net/news/news/traffic/us-airline-offers-passengers-8-000-each-to-give-up-seats-on-16-hour-flight-to-shanghai-5159766.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "US airline offers passengers $8,000 each to give up seats on 16-hour flight to Shanghai",
+   "date": "2026-12-24",
+   "desc": "US airline offers passengers $8,000 each to give up seats on 16-hour flight to Shanghai"
+  },
+  {
+   "id": "be8fc8558bae",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/24/hgn02181-1798098497-8563-1798098740.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=0Wkh5ajRA374_VJ20SLR7Q",
+   "url": "https://e.vnexpress.net/news/news/education/over-18-of-english-teachers-in-vietnam-fall-below-required-proficiency-levels-5159769.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Over 18% of English teachers in Vietnam fall below required proficiency levels",
+   "date": "2026-12-24",
+   "desc": "Over 18% of English teachers in Vietnam fall below required proficiency levels"
+  },
+  {
+   "id": "cd3f9bbeebb0",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1wm1c91r7419jpg1794908712707-8365-7714-1798095722.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=9ShunAmDSXYWuRQYxStucQ",
+   "url": "https://e.vnexpress.net/news/news/construction-recruitment-surges-in-vietnam-as-it-sector-sees-steep-decline-5159688.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Construction recruitment surges in Vietnam as IT sector sees steep decline",
+   "date": "2026-12-24",
+   "desc": "Construction recruitment surges in Vietnam as IT sector sees steep decline"
+  },
+  {
+   "id": "958163a68a88",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-wm1-e33f82897d15fd4ba4042-1798-7324-5170-1798088674.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ERDaZcj37YMoGT1YgBqUww",
+   "url": "https://e.vnexpress.net/news/news/crime/apax-leaders-english-language-school-boss-sentenced-to-life-in-prison-for-fraud-5159716.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Apax Leaders English language school boss sentenced to life in prison for fraud",
+   "date": "2026-12-24",
+   "desc": "Apax Leaders English language school boss sentenced to life in prison for fraud"
+  },
+  {
+   "id": "417cdc00f530",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/23/pattayadiverthumb1500x900-1798-5504-6371-1798023438.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=wVdD2w5_9dohXAXRMqvozw",
+   "url": "https://e.vnexpress.net/news/news/dive-guide-surfaces-alone-as-tourist-who-cannot-swim-disappears-at-popular-thai-beach-5159446.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Dive guide surfaces alone as tourist who cannot swim disappears at popular Thai beach",
+   "date": "2026-12-24",
+   "desc": "Dive guide surfaces alone as tourist who cannot swim disappears at popular Thai beach"
+  },
+  {
+   "id": "1c89b3f9c8ca",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/24/pexelskindelmedia7714859-17980-8595-4907-1798077163.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=JKuVYNV6kwpH-_ndpgXmxQ",
+   "url": "https://e.vnexpress.net/news/news/crime/singapore-police-fatally-shoot-indian-bus-driver-after-highway-rampage-5159560.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Singapore police fatally shoot Indian bus driver after highway rampage",
+   "date": "2026-12-24",
+   "desc": "Singapore police fatally shoot Indian bus driver after highway rampage"
+  },
+  {
+   "id": "e9f084dd828f",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/23/hi-nh-jpg-1798023593-2175-1798023693.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=PNpBFHp7-mmxftarf0iKQA",
+   "url": "https://e.vnexpress.net/news/news/education/vietnam-joins-asian-countries-attracting-more-international-students-5159445.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnam joins Asian countries attracting more international students",
+   "date": "2026-12-24",
+   "desc": "Vietnam joins Asian countries attracting more international students"
+  },
   {
    "id": "ebad3e2fb311",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/580714.jpg",
@@ -2820,186 +3000,6 @@
    "titulo": "'Fire phoenix' airport terminal takes shape on Vietnam's largest island ahead of APEC 2027",
    "date": "2026-12-11",
    "desc": "'Fire phoenix' airport terminal takes shape on Vietnam's largest island ahead of APEC 2027"
-  },
-  {
-   "id": "5a96d699eccf",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/11/img-jpeg-1796957656-5606-1796957929.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=zWxuDbzvAcrPkx-6qYdT-A",
-   "url": "https://e.vnexpress.net/news/news/crime/vietnamese-couple-probed-for-livestreaming-sexual-acts-for-money-5154948.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnamese couple probed for livestreaming sexual acts for money",
-   "date": "2026-12-11",
-   "desc": "Vietnamese couple probed for livestreaming sexual acts for money"
-  },
-  {
-   "id": "9f9e99633d76",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/11/siblingsdeclareddeadthumb1491x-2662-8486-1796922425.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=27_dFQR7Etve0sOgOCClGg",
-   "url": "https://e.vnexpress.net/news/news/crime/siblings-get-life-decades-in-prison-for-having-8-relatives-declared-dead-to-claim-3m-family-home-5154841.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Siblings get life, decades in prison for having 8 relatives declared dead to claim $3M family home",
-   "date": "2026-12-11",
-   "desc": "Siblings get life, decades in prison for having 8 relatives declared dead to claim $3M family home"
-  },
-  {
-   "id": "4f68969c37c1",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/12/9af3cfd3e967ea7bd1bbb9cdf14bce-3114-4955-1797032546.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ZS9nDj_SF3R_h2V9DO0GPg",
-   "url": "https://e.vnexpress.net/news/news/hacker-says-posts-documents-of-world-leaders-royals-and-tech-billionaires-in-immigration-breach-5153834.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Hacker says posts documents of world leaders, royals and tech billionaires in immigration breach",
-   "date": "2026-12-11",
-   "desc": "Hacker says posts documents of world leaders, royals and tech billionaires in immigration breach"
-  },
-  {
-   "id": "314580856d59",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/john-cameron-ppjpcypkzjo-unspl-4747-7926-1797031809.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=TVPxg848O2_l5ia91DQBVg",
-   "url": "https://e.vnexpress.net/news/news/traffic/vietnam-targets-domestic-production-of-high-speed-rails-5155251.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam targets domestic production of high-speed rails",
-   "date": "2026-12-11",
-   "desc": "Vietnam targets domestic production of high-speed rails"
-  },
-  {
-   "id": "440672205971",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/04/bangkokkearneythumb1500x900-17-1274-4434-1796377184.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=vuA3breBdG8HuOqO441gIA",
-   "url": "https://e.vnexpress.net/news/news/bangkok-joins-singapore-as-southeast-asia-s-only-top-30-global-cities-5152478.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Bangkok joins Singapore as Southeast Asia's only top-30 global cities",
-   "date": "2026-12-11",
-   "desc": "Bangkok joins Singapore as Southeast Asia's only top-30 global cities"
-  },
-  {
-   "id": "fd8004e27c42",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/11/tashakostyukpkkuizxqv8unsplash-9747-2571-1796968162.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=6YMNOIHF5N7HvJF2NJA7tg",
-   "url": "https://e.vnexpress.net/news/news/singaporean-tourist-pledges-15-000-annually-to-china-hospital-after-doctors-save-his-life-5154610.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Singaporean tourist pledges $15,000 annually to China hospital after doctors save his life",
-   "date": "2026-12-11",
-   "desc": "Singaporean tourist pledges $15,000 annually to China hospital after doctors save his life"
-  },
-  {
-   "id": "48bc8884b3e7",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/10/pexelsugurtandogan34214996-179-7909-9772-1796891772.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=StCgwmCGTYBbu1AXEyyEYA",
-   "url": "https://e.vnexpress.net/news/news/brainteaser/which-asian-country-has-the-world-s-highest-proportion-of-immigrants-5154288.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Which Asian country has the world's highest proportion of immigrants?",
-   "date": "2026-12-11",
-   "desc": "Which Asian country has the world's highest proportion of immigrants?"
-  },
-  {
-   "id": "20714c6fa881",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578001.png",
-   "url": "https://www.japantimes.co.jp/culture/2026/12/10/music/2026-music-review-idol-culture/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "J-pop’s idol renaissance reached a peak in 2026",
-   "date": "2026-12-10",
-   "desc": "J-pop’s idol renaissance reached a peak in 2026"
-  },
-  {
-   "id": "ef4c8eaf2c92",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578524.jpeg",
-   "url": "https://www.japantimes.co.jp/culture/2026/12/10/music/howie-b-qxqx-ai/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Howie B finds a new creative frontier in Japan’s emerging AI-assisted music scene",
-   "date": "2026-12-10",
-   "desc": "Howie B finds a new creative frontier in Japan’s emerging AI-assisted music scene"
-  },
-  {
-   "id": "041361b54811",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/09/578315.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/hiroshima-dental-clinic-shooting-men-identified/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Suspect and victim in Hiroshima dental clinic shooting identified",
-   "date": "2026-12-10",
-   "desc": "Suspect and victim in Hiroshima dental clinic shooting identified"
-  },
-  {
-   "id": "c40dab8ca670",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578516.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/10/more-sports/joshua-fury-news-conference-barbs/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Tyson Fury and Anthony Joshua trade insults ahead of ‘Battle of Britain’",
-   "date": "2026-12-10",
-   "desc": "Tyson Fury and Anthony Joshua trade insults ahead of ‘Battle of Britain’"
-  },
-  {
-   "id": "03883137bf41",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578515.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/us-congress-military-israel-ties/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. Congress backs more money for military, drops plan on Israel ties",
-   "date": "2026-12-10",
-   "desc": "U.S. Congress backs more money for military, drops plan on Israel ties"
-  },
-  {
-   "id": "34da7a3d145b",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578517.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/10/companies/us-house-ban-chinese-cars/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. House passes ban on Chinese cars in move to shield U.S. industry",
-   "date": "2026-12-10",
-   "desc": "U.S. House passes ban on Chinese cars in move to shield U.S. industry"
-  },
-  {
-   "id": "725543f7541b",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578514.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/flight-disruptions-ease/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Flight disruptions affecting thousands ease as check-in systems restored",
-   "date": "2026-12-10",
-   "desc": "Flight disruptions affecting thousands ease as check-in systems restored"
-  },
-  {
-   "id": "1340120ed563",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578512.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/10/eu-china-us-trade-defense/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "EU targets China and U.S. with robust new trade defense powers",
-   "date": "2026-12-10",
-   "desc": "EU targets China and U.S. with robust new trade defense powers"
-  },
-  {
-   "id": "8fdd56ca7f83",
-   "img": "https://i1-english.vnecdn.net/2026/12/10/wm1wm1khach2jpeg17968670259197-9907-1947-1796867942.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=XTDPQQDB6BpMED1uNue4FQ",
-   "url": "https://e.vnexpress.net/news/news/vietnam-international-defense-expo-2026-opens-in-hanoi-5154470.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam International Defense Expo 2026 opens in Hanoi",
-   "date": "2026-12-10",
-   "desc": "Vietnam International Defense Expo 2026 opens in Hanoi"
-  },
-  {
-   "id": "54743dcb093d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578727.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/10/world/russia-ukraine-war-aims/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Putin doubles down on Ukraine war aims as Russians ask when it will end",
-   "date": "2026-12-10",
-   "desc": "Putin doubles down on Ukraine war aims as Russians ask when it will end"
-  },
-  {
-   "id": "e91ad63fefe2",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578726.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/society/japan-same-sex-marriage-hopes/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan’s same-sex marriage advocates pin hopes on Supreme Court",
-   "date": "2026-12-10",
-   "desc": "Japan’s same-sex marriage advocates pin hopes on Supreme Court"
   }
  ]
 }
