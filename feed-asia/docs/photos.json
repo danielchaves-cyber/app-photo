@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T18:32:33.516Z",
+ "atualizado": "2026-12-24T23:59:47.636Z",
  "fotos": [
   {
    "id": "d693b07a19d1",
@@ -220,6 +220,16 @@
    "titulo": "Thousands pack churches as Christmas Eve crowds fill Vietnam's streets",
    "date": "2026-12-24",
    "desc": "Thousands pack churches as Christmas Eve crowds fill Vietnam's streets"
+  },
+  {
+   "id": "05c111f7d135",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/580878.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/history/taisho-era-end-christmas-1926/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "The brief, bright promise of Taisho Japan",
+   "date": "2026-12-24",
+   "desc": "The brief, bright promise of Taisho Japan"
   },
   {
    "id": "ebad3e2fb311",
@@ -2990,16 +3000,6 @@
    "titulo": "Steel palm leaf glows over Saigon River as new footbridge nears opening",
    "date": "2026-12-11",
    "desc": "Steel palm leaf glows over Saigon River as new footbridge nears opening"
-  },
-  {
-   "id": "1f61ef4f55e7",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/11/jahfjlad-1796979623-5396-1796979629.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=eGdI2FuPY5RDmw5qAoFMPw",
-   "url": "https://e.vnexpress.net/news/news/education/buv-honors-nearly-600-graduates-setting-benchmark-for-digital-age-skills-5154287.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "BUV honors nearly 600 graduates, setting benchmark for digital-age skills",
-   "date": "2026-12-11",
-   "desc": "BUV honors nearly 600 graduates, setting benchmark for digital-age skills"
   }
  ]
 }
