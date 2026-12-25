@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T05:46:02.692Z",
+ "atualizado": "2026-12-25T15:35:23.264Z",
  "fotos": [
   {
    "id": "ba9bc773f07b",
@@ -150,6 +150,116 @@
    "titulo": "Thailand plans artificial rain operations to tackle PM2.5 pollution",
    "date": "2026-12-25",
    "desc": "Thailand plans artificial rain operations to tackle PM2.5 pollution"
+  },
+  {
+   "id": "4fc5a44c9d76",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581192.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/crime-legal/shinjiro-koizumi-defense-investigation/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Reporting problems followed GSDF officer’s death, investigation finds",
+   "date": "2026-12-25",
+   "desc": "Reporting problems followed GSDF officer’s death, investigation finds"
+  },
+  {
+   "id": "cc33081d34a6",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/580243.jpg",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/25/soccer/go-oiwa-samurai-blue-manager/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Go Oiwa prepares to take reigns of ascendant Japan with strong pedigree of success",
+   "date": "2026-12-25",
+   "desc": "Go Oiwa prepares to take reigns of ascendant Japan with strong pedigree of success"
+  },
+  {
+   "id": "0b45240440a9",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581142.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "My Number data from 300,000 accounts possibly leaked in cyberattack",
+   "date": "2026-12-25",
+   "desc": "My Number data from 300,000 accounts possibly leaked in cyberattack"
+  },
+  {
+   "id": "37f461530738",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581184.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/politics/liberal-party-launch/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan’s divided opposition set to splinter even further",
+   "date": "2026-12-25",
+   "desc": "Japan’s divided opposition set to splinter even further"
+  },
+  {
+   "id": "be719131adf9",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581006.jpg",
+   "url": "https://www.japantimes.co.jp/culture/2026/12/25/books/japanese-books-2026/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Old books found new lives in 2026",
+   "date": "2026-12-25",
+   "desc": "Old books found new lives in 2026"
+  },
+  {
+   "id": "bef0a5375a88",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581151.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/gmo-cloud-service-shutdown/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "GMO abandons hacked Onamae.com desktop cloud service",
+   "date": "2026-12-25",
+   "desc": "GMO abandons hacked Onamae.com desktop cloud service"
+  },
+  {
+   "id": "215d876de179",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581050.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+   "date": "2026-12-25",
+   "desc": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation"
+  },
+  {
+   "id": "5bd208db41d8",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/580986.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/language-lifestyle-program/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Government group mulls hundreds of hours of education for those moving to Japan",
+   "date": "2026-12-25",
+   "desc": "Government group mulls hundreds of hours of education for those moving to Japan"
+  },
+  {
+   "id": "7e29f3889d89",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/25/hepssupermicroscopethumb1500x9-3888-9123-1798186000.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=aCXKlWl_dozR28YPaxeSNg",
+   "url": "https://e.vnexpress.net/news/news/china-opens-super-microscope-that-reportedly-uses-light-a-trillion-times-brighter-than-the-sun-5160194.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "China opens super microscope that reportedly uses light a trillion times brighter than the sun",
+   "date": "2026-12-25",
+   "desc": "China opens super microscope that reportedly uses light a trillion times brighter than the sun"
+  },
+  {
+   "id": "58598fc1e459",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/25/233a41601798109492639917981095-7168-7521-1798181318.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=e9wTLBEYgfRaHciXv3azxA",
+   "url": "https://e.vnexpress.net/news/news/woman-dies-after-abdominal-liposuction-at-hanoi-hospital-5160158.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Woman dies after abdominal liposuction at Hanoi hospital",
+   "date": "2026-12-25",
+   "desc": "Woman dies after abdominal liposuction at Hanoi hospital"
+  },
+  {
+   "id": "0622375853ed",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/25/pexelsgeorgepak7968590-1798172-3702-2287-1798172699.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=upEMEzyJ5USCQQZM7g9YYw",
+   "url": "https://e.vnexpress.net/news/news/foreign-influencers-must-obtain-thai-work-permits-before-livestreaming-or-risk-fines-5160115.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Foreign influencers must obtain Thai work permits before livestreaming or risk fines",
+   "date": "2026-12-25",
+   "desc": "Foreign influencers must obtain Thai work permits before livestreaming or risk fines"
   },
   {
    "id": "d693b07a19d1",
@@ -2890,116 +3000,6 @@
    "titulo": "U.S. Supreme Court to weigh Trump’s power to tap acting U.S. attorneys",
    "date": "2026-12-12",
    "desc": "U.S. Supreme Court to weigh Trump’s power to tap acting U.S. attorneys"
-  },
-  {
-   "id": "4de278fc0a6e",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578925.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/12/world/science-health/france-exhume-william-the-conqueror/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "France to exhume remains of William the Conqueror in 2027",
-   "date": "2026-12-12",
-   "desc": "France to exhume remains of William the Conqueror in 2027"
-  },
-  {
-   "id": "94ab53b4599b",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/upenn4-1796117224-8426-1796117507.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=MOVF74bi2OxLrd0Q9W64TQ",
-   "url": "https://e.vnexpress.net/news/news/education/lesser-known-us-universities-outrank-harvard-princeton-in-top-25-for-high-paying-jobs-5154166.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Lesser-known US universities outrank Harvard, Princeton in top 25 for high-paying jobs",
-   "date": "2026-12-12",
-   "desc": "Lesser-known US universities outrank Harvard, Princeton in top 25 for high-paying jobs"
-  },
-  {
-   "id": "51f1930f439e",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/12/vna-potal-tong-bi-thu-chu-1797-3347-8589-1797045512.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ggfTJz6A2pWYVCq85-C-kg",
-   "url": "https://e.vnexpress.net/news/news/education/hcmc-ward-to-pilot-teaching-math-sciences-in-english-and-french-at-4-public-schools-5155333.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "HCMC ward to pilot teaching math, sciences in English and French at 4 public schools",
-   "date": "2026-12-12",
-   "desc": "HCMC ward to pilot teaching math, sciences in English and French at 4 public schools"
-  },
-  {
-   "id": "5194f21c44a8",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/12/vna-potal-tong-bi-thu-chu-1797-9944-8565-1797044516.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ufENSu_hl4bxJSIv-QcW5A",
-   "url": "https://e.vnexpress.net/news/news/politics/vietnam-top-leader-departs-for-g20-summit-bilateral-engagements-in-us-5155317.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam top leader departs for G20 Summit, bilateral engagements in US",
-   "date": "2026-12-12",
-   "desc": "Vietnam top leader departs for G20 Summit, bilateral engagements in US"
-  },
-  {
-   "id": "42631480b84d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578935.jpeg",
-   "url": "https://www.japantimes.co.jp/life/2026/12/13/food-drink/kiyosumi-shirakawa-dining-restaurants-bars/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "What to eat and drink in Kiyosumi-Shirakawa",
-   "date": "2026-12-12",
-   "desc": "What to eat and drink in Kiyosumi-Shirakawa"
-  },
-  {
-   "id": "c2675e8bb741",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578899.jpeg",
-   "url": "https://www.japantimes.co.jp/life/2026/12/13/food-drink/saizeriya-italian-wines/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "At Saizeriya, never judge a wine by its pseudo-Renaissance art label",
-   "date": "2026-12-12",
-   "desc": "At Saizeriya, never judge a wine by its pseudo-Renaissance art label"
-  },
-  {
-   "id": "8256dc142e38",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/578939.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/13/more-sports/joshua-fury-ponder-future/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Anthony Joshua and Tyson Fury head into uncertain futures after blockbuster clash",
-   "date": "2026-12-12",
-   "desc": "Anthony Joshua and Tyson Fury head into uncertain futures after blockbuster clash"
-  },
-  {
-   "id": "0de0d4fee9b9",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/578938.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/13/more-sports/shimada-wins-grand-prix-final/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Mao Shimada captures gold at Grand Prix Final as Japan sweeps podium",
-   "date": "2026-12-12",
-   "desc": "Mao Shimada captures gold at Grand Prix Final as Japan sweeps podium"
-  },
-  {
-   "id": "97c9538f9636",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/578678.jpg",
-   "url": "https://www.japantimes.co.jp/culture/2026/12/13/stage/japanese-theater-2026/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "It was a small world for Japan’s stages in 2026",
-   "date": "2026-12-12",
-   "desc": "It was a small world for Japan’s stages in 2026"
-  },
-  {
-   "id": "7143ee72ea3a",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578937.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Blasts at Serbia factory injure hundreds and force evacuations",
-   "date": "2026-12-12",
-   "desc": "Blasts at Serbia factory injure hundreds and force evacuations"
-  },
-  {
-   "id": "9fe7e9c860a6",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578936.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/12/japan/japan-defense-spending-us-reaction/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. ‘encouraged’ by Japan defense spending plan, but says more work ahead",
-   "date": "2026-12-12",
-   "desc": "U.S. ‘encouraged’ by Japan defense spending plan, but says more work ahead"
   }
  ]
 }
