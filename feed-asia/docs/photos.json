@@ -1,6 +1,156 @@
 {
- "atualizado": "2026-12-24T23:59:47.636Z",
+ "atualizado": "2026-12-25T05:46:02.692Z",
  "fotos": [
+  {
+   "id": "ba9bc773f07b",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581070.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/families-children-cancer-support/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Families of children with cancer in Japan face gaps in support, survey finds",
+   "date": "2026-12-25",
+   "desc": "Families of children with cancer in Japan face gaps in support, survey finds"
+  },
+  {
+   "id": "65ebea56aa63",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578445.jpg",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/25/world/us-china-coexistence/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "An owl’s guide to navigating U.S.–China coexistence",
+   "date": "2026-12-25",
+   "desc": "An owl’s guide to navigating U.S.–China coexistence"
+  },
+  {
+   "id": "08ef88ccd766",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581107.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/25/economy/fiscal-2027-draft-budget/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Cabinet approves record ¥151.7 trillion budget",
+   "date": "2026-12-25",
+   "desc": "Cabinet approves record ¥151.7 trillion budget"
+  },
+  {
+   "id": "8cb6937b90c6",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581091.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Masayoshi Son’s $500 billion data center bet tested by unit IPO pause",
+   "date": "2026-12-25",
+   "desc": "Masayoshi Son’s $500 billion data center bet tested by unit IPO pause"
+  },
+  {
+   "id": "af857daed07e",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581057.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/politics/futenma-base-return-talks-start/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan-U.S. talks begin on Futenma base site’s return date",
+   "date": "2026-12-25",
+   "desc": "Japan-U.S. talks begin on Futenma base site’s return date"
+  },
+  {
+   "id": "3a0e49fda47e",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581062.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/tokyo-office-wellness/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "From hot spring mist to yoga, Tokyo offices are mixing wellness with work",
+   "date": "2026-12-25",
+   "desc": "From hot spring mist to yoga, Tokyo offices are mixing wellness with work"
+  },
+  {
+   "id": "445dec5febcd",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581069.jpeg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/politics/hiroshima-mayor-matsui-forgo-fifth-term/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Hiroshima Mayor Kazumi Matsui will not seek fifth term",
+   "date": "2026-12-25",
+   "desc": "Hiroshima Mayor Kazumi Matsui will not seek fifth term"
+  },
+  {
+   "id": "3342f0cdec74",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/580619.jpg",
+   "url": "https://www.japantimes.co.jp/life/2026/12/25/language/japanese-ai-vocabulary-buzzwords/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Lost for words? Not in Japan’s AI age, you’re not.",
+   "date": "2026-12-25",
+   "desc": "Lost for words? Not in Japan’s AI age, you’re not."
+  },
+  {
+   "id": "e793de918295",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/z7341948411924cc707c40e2cc8de1-8675-8130-1798161087.webp?w=900&h=0&q=100&dpr=1&fit=crop&s=tkKE1hZHZozb19OA29l4WA",
+   "url": "https://e.vnexpress.net/news/news/traffic/long-thanh-airport-holds-international-flight-drill-ahead-of-launch-5159959.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Long Thanh airport holds international flight drill ahead of launch",
+   "date": "2026-12-25",
+   "desc": "Long Thanh airport holds international flight drill ahead of launch"
+  },
+  {
+   "id": "e3f2df20a2fb",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/dsc03564-hdr-1798127992.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ou_dl4Q0USF35oThI3QLYQ",
+   "url": "https://e.vnexpress.net/photo/environment/supermoon-lights-up-vietnams-skies-on-christmas-eve-5159972.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Supermoon lights up Vietnam's skies on Christmas Eve",
+   "date": "2026-12-25",
+   "desc": "Supermoon lights up Vietnam's skies on Christmas Eve"
+  },
+  {
+   "id": "3ba7a07998a6",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/24/dn1-1798105917-6848-1798105956.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=jHyrK0eyUQNpQ-WsGBeHPQ",
+   "url": "https://e.vnexpress.net/news/news/education/buv-graduates-turn-academic-excellence-into-real-world-achievements-5158999.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "BUV graduates turn academic excellence into real-world achievements",
+   "date": "2026-12-25",
+   "desc": "BUV graduates turn academic excellence into real-world achievements"
+  },
+  {
+   "id": "c4510ce82846",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/24/726572-1798024625-5984-1798105785.png?w=900&h=0&q=100&dpr=1&fit=crop&s=zXz-ajKawEUzWGkUZaV1AQ",
+   "url": "https://e.vnexpress.net/news/news/education/as-ai-grows-more-powerful-which-graduate-capabilities-become-more-valuable-5158834.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "As AI grows more powerful, which graduate capabilities become more valuable?",
+   "date": "2026-12-25",
+   "desc": "As AI grows more powerful, which graduate capabilities become more valuable?"
+  },
+  {
+   "id": "2f77aafddd38",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/24/tansonnhathandbagthumb1260x756-5550-7579-1798117318.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=j2dbJMBv5Pg3Im3OghivOg",
+   "url": "https://e.vnexpress.net/news/news/hcmc-airport-recovers-190-000-in-cash-and-gold-left-behind-by-singapore-bound-passenger-5159901.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "HCMC airport recovers $190,000 in cash and gold left behind by Singapore-bound passenger",
+   "date": "2026-12-25",
+   "desc": "HCMC airport recovers $190,000 in cash and gold left behind by Singapore-bound passenger"
+  },
+  {
+   "id": "26f6ad022aeb",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/24/tayninhcambodiabridgethumb1500-8471-2613-1798108199.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=oJ20-2BJbtzCWbaW6es5Ng",
+   "url": "https://e.vnexpress.net/news/news/traffic/vietnam-cambodia-border-bridge-being-widened-to-eight-lanes-as-traveler-number-surges-443-5159872.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnam-Cambodia border bridge being widened to eight lanes as traveler number surges 443%",
+   "date": "2026-12-25",
+   "desc": "Vietnam-Cambodia border bridge being widened to eight lanes as traveler number surges 443%"
+  },
+  {
+   "id": "cc644ddef794",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/22/ap26345091409021-1797910754-6101-1797910782.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=DSFaNhBNxK52h4AaUb0gdQ",
+   "url": "https://e.vnexpress.net/news/news/environment/thailand-plans-artificial-rain-operations-to-tackle-pm2-5-pollution-5158786.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Thailand plans artificial rain operations to tackle PM2.5 pollution",
+   "date": "2026-12-25",
+   "desc": "Thailand plans artificial rain operations to tackle PM2.5 pollution"
+  },
   {
    "id": "d693b07a19d1",
    "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/ef8958eb-2d47-4b38-ab91-537b39e4482f_f6bcab61.jpg?itok=w9Ir-pD3&v=1798103919",
@@ -2850,156 +3000,6 @@
    "titulo": "U.S. ‘encouraged’ by Japan defense spending plan, but says more work ahead",
    "date": "2026-12-12",
    "desc": "U.S. ‘encouraged’ by Japan defense spending plan, but says more work ahead"
-  },
-  {
-   "id": "b90f0256a5ca",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/12/singaporecarsunpaidfinesthumb1-1248-4477-1797048833.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=EC_z6NV9wTjuZG3lHNik1g",
-   "url": "https://e.vnexpress.net/news/news/traffic/singapore-cars-owe-malaysia-1m-in-traffic-fines-must-pay-before-leaving-from-january-5155325.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Singapore cars owe Malaysia $1M in traffic fines, must pay before leaving from January",
-   "date": "2026-12-12",
-   "desc": "Singapore cars owe Malaysia $1M in traffic fines, must pay before leaving from January"
-  },
-  {
-   "id": "fc380f58807a",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/12/l1210143-jpg-1797046049-6546-1797046412.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=McIqd2lBTSPnJif9WgXN6w",
-   "url": "https://e.vnexpress.net/news/news/ai-threatens-18-million-jobs-while-agriculture-construction-drive-employment-growth-5155102.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "AI threatens 18 million jobs while agriculture, construction drive employment growth",
-   "date": "2026-12-12",
-   "desc": "AI threatens 18 million jobs while agriculture, construction drive employment growth"
-  },
-  {
-   "id": "498a0597fb44",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/12/harvardvietnamstudiesthumb1500-2538-7827-1797043908.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=4LI9inEli4txEcx5D3gfXA",
-   "url": "https://e.vnexpress.net/news/news/education/america-s-oldest-university-launches-program-to-study-vietnam-from-business-to-city-planning-5155083.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "America's oldest university launches program to study Vietnam, from business to city planning",
-   "date": "2026-12-12",
-   "desc": "America's oldest university launches program to study Vietnam, from business to city planning"
-  },
-  {
-   "id": "fd2b1311430a",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/btt-1797058391.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=irRCn_Zm968f9q54hO6hag",
-   "url": "https://e.vnexpress.net/photo/news/thousands-queue-to-touch-missiles-tanks-and-drones-at-vietnams-largest-ever-defense-expo-5155409.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Thousands queue to touch missiles, tanks and drones at Vietnam's largest-ever defense expo",
-   "date": "2026-12-12",
-   "desc": "Thousands queue to touch missiles, tanks and drones at Vietnam's largest-ever defense expo"
-  },
-  {
-   "id": "045f8727e6ed",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/us-army-1-9-JPG-1796819773.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=5VW6SirXjbUTAhVL5WusUA",
-   "url": "https://e.vnexpress.net/photo/news/us-rocket-launcher-that-can-fire-six-guided-rockets-in-under-a-minute-makes-vietnam-debut-5155386.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "US rocket launcher that can fire six guided rockets in under a minute makes Vietnam debut",
-   "date": "2026-12-12",
-   "desc": "US rocket launcher that can fire six guided rockets in under a minute makes Vietnam debut"
-  },
-  {
-   "id": "49c350ebb432",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/11/9-jpeg-1796960931-5145-1796961135.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=vGflcy2NP7yE_5LgMyEOmA",
-   "url": "https://e.vnexpress.net/news/news/traffic/harry-potter-themed-hogwarts-express-to-arrive-at-bangkok-station-this-christmas-5154981.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Harry Potter-themed Hogwarts Express to arrive at Bangkok station this Christmas",
-   "date": "2026-12-12",
-   "desc": "Harry Potter-themed Hogwarts Express to arrive at Bangkok station this Christmas"
-  },
-  {
-   "id": "1de309d96b15",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578886.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/punch-monkey-dies/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Punch the viral monkey dies at the age of 1",
-   "date": "2026-12-11",
-   "desc": "Punch the viral monkey dies at the age of 1"
-  },
-  {
-   "id": "1b8da1b4abb1",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578881.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/11/companies/rakuten-securities-press-conference/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Rakuten Securities offers ¥2,000 to some customers affected by recent data breach",
-   "date": "2026-12-11",
-   "desc": "Rakuten Securities offers ¥2,000 to some customers affected by recent data breach"
-  },
-  {
-   "id": "eebb73c46ec2",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578853.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/sri-lankan-detainee-death-ruling/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Nagoya court awards damages in lawsuit over detained Sri Lankan woman’s death",
-   "date": "2026-12-11",
-   "desc": "Nagoya court awards damages in lawsuit over detained Sri Lankan woman’s death"
-  },
-  {
-   "id": "df9a346c763e",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578872.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/parliament-extension/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Parliament set for extension as time runs out for debate on seat-cut bill",
-   "date": "2026-12-11",
-   "desc": "Parliament set for extension as time runs out for debate on seat-cut bill"
-  },
-  {
-   "id": "495a7ed39be7",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578874.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/tax-bill-voted-down-committee/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Upper House committee likely to reject bill to cut consumption tax",
-   "date": "2026-12-11",
-   "desc": "Upper House committee likely to reject bill to cut consumption tax"
-  },
-  {
-   "id": "792549f9a522",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578867.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/11/more-sports/vikings-hold-off-patriots/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Vikings grind out 10-9 win over Patriots in defensive struggle",
-   "date": "2026-12-11",
-   "desc": "Vikings grind out 10-9 win over Patriots in defensive struggle"
-  },
-  {
-   "id": "c5925154cb8c",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578871.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/cdp-drp-reunification-talks/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "CDP and Democratic Reform Party to hold reunification talks",
-   "date": "2026-12-11",
-   "desc": "CDP and Democratic Reform Party to hold reunification talks"
-  },
-  {
-   "id": "90d51004baf7",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578866.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/11/more-sports/akira-ioane-investigation-street-violence/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Kintetsu Liners investigating former All Black Akira Ioane over violent altercation",
-   "date": "2026-12-11",
-   "desc": "Kintetsu Liners investigating former All Black Akira Ioane over violent altercation"
-  },
-  {
-   "id": "f045aef044dc",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/dji-d-1796959300.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=8FHcnEyrtZv_Btolh-ws0Q",
-   "url": "https://e.vnexpress.net/photo/traffic/steel-palm-leaf-glows-over-saigon-river-as-new-footbridge-nears-opening-5154834.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Steel palm leaf glows over Saigon River as new footbridge nears opening",
-   "date": "2026-12-11",
-   "desc": "Steel palm leaf glows over Saigon River as new footbridge nears opening"
   }
  ]
 }
