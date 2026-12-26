@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T05:21:44.144Z",
+ "atualizado": "2026-12-26T14:47:20.716Z",
  "fotos": [
   {
    "id": "5ae595d5e917",
@@ -110,6 +110,56 @@
    "titulo": "Thailand jails 5 over school bus fire that killed 23",
    "date": "2026-12-26",
    "desc": "Thailand jails 5 over school bus fire that killed 23"
+  },
+  {
+   "id": "70031f51ba74",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/26/581242.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/26/companies/winter-bonus-major-japanese-firms-record/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Average winter bonus at major Japanese firms hits record ¥1.04 million",
+   "date": "2026-12-26",
+   "desc": "Average winter bonus at major Japanese firms hits record ¥1.04 million"
+  },
+  {
+   "id": "d2136152c51b",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/22/1797350882-1797912329-3158-1797912343.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=fewfpVfhuQg9lKHG5NTo3Q",
+   "url": "https://e.vnexpress.net/news/news/education/vietnamese-student-wins-370-000-aid-from-us-university-with-8-acceptance-rate-5158827.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnamese student wins $370,000 aid from US university with 8% acceptance rate",
+   "date": "2026-12-26",
+   "desc": "Vietnamese student wins $370,000 aid from US university with 8% acceptance rate"
+  },
+  {
+   "id": "7b65fff76c26",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/4-1798020649.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=tfG7OwxGe5aha3r5Iy_F1Q",
+   "url": "https://e.vnexpress.net/photo/traffic/new-interchange-to-link-hcmcs-coastal-can-gio-with-mekong-delta-5160450.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "New interchange to link HCMC's coastal Can Gio with Mekong Delta",
+   "date": "2026-12-26",
+   "desc": "New interchange to link HCMC's coastal Can Gio with Mekong Delta"
+  },
+  {
+   "id": "82c4a19c010c",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/26/gs-mark-anh-thay-1798262243-9973-1798262316.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=8FZm3J-vsiaesrf2JMZgEg",
+   "url": "https://e.vnexpress.net/news/news/education/harvard-s-vietnam-program-is-first-step-to-engage-fully-with-increasingly-important-southeast-asia-vice-provost-mark-c-elliott-5160490.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Harvard's Vietnam program is first step to engage fully with 'increasingly important' Southeast Asia: vice provost Mark C. Elliott",
+   "date": "2026-12-26",
+   "desc": "Harvard's Vietnam program is first step to engage fully with 'increasingly important' Southeast Asia: vice provost Mark C. Elliott"
+  },
+  {
+   "id": "333d01dded93",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/26/image-extractword-1798260590-3649-1798260618.png?w=900&h=0&q=100&dpr=1&fit=crop&s=1mhwIqnXDgQUbNulxCbthA",
+   "url": "https://e.vnexpress.net/news/news/education/da-nang-university-wins-new-generation-students-2026-with-sign-language-ai-5160347.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Da Nang university wins New Generation Students 2026 with sign language AI",
+   "date": "2026-12-26",
+   "desc": "Da Nang university wins New Generation Students 2026 with sign language AI"
   },
   {
    "id": "ba9bc773f07b",
@@ -2950,56 +3000,6 @@
    "titulo": "Ukraine’s European allies see NATO entry as best security option",
    "date": "2026-12-13",
    "desc": "Ukraine’s European allies see NATO entry as best security option"
-  },
-  {
-   "id": "a7f041a9f4dd",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/578990.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Trump says Putin will ‘Zoom’ into G20, sidelining Zelenskyy",
-   "date": "2026-12-13",
-   "desc": "Trump says Putin will ‘Zoom’ into G20, sidelining Zelenskyy"
-  },
-  {
-   "id": "91caa3db8e9a",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/578985.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/13/japan/politics/china-vice-premier-japan-militarism/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "China will not allow Japanese militarism revival: vice premier",
-   "date": "2026-12-13",
-   "desc": "China will not allow Japanese militarism revival: vice premier"
-  },
-  {
-   "id": "65ac4b480585",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/578947.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/13/soccer/netflix-world-cup-deal-streaming/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Netflix deal for World Cup takes streaming services’ push into sports to new level",
-   "date": "2026-12-13",
-   "desc": "Netflix deal for World Cup takes streaming services’ push into sports to new level"
-  },
-  {
-   "id": "0a5dbfc860e7",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/578986.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/13/world/putin-capture-destroy-ukraine/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Putin set out to capture Ukraine, now he’s trying to destroy it",
-   "date": "2026-12-13",
-   "desc": "Putin set out to capture Ukraine, now he’s trying to destroy it"
-  },
-  {
-   "id": "0d046eb1e55e",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/578979.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/13/japan/missing-plane-wing-ehime/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Wing of missing training plane found on seabed off Ehime Prefecture",
-   "date": "2026-12-13",
-   "desc": "Wing of missing training plane found on seabed off Ehime Prefecture"
   }
  ]
 }
