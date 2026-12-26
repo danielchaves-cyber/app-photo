@@ -1,6 +1,116 @@
 {
- "atualizado": "2026-12-25T21:12:35.146Z",
+ "atualizado": "2026-12-26T05:21:44.144Z",
  "fotos": [
+  {
+   "id": "5ae595d5e917",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/26/581241.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/japan-developers-protect-rare-species/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan to require developers to protect rare species",
+   "date": "2026-12-26",
+   "desc": "Japan to require developers to protect rare species"
+  },
+  {
+   "id": "123765456fc2",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/26/581240.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel",
+   "date": "2026-12-26",
+   "desc": "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel"
+  },
+  {
+   "id": "97f175e07069",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/26/581234.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/north-korea-kim-opens-ski-resort/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "North Korea’s Kim opens ski resort as daughter hits slopes",
+   "date": "2026-12-26",
+   "desc": "North Korea’s Kim opens ski resort as daughter hits slopes"
+  },
+  {
+   "id": "6c73bd8ab2e3",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/26/581231.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "U.S. warship spotted off Cuba as fears of military strike mount",
+   "date": "2026-12-26",
+   "desc": "U.S. warship spotted off Cuba as fears of military strike mount"
+  },
+  {
+   "id": "2506c28668a6",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578459.jpg",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/26/world/affordability-age-shocks/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "The quest to achieve affordability in an age of shocks is a treacherous one",
+   "date": "2026-12-26",
+   "desc": "The quest to achieve affordability in an age of shocks is a treacherous one"
+  },
+  {
+   "id": "0ff64010ad84",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578457.jpg",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/26/world/africa-rising-myth/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "The sweeping optimism of ‘Africa rising’ is dangerous",
+   "date": "2026-12-26",
+   "desc": "The sweeping optimism of ‘Africa rising’ is dangerous"
+  },
+  {
+   "id": "a6cb6473422d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/26/581227.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/26/world/politics/states-protect-icc-us-sanctions/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "States must act ‘right now’ to protect ICC from U.S. sanctions, top court official says",
+   "date": "2026-12-26",
+   "desc": "States must act ‘right now’ to protect ICC from U.S. sanctions, top court official says"
+  },
+  {
+   "id": "98ad07976e2a",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/26/581226.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Finland reports new suspected Russian plane violation after protest over downed missile",
+   "date": "2026-12-26",
+   "desc": "Finland reports new suspected Russian plane violation after protest over downed missile"
+  },
+  {
+   "id": "f5d67d7dc0ae",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/quoc-viet-1798132660-8860-1798132894.png?w=900&h=0&q=100&dpr=1&fit=crop&s=k3Xpvouw-DDjQzRjzk3NqQ",
+   "url": "https://e.vnexpress.net/news/news/education/vietnamese-student-bags-25-000-in-microsoft-bug-bounty-rewards-5160481.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnamese student bags $25,000 in Microsoft bug bounty rewards",
+   "date": "2026-12-26",
+   "desc": "Vietnamese student bags $25,000 in Microsoft bug bounty rewards"
+  },
+  {
+   "id": "475e327104bc",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/videocapture1798195869363-1798-7125-6269-1798196129.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=3LCqZHqYwhxGN3CNfoQiTg",
+   "url": "https://e.vnexpress.net/news/news/crime/south-korean-man-arrested-for-assaulting-vietnamese-student-5160428.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "South Korean man arrested for assaulting Vietnamese student",
+   "date": "2026-12-26",
+   "desc": "South Korean man arrested for assaulting Vietnamese student"
+  },
+  {
+   "id": "f6e178cb1b20",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/26/ap24275310812786-1798242627-4164-1798243093.webp?w=900&h=0&q=100&dpr=1&fit=crop&s=Wb12Jcl9LMXkeBrU4SiG-g",
+   "url": "https://e.vnexpress.net/news/news/traffic/thailand-jails-5-over-school-bus-fire-that-killed-23-5160383.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Thailand jails 5 over school bus fire that killed 23",
+   "date": "2026-12-26",
+   "desc": "Thailand jails 5 over school bus fire that killed 23"
+  },
   {
    "id": "ba9bc773f07b",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581070.jpg",
@@ -260,6 +370,36 @@
    "titulo": "Foreign influencers must obtain Thai work permits before livestreaming or risk fines",
    "date": "2026-12-25",
    "desc": "Foreign influencers must obtain Thai work permits before livestreaming or risk fines"
+  },
+  {
+   "id": "f46280ee0b39",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/26/anwar-june-1798241277-3643-1798241306.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=M0NrmsgNZI9NJG_wbN_lfw",
+   "url": "https://e.vnexpress.net/news/news/malaysia-s-king-sultan-ibrahim-orders-ministers-to-remain-in-government-5159361.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Malaysia's King Sultan Ibrahim orders ministers to remain in government",
+   "date": "2026-12-25",
+   "desc": "Malaysia's King Sultan Ibrahim orders ministers to remain in government"
+  },
+  {
+   "id": "eb487f4bb2f1",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-sanbaylongthanh-phuoctuan-c13-1798186848.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Dp0mJeVWE2VZoV_qPozkeQ",
+   "url": "https://e.vnexpress.net/photo/traffic/biometric-gates-ct-scanners-and-high-tech-brain-to-power-vietnams-largest-airport-long-thanh-5160255.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh",
+   "date": "2026-12-25",
+   "desc": "Biometric gates, CT scanners and high-tech 'brain' to power Vietnam's largest airport Long Thanh"
+  },
+  {
+   "id": "783e66de2d7d",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/25/pexelskirandeepsingh19041655-1-9665-9203-1798181982.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=l2owmrkvnNMiGR6tsiLAlg",
+   "url": "https://e.vnexpress.net/news/news/brainteaser/which-asian-country-is-home-to-the-world-s-longest-reigning-current-monarch-5159970.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Which Asian country is home to the world's longest-reigning current monarch?",
+   "date": "2026-12-25",
+   "desc": "Which Asian country is home to the world's longest-reigning current monarch?"
   },
   {
    "id": "d693b07a19d1",
@@ -2860,146 +3000,6 @@
    "titulo": "Wing of missing training plane found on seabed off Ehime Prefecture",
    "date": "2026-12-13",
    "desc": "Wing of missing training plane found on seabed off Ehime Prefecture"
-  },
-  {
-   "id": "601e6f88b984",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/578975.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/13/basketball/nba/seattle-expansion-team-seattle/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Decision on NBA expansion to Seattle unlikely to be finalized until 2027",
-   "date": "2026-12-13",
-   "desc": "Decision on NBA expansion to Seattle unlikely to be finalized until 2027"
-  },
-  {
-   "id": "8286f9463cab",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/13/wm1-wm1-btt-1797156930-2241-1797157085.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=zgRpj8270wNDd6f90a_PUg",
-   "url": "https://e.vnexpress.net/news/news/vietnam-defense-expo-draws-700-000-visitors-5155667.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam defense expo draws 700,000 visitors",
-   "date": "2026-12-13",
-   "desc": "Vietnam defense expo draws 700,000 visitors"
-  },
-  {
-   "id": "ce010e3a1f4b",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/12/chinesepetapp-1797048606-6768-1797048756.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=SKafr8B6UiDB9ZM1EeT1Lg",
-   "url": "https://e.vnexpress.net/news/news/chinese-app-lets-people-who-can-t-keep-pet-rent-dogs-cats-and-parrots-by-the-hour-5155359.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Chinese app lets people who can't keep pet rent dogs, cats and parrots by the hour",
-   "date": "2026-12-13",
-   "desc": "Chinese app lets people who can't keep pet rent dogs, cats and parrots by the hour"
-  },
-  {
-   "id": "7ff4417201d5",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/13/hanhkhach-1797138664-5103-1797139116.webp?w=900&h=0&q=100&dpr=1&fit=crop&s=5VevgFqSXbhZw4PGF_dxbQ",
-   "url": "https://e.vnexpress.net/news/news/traffic/da-nang-airport-to-let-travelers-see-immigration-wait-times-5155611.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Da Nang airport to let travelers see immigration wait times",
-   "date": "2026-12-13",
-   "desc": "Da Nang airport to let travelers see immigration wait times"
-  },
-  {
-   "id": "4a537b5e1eac",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/13/img-1797133454-9486-1797133530.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=4Ej-w4aMSEHbacSowN6nwQ",
-   "url": "https://e.vnexpress.net/news/news/vietnam-s-largest-ever-defense-expo-impresses-foreigners-5155590.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam's largest-ever defense expo impresses foreigners",
-   "date": "2026-12-13",
-   "desc": "Vietnam's largest-ever defense expo impresses foreigners"
-  },
-  {
-   "id": "8663f2472192",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/07/gaokaolatebloomerthumb1199x719-8767-7766-1796630055.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=XKo-YRaQEz_5EN3yyZnVvw",
-   "url": "https://e.vnexpress.net/news/news/education/top-scorer-in-chinese-college-entrance-exam-skips-science-career-to-write-novels-5153327.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Top scorer in Chinese college entrance exam skips science career to write novels",
-   "date": "2026-12-13",
-   "desc": "Top scorer in Chinese college entrance exam skips science career to write novels"
-  },
-  {
-   "id": "122848dce47f",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/13/wm30-wm30-vna-potal-tong-bi-thu-chu-5827-9281-1797123630.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=X3XXAn9SlO2RGtQb9-RD6w",
-   "url": "https://e.vnexpress.net/news/news/politics/vietnam-top-leader-arrives-in-miami-for-g20-summit-bilateral-engagements-in-us-5155317.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam top leader arrives in Miami for G20 Summit, bilateral engagements in US",
-   "date": "2026-12-13",
-   "desc": "Vietnam top leader arrives in Miami for G20 Summit, bilateral engagements in US"
-  },
-  {
-   "id": "4e9066662382",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578934.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/12/more-sports/anthony-joshua-beats-tyson-fury/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Anthony Joshua outlasts Tyson Fury as ‘Battle of Britain’ fails to live up to hype",
-   "date": "2026-12-12",
-   "desc": "Anthony Joshua outlasts Tyson Fury as ‘Battle of Britain’ fails to live up to hype"
-  },
-  {
-   "id": "dce43991d5e9",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578932.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/politics/xi-china-fourth-term-purges-analysis/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "The loneliness of power in Xi’s China",
-   "date": "2026-12-12",
-   "desc": "The loneliness of power in Xi’s China"
-  },
-  {
-   "id": "957060de1e77",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578917.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. Congress passes funding bill to avert Christmas shutdown",
-   "date": "2026-12-12",
-   "desc": "U.S. Congress passes funding bill to avert Christmas shutdown"
-  },
-  {
-   "id": "9e25ef19c9cd",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578929.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/12/japan/society/osaka-arson-victim-sister-picture-book/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "‘A kinder place’: Sister of Osaka arson victim calls for dialogue in picture book",
-   "date": "2026-12-12",
-   "desc": "‘A kinder place’: Sister of Osaka arson victim calls for dialogue in picture book"
-  },
-  {
-   "id": "2d62b50174a8",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578927.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/migrants-malaysia-myanmar/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Nearly 1,500 migrants sent back by Malaysia arrive in Myanmar",
-   "date": "2026-12-12",
-   "desc": "Nearly 1,500 migrants sent back by Malaysia arrive in Myanmar"
-  },
-  {
-   "id": "e9d3e5556cc5",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578924.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/science-health/font-frustrate-ai-bots/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Australian researchers create font to frustrate AI bots",
-   "date": "2026-12-12",
-   "desc": "Australian researchers create font to frustrate AI bots"
-  },
-  {
-   "id": "210080a0944e",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578923.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/12/world/politics/supreme-court-trump-us-attorneys/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. Supreme Court to weigh Trump’s power to tap acting U.S. attorneys",
-   "date": "2026-12-12",
-   "desc": "U.S. Supreme Court to weigh Trump’s power to tap acting U.S. attorneys"
   }
  ]
 }
