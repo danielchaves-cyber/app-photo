@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T19:59:39.047Z",
+ "atualizado": "2026-12-26T23:34:19.156Z",
  "fotos": [
   {
    "id": "5ae595d5e917",
@@ -160,6 +160,66 @@
    "titulo": "Da Nang university wins New Generation Students 2026 with sign language AI",
    "date": "2026-12-26",
    "desc": "Da Nang university wins New Generation Students 2026 with sign language AI"
+  },
+  {
+   "id": "4382f5f4d99c",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581187.jpg",
+   "url": "https://www.japantimes.co.jp/life/2026/12/27/food-drink/tokyo-dining-wrap-up-2026/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "2026 was marked by new adventures for Tokyo’s top chefs",
+   "date": "2026-12-26",
+   "desc": "2026 was marked by new adventures for Tokyo’s top chefs"
+  },
+  {
+   "id": "d61abd0e99d7",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581159.jpg",
+   "url": "https://www.japantimes.co.jp/life/2026/12/27/food-drink/sparkling-wine-new-year-party/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "What sparkling wines to buy for the year-end party",
+   "date": "2026-12-26",
+   "desc": "What sparkling wines to buy for the year-end party"
+  },
+  {
+   "id": "ad351ef33e45",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/27/581244.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/27/world/zelenskyy-warns-russia-strikes/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
+   "date": "2026-12-26",
+   "desc": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv"
+  },
+  {
+   "id": "843f7aa245de",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/580462.jpg",
+   "url": "https://www.japantimes.co.jp/life/2026/12/27/food-drink/sweet-potatoes-apple-kinton-recipe/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Strike gold with Japanese sweet potatoes this New Year’s",
+   "date": "2026-12-26",
+   "desc": "Strike gold with Japanese sweet potatoes this New Year’s"
+  },
+  {
+   "id": "a9d9809b318c",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/27/581243.jpg",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/27/soccer/brighton-premier-league-second/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Brighton routs struggling Fulham to move into second place in Premier League",
+   "date": "2026-12-26",
+   "desc": "Brighton routs struggling Fulham to move into second place in Premier League"
+  },
+  {
+   "id": "64e345443cd0",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/26/hcmcdrugsweepthumb1400x840-179-2547-4978-1798285054.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=xMhRbNIQQoI3FEm68ZqAAg",
+   "url": "https://e.vnexpress.net/news/news/crime/pre-lunar-new-year-drug-sweep-in-ho-chi-minh-city-turns-up-12-foreigners-wanted-overseas-5160560.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Pre-Lunar New Year drug sweep in Ho Chi Minh City turns up 12 foreigners wanted overseas",
+   "date": "2026-12-26",
+   "desc": "Pre-Lunar New Year drug sweep in Ho Chi Minh City turns up 12 foreigners wanted overseas"
   },
   {
    "id": "ba9bc773f07b",
@@ -2940,66 +3000,6 @@
    "titulo": "St. Paul American School Hanoi awards scholarships for graduates entering QS top 50 universities",
    "date": "2026-12-14",
    "desc": "St. Paul American School Hanoi awards scholarships for graduates entering QS top 50 universities"
-  },
-  {
-   "id": "4c27fca82816",
-   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/18286c22-a3d1-47a3-807c-c535cee68a83_6bef0d8e.jpg?itok=trfqGo9V&v=1797243456",
-   "url": "https://www.scmp.com/economy/china-economy/article/3378022/xi-jinping-takes-aim-price-wars-online-platforms-amid-beijings-push-boost-demand",
-   "flag": "🇨🇳",
-   "src": "Alice Li · SCMP (Xinhua)",
-   "titulo": "Xi Jinping takes aim at price wars, online platforms amid Beijing’s push to boost demand",
-   "date": "2026-12-14",
-   "desc": "Xi Jinping takes aim at price wars, online platforms amid Beijing’s push to boost demand"
-  },
-  {
-   "id": "8d0f951a5ab2",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/saigon-1797246093-7335-1797290052.png?w=900&h=0&q=100&dpr=1&fit=crop&s=00GQ5O2KtQmZekqmUIyWgQ",
-   "url": "https://e.vnexpress.net/news/news/environment/hot-weather-persists-in-ho-chi-minh-city-as-xmas-around-the-corner-5156063.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Hot weather persists in Ho Chi Minh City as Xmas around the corner",
-   "date": "2026-12-14",
-   "desc": "Hot weather persists in Ho Chi Minh City as Xmas around the corner"
-  },
-  {
-   "id": "2f72cb00acd5",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/afp-e2gr4ne-v1-highre-17972898-6636-7142-1797289814.png?w=900&h=0&q=100&dpr=1&fit=crop&s=EtVA3hX-Y7aCH4gRdCJ6MQ",
-   "url": "https://e.vnexpress.net/news/news/politics/vietnam-s-top-leader-proposes-strategic-orientations-to-promote-growth-at-g20-summit-5156162.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnam's top leader proposes strategic orientations to promote growth at G20 Summit",
-   "date": "2026-12-14",
-   "desc": "Vietnam's top leader proposes strategic orientations to promote growth at G20 Summit"
-  },
-  {
-   "id": "8bfd64fbf770",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/233a9351-1797041067-1797041647.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=cJqq04YXuoLIp9KuyUW48g",
-   "url": "https://e.vnexpress.net/photo/news/hcmcs-pink-church-tan-dinh-gets-makeover-ahead-of-150th-anniversary-5156033.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "HCMC's pink church Tan Dinh gets makeover ahead of 150th anniversary",
-   "date": "2026-12-14",
-   "desc": "HCMC's pink church Tan Dinh gets makeover ahead of 150th anniversary"
-  },
-  {
-   "id": "02d63e9deb40",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/578991.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/13/japan/japan-eu-economic-security-cooperation/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan, EU to agree to deepen economic security cooperation",
-   "date": "2026-12-13",
-   "desc": "Japan, EU to agree to deepen economic security cooperation"
-  },
-  {
-   "id": "07e4c1e927dc",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/578989.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/ukraine-europe-allies-nato-security/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Ukraine’s European allies see NATO entry as best security option",
-   "date": "2026-12-13",
-   "desc": "Ukraine’s European allies see NATO entry as best security option"
   }
  ]
 }
