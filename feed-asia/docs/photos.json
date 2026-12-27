@@ -1,6 +1,156 @@
 {
- "atualizado": "2026-12-26T23:34:19.156Z",
+ "atualizado": "2026-12-27T05:07:56.781Z",
  "fotos": [
+  {
+   "id": "548bb7bfc997",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/27/581280.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/27/companies/mizuho-securities-us-stock-deals-japan/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Mizuho seeks to bring more U.S. stock deals to Japan households",
+   "date": "2026-12-27",
+   "desc": "Mizuho seeks to bring more U.S. stock deals to Japan households"
+  },
+  {
+   "id": "641940505b84",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/14/578465.jpg",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/27/world/trump-turmoil-continue/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Trumpian turmoil will continue into 2027",
+   "date": "2026-12-27",
+   "desc": "Trumpian turmoil will continue into 2027"
+  },
+  {
+   "id": "d12781f83800",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581179.jpg",
+   "url": "https://www.japantimes.co.jp/culture/2026/12/27/art/art-in-japan-2026-yayoi-kusama-mariko-mori/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Yayoi Kusama was in a league of her own. Who comes next?",
+   "date": "2026-12-27",
+   "desc": "Yayoi Kusama was in a league of her own. Who comes next?"
+  },
+  {
+   "id": "cf8e845db0ac",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/26/581229.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/politics/us-japan-host-nation-support-troops/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan agrees to 57% spending hike for hosting U.S. troops",
+   "date": "2026-12-27",
+   "desc": "Japan agrees to 57% spending hike for hosting U.S. troops"
+  },
+  {
+   "id": "bce2fdb90a8f",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/27/581276.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-power-gas-rates-down-january/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japanese power and city gas companies to slash rates in January",
+   "date": "2026-12-27",
+   "desc": "Japanese power and city gas companies to slash rates in January"
+  },
+  {
+   "id": "542db0babf1a",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/27/581266.JPG",
+   "url": "https://www.japantimes.co.jp/business/2026/12/27/economy/japan-pm-takaichi-fiscal-policy/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Takaichi sticks to proactive fiscal policy ahead of LDP presidential race",
+   "date": "2026-12-27",
+   "desc": "Takaichi sticks to proactive fiscal policy ahead of LDP presidential race"
+  },
+  {
+   "id": "a98b7d57bbb2",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/27/581275.jpg",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/27/more-sports/dukes-mayo-bowl-illinois/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Illinois dominates North Carolina to win Duke’s Mayo Bowl",
+   "date": "2026-12-27",
+   "desc": "Illinois dominates North Carolina to win Duke’s Mayo Bowl"
+  },
+  {
+   "id": "8c19df96d1fa",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/27/581273.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Thousands rally against Israel’s new government, sparking clashes with police",
+   "date": "2026-12-27",
+   "desc": "Thousands rally against Israel’s new government, sparking clashes with police"
+  },
+  {
+   "id": "b19e45a3e910",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/27/dsc04779-1798336445-6643-1798336452.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=8HN51GL73XR01Fkg_1dLtQ",
+   "url": "https://e.vnexpress.net/news/news/environment/hanoi-shivers-at-9-c-as-hcmc-temperatures-plunge-to-22-c-amid-cold-snap-5160683.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Hanoi shivers at 9 C as HCMC temperatures plunge to 22 C amid cold snap",
+   "date": "2026-12-27",
+   "desc": "Hanoi shivers at 9 C as HCMC temperatures plunge to 22 C amid cold snap"
+  },
+  {
+   "id": "10016b58da86",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/27/1-1798341977-7448-1798341990.webp?w=900&h=0&q=100&dpr=1&fit=crop&s=8DiuFSMpm4GD_JeSXpMghQ",
+   "url": "https://e.vnexpress.net/news/news/fire-destroys-hcmc-beer-club-days-before-grand-opening-5160664.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Fire destroys HCMC beer club days before grand opening",
+   "date": "2026-12-27",
+   "desc": "Fire destroys HCMC beer club days before grand opening"
+  },
+  {
+   "id": "cfdbcbc4a087",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/23/sasun-bughdaryan-ozs0tpf8qt0-u-5245-1312-1797995845.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=PFRtEoMXYRt7CfxTvIG79g",
+   "url": "https://e.vnexpress.net/news/news/education/grandmother-s-soup-helps-win-vietnamese-student-364-000-scholarship-to-us-school-5159198.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Grandmother's soup helps win Vietnamese student $364,000-scholarship to US school",
+   "date": "2026-12-27",
+   "desc": "Grandmother's soup helps win Vietnamese student $364,000-scholarship to US school"
+  },
+  {
+   "id": "c5bb20750e48",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/27/huy3295-1798339521-9581-1798339820.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=6JGHOgIbkONcGyixDo8UDw",
+   "url": "https://e.vnexpress.net/news/news/traffic/hanoi-to-offer-23-days-of-free-bus-metro-rides-in-2027-5160647.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Hanoi to offer 23 days of free bus, metro rides in 2027",
+   "date": "2026-12-27",
+   "desc": "Hanoi to offer 23 days of free bus, metro rides in 2027"
+  },
+  {
+   "id": "586d76fee213",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/27/afiframdhasumaxyqpyn4kkiyunspl-6014-6447-1798338651.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Pm0r2lS4t9IndohBf-hTew",
+   "url": "https://e.vnexpress.net/news/news/indonesia-pushes-ahead-with-first-floating-nuclear-plant-project-5160645.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Indonesia pushes ahead with first floating nuclear plant project",
+   "date": "2026-12-27",
+   "desc": "Indonesia pushes ahead with first floating nuclear plant project"
+  },
+  {
+   "id": "b6636a19267e",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/27/rachteoyhh9qwwlsr8unsplash-179-2505-7000-1798337147.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=pc7rQv69jpkY620c1r4DfA",
+   "url": "https://e.vnexpress.net/news/news/thailand-steps-up-security-checks-ahead-of-new-year-5160637.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Thailand steps up security checks ahead of New Year",
+   "date": "2026-12-27",
+   "desc": "Thailand steps up security checks ahead of New Year"
+  },
+  {
+   "id": "7d63fa2de7e7",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/27/bang-jpeg-1798335469-8582-1798335618.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=FFxRN57Ex5pa0f437dKrug",
+   "url": "https://e.vnexpress.net/news/news/environment/ice-blankets-vietnam-s-highest-peak-fansipan-5160633.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Ice blankets Vietnam’s highest peak Fansipan",
+   "date": "2026-12-27",
+   "desc": "Ice blankets Vietnam’s highest peak Fansipan"
+  },
   {
    "id": "5ae595d5e917",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/26/581241.jpg",
@@ -2850,156 +3000,6 @@
    "titulo": "Emperor Bao Dai's crucifix among centuries-old Catholic artifacts on display in HCMC",
    "date": "2026-12-15",
    "desc": "Emperor Bao Dai's crucifix among centuries-old Catholic artifacts on display in HCMC"
-  },
-  {
-   "id": "263fb4e4003b",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/hcmcmetroline4thumb1125x675-17-1638-4550-1797329973.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=5j3AwaWA1qv-PDaSSsCo3w",
-   "url": "https://e.vnexpress.net/news/news/traffic/vietjet-s-founding-shareholder-proposes-7-8b-driverless-metro-across-ho-chi-minh-city-5156497.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietjet's founding shareholder proposes $7.8B driverless metro across Ho Chi Minh City",
-   "date": "2026-12-15",
-   "desc": "Vietjet's founding shareholder proposes $7.8B driverless metro across Ho Chi Minh City"
-  },
-  {
-   "id": "5e05efce53a2",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/gyalwadokhampathumb1462x877-17-7850-3242-1797326619.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=eJWifSQEd5dsV-XfNRNQWg",
-   "url": "https://e.vnexpress.net/news/news/drukpa-regent-gyalwa-dokhampa-returns-to-vietnam-for-new-year-ceremonies-5156472.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Drukpa regent Gyalwa Dokhampa returns to Vietnam for New Year ceremonies",
-   "date": "2026-12-15",
-   "desc": "Drukpa regent Gyalwa Dokhampa returns to Vietnam for New Year ceremonies"
-  },
-  {
-   "id": "3904ddc068af",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/nguyensinthumb1500x900-1797324-2646-5594-1797324951.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=JxDhNdTG2xNRSIDqw7Qhsg",
-   "url": "https://e.vnexpress.net/news/news/crime/vietnamese-influencer-with-2-2-million-followers-arrested-for-insulting-police-usury-5156448.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Vietnamese influencer with 2.2 million followers arrested for insulting police, usury",
-   "date": "2026-12-15",
-   "desc": "Vietnamese influencer with 2.2 million followers arrested for insulting police, usury"
-  },
-  {
-   "id": "cb7b40dd355c",
-   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/899c50f6-9487-4375-aa5d-4071024506a8_d1891232.jpg?itok=ZrtaahCO&v=1797217085",
-   "url": "https://www.scmp.com/news/china/politics/article/3377928/14-dead-rescuers-mobilised-after-58-magnitude-earthquake-northwest-china",
-   "flag": "🇨🇳",
-   "src": "Wendy Wu,Josephine Ma · SCMP (Xinhua)",
-   "titulo": "Xi urges ‘every effort’ to save China’s earthquake victims as death toll rises to 39",
-   "date": "2026-12-14",
-   "desc": "Xi urges ‘every effort’ to save China’s earthquake victims as death toll rises to 39"
-  },
-  {
-   "id": "3cad0f586725",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/14/579075.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/14/japan/society/2026-kanji-of-the-year/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "‘Arashi’ selected as kanji of 2026 after year of emotional highs and lows",
-   "date": "2026-12-14",
-   "desc": "‘Arashi’ selected as kanji of 2026 after year of emotional highs and lows"
-  },
-  {
-   "id": "0af4bd1365f5",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/14/579050.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Tankan shows business confidence at highest levels since 1991",
-   "date": "2026-12-14",
-   "desc": "Tankan shows business confidence at highest levels since 1991"
-  },
-  {
-   "id": "863bb49c47a4",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/14/579062.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "China’s deadliest earthquake of 2026 kills dozens in Gansu province",
-   "date": "2026-12-14",
-   "desc": "China’s deadliest earthquake of 2026 kills dozens in Gansu province"
-  },
-  {
-   "id": "ce3865244e57",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/14/579018.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/14/japan/society/osaka-pastor-ashes-arson-suspect/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Pastor who took custody of Osaka clinic arson suspect’s ashes atones on his behalf",
-   "date": "2026-12-14",
-   "desc": "Pastor who took custody of Osaka clinic arson suspect’s ashes atones on his behalf"
-  },
-  {
-   "id": "d5e6b2a9f4c9",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/575964.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/14/japan/society/aichi-festival-floats/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "How the tradition of Owari’s festival floats is handed down",
-   "date": "2026-12-14",
-   "desc": "How the tradition of Owari’s festival floats is handed down"
-  },
-  {
-   "id": "04772f9ebef3",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/14/579074.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/14/more-sports/eagles-players-back-sirianni/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Eagles players defend embattled coach Nick Sirianni after latest setback",
-   "date": "2026-12-14",
-   "desc": "Eagles players defend embattled coach Nick Sirianni after latest setback"
-  },
-  {
-   "id": "c925dcba790d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/14/579027.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/14/markets/global-trade-ai-suez-transits/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Global trade chases AI demand with Suez transits nearing normal",
-   "date": "2026-12-14",
-   "desc": "Global trade chases AI demand with Suez transits nearing normal"
-  },
-  {
-   "id": "cb9158a35619",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/14/579044.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/14/japan/politics/japan-ldp-loss-local-election/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "LDP loses 14 seats in Ibaraki assembly election",
-   "date": "2026-12-14",
-   "desc": "LDP loses 14 seats in Ibaraki assembly election"
-  },
-  {
-   "id": "3af6def276b4",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/14/httpsarchive-images-prod-globa-1784-6463-1797219023.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=FZI9Dr0XQWlkSUuvK7WUyA",
-   "url": "https://e.vnexpress.net/news/news/environment/bangkok-urges-work-from-home-arrangement-as-pm2-5-pollution-threatens-to-rise-5155854.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Bangkok urges work-from-home arrangement as PM2.5 pollution threatens to rise",
-   "date": "2026-12-14",
-   "desc": "Bangkok urges work-from-home arrangement as PM2.5 pollution threatens to rise"
-  },
-  {
-   "id": "d631c4569127",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/14/afp-xxjpbee000014-pepfn0a001-v-6944-2357-1797214639.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=_wz1ekbtKY3MYhlFzV4IIw",
-   "url": "https://e.vnexpress.net/news/news/environment/death-toll-from-china-quake-rises-to-61-5155795.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Death toll from China quake rises to 61",
-   "date": "2026-12-14",
-   "desc": "Death toll from China quake rises to 61"
-  },
-  {
-   "id": "36227530f59d",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/10/1796877040170-g898070906345918-2276-3099-1796889424.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=KjX4v6aCb6Zqa9BY3vGbrQ",
-   "url": "https://e.vnexpress.net/news/news/education/st-paul-american-school-hanoi-awards-scholarships-for-graduates-entering-qs-top-50-universities-5152327.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "St. Paul American School Hanoi awards scholarships for graduates entering QS top 50 universities",
-   "date": "2026-12-14",
-   "desc": "St. Paul American School Hanoi awards scholarships for graduates entering QS top 50 universities"
   }
  ]
 }
