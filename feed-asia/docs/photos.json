@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T05:40:33.649Z",
+ "atualizado": "2026-12-28T18:48:40.726Z",
  "fotos": [
   {
    "id": "21799c0dbae4",
@@ -80,6 +80,166 @@
    "titulo": "Short-term farmed bluefin tuna gaining popularity in Japan",
    "date": "2026-12-28",
    "desc": "Short-term farmed bluefin tuna gaining popularity in Japan"
+  },
+  {
+   "id": "0d65478bc0ec",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/28/581528.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/bodies-found-miyagi-man-indicted/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Man indicted over kidnap of high schooler and abandonment of two bodies",
+   "date": "2026-12-28",
+   "desc": "Man indicted over kidnap of high schooler and abandonment of two bodies"
+  },
+  {
+   "id": "c78335ed5a0e",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/28/581527.jpeg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/first-sexual-harassment-plaintiff-change/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan’s first sexual harassment lawsuit plaintiff hopes for more change in workplace",
+   "date": "2026-12-28",
+   "desc": "Japan’s first sexual harassment lawsuit plaintiff hopes for more change in workplace"
+  },
+  {
+   "id": "345ecb749076",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/28/581495.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/28/asia-pacific/society/sheikh-hasina-bangladesh-india/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Sheikh Hasina unlikely to attempt return to Bangladesh until government changes, son says",
+   "date": "2026-12-28",
+   "desc": "Sheikh Hasina unlikely to attempt return to Bangladesh until government changes, son says"
+  },
+  {
+   "id": "1599ca0bf5ed",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/28/581533.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/nomura-agreement-cryptocurrency-unit/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Nomura agrees to sell Zurich-based crypto unit Laser Digital after losses",
+   "date": "2026-12-28",
+   "desc": "Nomura agrees to sell Zurich-based crypto unit Laser Digital after losses"
+  },
+  {
+   "id": "ffd19b43a835",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/28/578545.jpg",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/28/world/2027-global-euro-year/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Will 2027 be the year of the global euro?",
+   "date": "2026-12-28",
+   "desc": "Will 2027 be the year of the global euro?"
+  },
+  {
+   "id": "9bd64ace7a01",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/28/581379.JPG",
+   "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Trump will not sign China AI chip bill but will let it become law",
+   "date": "2026-12-28",
+   "desc": "Trump will not sign China AI chip bill but will let it become law"
+  },
+  {
+   "id": "e9d2a8894425",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/28/581382.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/28/world/trump-cuba-drone-missile/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Trump says U.S. launched airstrike on military sites in Cuba",
+   "date": "2026-12-28",
+   "desc": "Trump says U.S. launched airstrike on military sites in Cuba"
+  },
+  {
+   "id": "248376f0dddf",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/28/580997.jpg",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/28/el-nino-british-raj/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "The El Nino that shook the British Raj — vs. this one",
+   "date": "2026-12-28",
+   "desc": "The El Nino that shook the British Raj — vs. this one"
+  },
+  {
+   "id": "d96df445c7f2",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/28/vietnamcubaphamthuhangthumb150-1445-9144-1798466886.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=RKq9-Aw2mJuLBL9u-nWByw",
+   "url": "https://e.vnexpress.net/news/news/politics/vietnam-calls-for-immediate-cessation-of-military-operations-targeting-cuba-5161227.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnam calls for immediate cessation of military operations targeting Cuba",
+   "date": "2026-12-28",
+   "desc": "Vietnam calls for immediate cessation of military operations targeting Cuba"
+  },
+  {
+   "id": "2c2b783c74a4",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/28/cubadiazcanelthumb1500x900-179-3233-2304-1798460533.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=1TfMLjK7AaQ-TeJ-mn3eqA",
+   "url": "https://e.vnexpress.net/news/news/cuba-president-rejects-us-justification-for-strike-says-military-ready-to-respond-5161202.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Cuba president rejects US justification for strike, says military ready to respond",
+   "date": "2026-12-28",
+   "desc": "Cuba president rejects US justification for strike, says military ready to respond"
+  },
+  {
+   "id": "24dd3c803dfa",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/wm1-1798437287313-d6f3512d8d61c179521a2858cd69933a-1798439231.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=0wBm6wkvtdBqIBcFrA1x7A",
+   "url": "https://e.vnexpress.net/photo/traffic/hcmc-opens-17-km-elevated-ring-road-stretch-strengthening-links-with-long-thanh-airport-5161092.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "HCMC opens 17-km elevated ring road stretch, strengthening links with Long Thanh airport",
+   "date": "2026-12-28",
+   "desc": "HCMC opens 17-km elevated ring road stretch, strengthening links with Long Thanh airport"
+  },
+  {
+   "id": "3d4a9fdf3bea",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/28/thaisinglestaxthumb1300x780-17-2565-6816-1798445850.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=1fR25j2ZtVYjb7SYfeEUEw",
+   "url": "https://e.vnexpress.net/news/news/thai-senator-wants-people-still-unmarried-at-25-to-pay-higher-taxes-5161079.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Thai senator wants people still unmarried at 25 to pay higher taxes",
+   "date": "2026-12-28",
+   "desc": "Thai senator wants people still unmarried at 25 to pay higher taxes"
+  },
+  {
+   "id": "ad30df1a4e5f",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/28/alcorpatientcarebaythumb1500x9-9551-7308-1798445693.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=WQry7LBgC9nJBIZJJqGZ2Q",
+   "url": "https://e.vnexpress.net/news/news/education/after-2-300-failed-applications-princeton-ph-d-lands-job-at-nonprofit-that-freezes-the-dead-5161078.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "After 2,300 failed applications, Princeton Ph.D. lands job at nonprofit that freezes the dead",
+   "date": "2026-12-28",
+   "desc": "After 2,300 failed applications, Princeton Ph.D. lands job at nonprofit that freezes the dead"
+  },
+  {
+   "id": "149a8d8a9d98",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/28/phuketfatherthumb1200x720-1798-3798-3028-1798445817.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=MuZarUgu450VrcCObYERkQ",
+   "url": "https://e.vnexpress.net/news/news/traffic/foreigner-gets-4-months-in-prison-for-letting-6-year-old-son-steer-motorbike-on-thai-resort-island-5161085.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Foreigner gets 4 months in prison for letting 6-year-old son steer motorbike on Thai resort island",
+   "date": "2026-12-28",
+   "desc": "Foreigner gets 4 months in prison for letting 6-year-old son steer motorbike on Thai resort island"
+  },
+  {
+   "id": "66f1b404a9bb",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/28/trump-1798445263-8830-1798445282.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=LuCCmmxLcDt77Q16KUnlAw",
+   "url": "https://e.vnexpress.net/news/news/trump-announces-strike-on-cuba-5161087.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Trump announces strike on Cuba",
+   "date": "2026-12-28",
+   "desc": "Trump announces strike on Cuba"
+  },
+  {
+   "id": "f9889467a554",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/28/ddedc52ab0e1085b6e10b7cf98fb0d-1965-9609-1798436898.png?w=900&h=0&q=100&dpr=1&fit=crop&s=Kng2c4bOdzZ6zPC0wF_pbQ",
+   "url": "https://e.vnexpress.net/news/news/japanese-education-minister-resigns-over-fundraising-scandal-second-cabinet-exit-5160568.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Japanese education minister resigns over fundraising scandal, second cabinet exit",
+   "date": "2026-12-28",
+   "desc": "Japanese education minister resigns over fundraising scandal, second cabinet exit"
   },
   {
    "id": "548bb7bfc997",
@@ -2840,166 +3000,6 @@
    "titulo": "Queensland says IOC will consider 2032 preparations in sports selection",
    "date": "2026-12-16",
    "desc": "Queensland says IOC will consider 2032 preparations in sports selection"
-  },
-  {
-   "id": "cb607db09afe",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/KenhThamLuong11797320134692117-5354-7835-1797324873.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=iyXTsoWVfD_WITAZfP7lZA",
-   "url": "https://e.vnexpress.net/news/news/two-kilometer-stretch-of-ho-chi-minh-city-s-tham-luong-canal-transformed-after-renovation-5156459.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Two-kilometer stretch of Ho Chi Minh City's Tham Luong Canal transformed after renovation",
-   "date": "2026-12-16",
-   "desc": "Two-kilometer stretch of Ho Chi Minh City's Tham Luong Canal transformed after renovation"
-  },
-  {
-   "id": "5746cce0bedb",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/ap26180693854568x1151-17973828-2897-4336-1797382967.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=N_5bYW4b3-xDcHyO3acM8A",
-   "url": "https://e.vnexpress.net/news/news/thai-princess-says-she-is-anti-ai-and-has-deleted-chatgpt-5156498.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Thai princess says she is 'anti-AI' and has deleted ChatGPT",
-   "date": "2026-12-16",
-   "desc": "Thai princess says she is 'anti-AI' and has deleted ChatGPT"
-  },
-  {
-   "id": "605361698c91",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/kyoto-geisha-paparazzi-thumb-1-3398-9557-1797329728.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=cgCA4viO9tZsmrMVkAvTWw",
-   "url": "https://e.vnexpress.net/news/news/kyoto-s-largest-geisha-quarter-tells-tourists-to-stop-playing-paparazzi-as-some-follow-women-home-5156500.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Kyoto's largest geisha quarter tells tourists to stop 'playing paparazzi' as some follow women home",
-   "date": "2026-12-16",
-   "desc": "Kyoto's largest geisha quarter tells tourists to stop 'playing paparazzi' as some follow women home"
-  },
-  {
-   "id": "e81fe8399212",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/c66e42c3-aaf5a0d-b39b-dabc07-1-8780-2799-1797383332.webp?w=900&h=0&q=100&dpr=1&fit=crop&s=n4gelb-do83qwYFkQQ7k0A",
-   "url": "https://e.vnexpress.net/news/news/shiba-inu-in-china-spends-two-years-learning-to-write-calligraphy-with-a-brush-in-its-mouth-5156385.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Shiba Inu in China spends two years learning to write calligraphy with a brush in its mouth",
-   "date": "2026-12-16",
-   "desc": "Shiba Inu in China spends two years learning to write calligraphy with a brush in its mouth"
-  },
-  {
-   "id": "3d133ca71a02",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/afp-e2mb6rx-v2-highres-topshot-3069-1913-1797383892.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=eF5U7Y03M9AcVOzktjGYKQ",
-   "url": "https://e.vnexpress.net/news/news/thailand-bids-grand-farewell-to-late-queen-mother-sirikit-5156605.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Thailand bids grand farewell to late Queen Mother Sirikit",
-   "date": "2026-12-16",
-   "desc": "Thailand bids grand farewell to late Queen Mother Sirikit"
-  },
-  {
-   "id": "b264c77afc0c",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579573.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/16/japan/lee-takaichi-g20-summit-miami/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "South Korea’s Lee meets with Takaichi at G20 summit in Miami",
-   "date": "2026-12-16",
-   "desc": "South Korea’s Lee meets with Takaichi at G20 summit in Miami"
-  },
-  {
-   "id": "de045e00d69e",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579567.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/north-korea-missiles-g20-south-korea/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "North Korea fires at least one ballistic missile, Seoul says",
-   "date": "2026-12-16",
-   "desc": "North Korea fires at least one ballistic missile, Seoul says"
-  },
-  {
-   "id": "b42e015e8ff1",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579563.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/16/companies/nidec-delisting-risk-grows/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Nidec fails to get auditor nod again as delisting risk grows",
-   "date": "2026-12-16",
-   "desc": "Nidec fails to get auditor nod again as delisting risk grows"
-  },
-  {
-   "id": "d819ab05302f",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579531.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/16/japan/foreign-visitors-november/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Visitors from Asia prop up Japan’s tourist arrivals by 3% in November",
-   "date": "2026-12-16",
-   "desc": "Visitors from Asia prop up Japan’s tourist arrivals by 3% in November"
-  },
-  {
-   "id": "8c4335c0c31f",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579538.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/16/japan/crime-legal/osaka-arson-victims-compensation/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Families of Osaka arson victims call for government to cover unpaid compensation",
-   "date": "2026-12-16",
-   "desc": "Families of Osaka arson victims call for government to cover unpaid compensation"
-  },
-  {
-   "id": "27fd87e42109",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579543.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/16/japan/school-figure-survey/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Elementary and junior high school enrollment in Japan falls to record lows",
-   "date": "2026-12-16",
-   "desc": "Elementary and junior high school enrollment in Japan falls to record lows"
-  },
-  {
-   "id": "522e11aaadbf",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579560.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/16/japan/politics/china-japan-xi-takaichi-talks/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Takaichi’s 90-second chat with Xi marks small step forward amid strained ties",
-   "date": "2026-12-16",
-   "desc": "Takaichi’s 90-second chat with Xi marks small step forward amid strained ties"
-  },
-  {
-   "id": "082315f64c19",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579506.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/16/companies/japan-chip-stocks-threat/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "China-exposed Japan chip stocks at risk from America’s Match Act",
-   "date": "2026-12-16",
-   "desc": "China-exposed Japan chip stocks at risk from America’s Match Act"
-  },
-  {
-   "id": "d9d802bc0fb8",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/179741374612154170487579515078-2462-4250-1797418303.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=7Oq4FaYGNx5ut0vBubp0TA",
-   "url": "https://e.vnexpress.net/news/news/fire-at-ho-chi-minh-city-tourist-park-kills-one-5156895.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Fire at Ho Chi Minh City tourist park kills one",
-   "date": "2026-12-16",
-   "desc": "Fire at Ho Chi Minh City tourist park kills one"
-  },
-  {
-   "id": "9a155236cf0e",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/ynmuj6bplrn7vlb3mhjxqcq53u-179-2090-2942-1797413023.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=VEl9UQEq8qeEjgtJqJ6vXQ",
-   "url": "https://e.vnexpress.net/news/news/uk-govt-proposes-fee-on-all-households-to-fund-bbc-5156881.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "UK govt proposes fee on all households to fund BBC",
-   "date": "2026-12-16",
-   "desc": "UK govt proposes fee on all households to fund BBC"
-  },
-  {
-   "id": "15481c1a62e0",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/crystalmethdurianthumb1477x886-6338-6037-1797410055.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=6ZGzODjJ1PiyMrDFWV1A7g",
-   "url": "https://e.vnexpress.net/news/news/crime/nearly-400-kg-of-crystal-meth-turns-up-in-freeze-dried-durian-packets-on-thailand-s-border-with-laos-5156843.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Nearly 400 kg of crystal meth turns up in freeze-dried durian packets on Thailand's border with Laos",
-   "date": "2026-12-16",
-   "desc": "Nearly 400 kg of crystal meth turns up in freeze-dried durian packets on Thailand's border with Laos"
   }
  ]
 }
