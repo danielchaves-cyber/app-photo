@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T12:11:08.508Z",
+ "atualizado": "2026-12-29T22:05:44.218Z",
  "fotos": [
   {
    "id": "78b6ffb4f0c8",
@@ -220,6 +220,26 @@
    "titulo": "HCMC's brief year-end chill to give way to another heatwave",
    "date": "2026-12-29",
    "desc": "HCMC's brief year-end chill to give way to another heatwave"
+  },
+  {
+   "id": "f640f62b6136",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/28/bc1d798f-f891df4-a47bd971-1798-9541-9157-1798428843.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=u0RTIJJmz_L1uF9oDJirkg",
+   "url": "https://e.vnexpress.net/news/news/education/vietnamese-twin-brothers-secure-fully-funded-us-phd-scholarships-before-university-graduation-5160932.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnamese twin brothers secure fully funded US PhD scholarships before university graduation",
+   "date": "2026-12-29",
+   "desc": "Vietnamese twin brothers secure fully funded US PhD scholarships before university graduation"
+  },
+  {
+   "id": "8fd50f1d87e1",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/nu-nghi-vien-nhat-mac-noi-y-ke-6253-9974-1798534036.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=14QUQdEwXWeTkDhcPpj1cQ",
+   "url": "https://e.vnexpress.net/news/news/tokyo-politician-poses-in-bra-for-magazine-to-get-young-people-to-care-about-politics-5161581.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Tokyo politician poses in bra for magazine to get young people to care about politics",
+   "date": "2026-12-29",
+   "desc": "Tokyo politician poses in bra for magazine to get young people to care about politics"
   },
   {
    "id": "21799c0dbae4",
@@ -2980,26 +3000,6 @@
    "titulo": "Thai King and Queen attend royal cremation ceremony for Queen Mother Sirikit in Tiger Guards uniforms",
    "date": "2026-12-17",
    "desc": "Thai King and Queen attend royal cremation ceremony for Queen Mother Sirikit in Tiger Guards uniforms"
-  },
-  {
-   "id": "e77f2265ffb6",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/1797394011383-1797474937-6947-1797475096.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=kRhfh-DfmJA_40rgBoiB8w",
-   "url": "https://e.vnexpress.net/news/news/crime/frenchman-wanted-by-interpol-arrested-at-vietnam-border-gate-5157068.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Frenchman wanted by Interpol arrested at Vietnam border gate",
-   "date": "2026-12-17",
-   "desc": "Frenchman wanted by Interpol arrested at Vietnam border gate"
-  },
-  {
-   "id": "de9e8ed62796",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/malaysianssingaporecausewaythu-4148-1451-1797421356.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=CCJvTz6cXXAB8rBoxlQp_Q",
-   "url": "https://e.vnexpress.net/news/news/more-than-54-000-malaysians-have-given-up-their-citizenship-to-become-singaporeans-since-2022-5156921.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "More than 54,000 Malaysians have given up their citizenship to become Singaporeans since 2022",
-   "date": "2026-12-17",
-   "desc": "More than 54,000 Malaysians have given up their citizenship to become Singaporeans since 2022"
   }
  ]
 }
