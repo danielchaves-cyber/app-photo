@@ -1,6 +1,106 @@
 {
- "atualizado": "2026-12-28T18:48:40.726Z",
+ "atualizado": "2026-12-29T02:51:41.306Z",
  "fotos": [
+  {
+   "id": "78b6ffb4f0c8",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581595.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/politics/takaichi-winter-break/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Takaichi begins winter break while preparing for new year",
+   "date": "2026-12-29",
+   "desc": "Takaichi begins winter break while preparing for new year"
+  },
+  {
+   "id": "64b1f8c937b3",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/15/578481.jpg",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/29/world/middle-east-2027/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "What 2027 holds for the Middle East, as it faces the legacy of 2026",
+   "date": "2026-12-29",
+   "desc": "What 2027 holds for the Middle East, as it faces the legacy of 2026"
+  },
+  {
+   "id": "09950416aa5e",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581591.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/politics/new-education-minister-clean-politics/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Takagai takes up education minister mantel while vowing clean politics",
+   "date": "2026-12-29",
+   "desc": "Takagai takes up education minister mantel while vowing clean politics"
+  },
+  {
+   "id": "2b7a6fffbc1c",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581565.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/29/economy/rengo-labor-union-chief-wage/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Wages in Japan still low among G7 countries, Rengo head says",
+   "date": "2026-12-29",
+   "desc": "Wages in Japan still low among G7 countries, Rengo head says"
+  },
+  {
+   "id": "7a702a4fffbc",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581585.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/trump-economy-brazil-lula/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Trump tensions, economy loom large as Brazil’s Lula begins fourth term",
+   "date": "2026-12-29",
+   "desc": "Trump tensions, economy loom large as Brazil’s Lula begins fourth term"
+  },
+  {
+   "id": "5b39be58d067",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581587.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/trump-cuba-latin-america-leaders/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Trump’s attack on Cuba widens rift among Latin American leaders",
+   "date": "2026-12-29",
+   "desc": "Trump’s attack on Cuba widens rift among Latin American leaders"
+  },
+  {
+   "id": "6b1bf1247971",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581586.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/29/companies/sony-life-office-sale/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Sony Life turns to $1.7 billion office sale to stem bond losses",
+   "date": "2026-12-29",
+   "desc": "Sony Life turns to $1.7 billion office sale to stem bond losses"
+  },
+  {
+   "id": "0af940c932cb",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581589.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/29/markets/yen-weakest-since-july/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Yen falls as U.S. airstrikes against Cuba fuel dollar rally",
+   "date": "2026-12-29",
+   "desc": "Yen falls as U.S. airstrikes against Cuba fuel dollar rally"
+  },
+  {
+   "id": "60ecf89d5ae3",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/28/yiwumarketthumb1500x900-179844-7977-1152-1798445839.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=gqA9zf5F02JbtKA_kdoALA",
+   "url": "https://e.vnexpress.net/news/news/two-years-into-learning-english-9-year-old-chinese-boy-closes-export-deals-for-parents-5161080.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Two years into learning English, 9-year-old Chinese boy closes export deals for parents",
+   "date": "2026-12-29",
+   "desc": "Two years into learning English, 9-year-old Chinese boy closes export deals for parents"
+  },
+  {
+   "id": "35b9ee84f0a6",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/27/settop-1798383846-8568-1798385220.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=70Rk7Cqf7XhoOYsD38rJVw",
+   "url": "https://e.vnexpress.net/news/news/us-pilot-pays-tribute-to-vietnamese-militiawoman-who-captured-him-in-1965-5161027.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "US pilot pays tribute to Vietnamese militiawoman who captured him in 1965",
+   "date": "2026-12-29",
+   "desc": "US pilot pays tribute to Vietnamese militiawoman who captured him in 1965"
+  },
   {
    "id": "21799c0dbae4",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/578845.jpg",
@@ -240,6 +340,36 @@
    "titulo": "Japanese education minister resigns over fundraising scandal, second cabinet exit",
    "date": "2026-12-28",
    "desc": "Japanese education minister resigns over fundraising scandal, second cabinet exit"
+  },
+  {
+   "id": "fcaf2414f444",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/29/477037179847185972741798471868-7818-4673-1798499413.png?w=900&h=0&q=100&dpr=1&fit=crop&s=_co0gXpzQhP71BRWzt9PIw",
+   "url": "https://e.vnexpress.net/news/news/cuba-breaks-off-diplomatic-ties-with-us-5161252.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Cuba breaks off diplomatic ties with US",
+   "date": "2026-12-28",
+   "desc": "Cuba breaks off diplomatic ties with US"
+  },
+  {
+   "id": "5171fa5185d6",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/28/tphcm17877224911787723185-1798-8230-9025-1798430105.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=H9L7Osm8fEe_WcW_go_O3w",
+   "url": "https://e.vnexpress.net/news/traffic/hcmcs-100-year-plan-to-ease-downtown-congestion-5160891.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "HCMC's 100-year plan to ease downtown congestion",
+   "date": "2026-12-28",
+   "desc": "HCMC's 100-year plan to ease downtown congestion"
+  },
+  {
+   "id": "62ef79de8f7a",
+   "img": "https://vcdn1-giadinh.vnecdn.net/2026/12/28/bbt-1798458520-8068-1798458538.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=qkIfzBjI5r-M1zM9S1Uxhg",
+   "url": "https://e.vnexpress.net/news/news/buddhist-guru-from-bhutan-peace-comes-from-the-mind-not-material-possessions-5161152.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Buddhist guru from Bhutan: Peace comes from the mind, not material possessions",
+   "date": "2026-12-28",
+   "desc": "Buddhist guru from Bhutan: Peace comes from the mind, not material possessions"
   },
   {
    "id": "548bb7bfc997",
@@ -2870,136 +3000,6 @@
    "titulo": "Bhutan King and Queen among royal guests paying tribute at Thai Queen Mother funeral",
    "date": "2026-12-17",
    "desc": "Bhutan King and Queen among royal guests paying tribute at Thai Queen Mother funeral"
-  },
-  {
-   "id": "e5c04185a7f2",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/chatgptinsurancelawsuitthumb15-6390-4051-1797491874.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=hezmXc1utS7WXxf1bFpc0g",
-   "url": "https://e.vnexpress.net/news/news/couple-uses-chatgpt-instead-of-lawyer-to-win-first-round-of-3-600-insurance-fight-5157216.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Couple uses ChatGPT instead of lawyer to win first round of $3,600 insurance fight",
-   "date": "2026-12-17",
-   "desc": "Couple uses ChatGPT instead of lawyer to win first round of $3,600 insurance fight"
-  },
-  {
-   "id": "00fb707b4cae",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/bangkokferrarifirethumb1200x72-6752-5569-1797491796.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=qT65B3Y7sqpCAgXRPyXfrQ",
-   "url": "https://e.vnexpress.net/news/news/traffic/suspected-ferrari-burns-out-on-bangkok-expressway-leaving-two-myanmar-men-hurt-5157217.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Suspected Ferrari burns out on Bangkok expressway, leaving two Myanmar men hurt",
-   "date": "2026-12-17",
-   "desc": "Suspected Ferrari burns out on Bangkok expressway, leaving two Myanmar men hurt"
-  },
-  {
-   "id": "5eb0998df3af",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/ap26351132832375-1797488551-6417-1797488784.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=yH8LYvbgkqjR8XicR7SDKQ",
-   "url": "https://e.vnexpress.net/news/news/thailand-s-king-collects-relics-from-queen-mother-s-ashes-5157196.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Thailand's King collects relics from Queen Mother's ashes",
-   "date": "2026-12-17",
-   "desc": "Thailand's King collects relics from Queen Mother's ashes"
-  },
-  {
-   "id": "cc5b2e4ef42a",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/w020261216331983020321-1797481-3035-7881-1797482332.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=72UFtO9BqnmCXRZyDFWCRw",
-   "url": "https://e.vnexpress.net/news/news/traffic/china-s-c919-passenger-jet-upgraded-with-free-wi-fi-at-10-000-meters-5157165.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "China's C919 passenger jet upgraded with free Wi-Fi at 10,000 meters",
-   "date": "2026-12-17",
-   "desc": "China's C919 passenger jet upgraded with free Wi-Fi at 10,000 meters"
-  },
-  {
-   "id": "3e9313e74661",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/highspeedrailway2027thumb1199x-5660-6491-1797521630.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=WmjpOG88iqq6uIIPybC_Ng",
-   "url": "https://e.vnexpress.net/news/news/traffic/work-on-vietnam-s-67b-bullet-train-could-start-in-late-2027-5157392.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Work on Vietnam's $67B bullet train could start in late 2027",
-   "date": "2026-12-17",
-   "desc": "Work on Vietnam's $67B bullet train could start in late 2027"
-  },
-  {
-   "id": "a132cff88d5d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579356.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/g20-takeaways-russia-xi-ai/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "G20 takeaways: A boost for Russia, a warm welcome for Xi and little progress on AI",
-   "date": "2026-12-16",
-   "desc": "G20 takeaways: A boost for Russia, a warm welcome for Xi and little progress on AI"
-  },
-  {
-   "id": "586f88bdbd67",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579355.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/16/economy/taxi-ai-human-interaction/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "With AI set to transform taxi services, drivers keep faith in human connection",
-   "date": "2026-12-16",
-   "desc": "With AI set to transform taxi services, drivers keep faith in human connection"
-  },
-  {
-   "id": "6fce57b9b2b0",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579353.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/16/japan/gsdf-death-minister-responsibility/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Koizumi may be held accountable for response to GSDF officer’s death",
-   "date": "2026-12-16",
-   "desc": "Koizumi may be held accountable for response to GSDF officer’s death"
-  },
-  {
-   "id": "147b6acee34c",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579354.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/ukraine-russia-500-pow-prisoner-exchange/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Ukraine and Russia swap 500 POWs each in first day of major exchange",
-   "date": "2026-12-16",
-   "desc": "Ukraine and Russia swap 500 POWs each in first day of major exchange"
-  },
-  {
-   "id": "acfd4b14699e",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579408.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/16/soccer/messi-mls-mvp/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Messi named MLS’ most valuable player for third time",
-   "date": "2026-12-16",
-   "desc": "Messi named MLS’ most valuable player for third time"
-  },
-  {
-   "id": "78c5a5741449",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579389.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/16/soccer/man-city-bradford-league-cup/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Man City romp past 10-man Bradford into League Cup semis",
-   "date": "2026-12-16",
-   "desc": "Man City romp past 10-man Bradford into League Cup semis"
-  },
-  {
-   "id": "e8b89062ec9f",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579352.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/canada-brazil-mexico-ties-g20/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Canada, Brazil and Mexico to deepen trade ties after G20 talks",
-   "date": "2026-12-16",
-   "desc": "Canada, Brazil and Mexico to deepen trade ties after G20 talks"
-  },
-  {
-   "id": "9e4ff8e49dc1",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579387.JPG",
-   "url": "https://www.japantimes.co.jp/olympics/2026/12/16/olympics-sports-slots-golf/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Queensland says IOC will consider 2032 preparations in sports selection",
-   "date": "2026-12-16",
-   "desc": "Queensland says IOC will consider 2032 preparations in sports selection"
   }
  ]
 }
