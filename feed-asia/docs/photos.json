@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T02:51:41.306Z",
+ "atualizado": "2026-12-29T12:11:08.508Z",
  "fotos": [
   {
    "id": "78b6ffb4f0c8",
@@ -100,6 +100,126 @@
    "titulo": "US pilot pays tribute to Vietnamese militiawoman who captured him in 1965",
    "date": "2026-12-29",
    "desc": "US pilot pays tribute to Vietnamese militiawoman who captured him in 1965"
+  },
+  {
+   "id": "35b74544cef4",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581703.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/29/japan-salmon-dream-cash-crunch/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan’s land-based salmon farming dream challenged by a cash crunch",
+   "date": "2026-12-29",
+   "desc": "Japan’s land-based salmon farming dream challenged by a cash crunch"
+  },
+  {
+   "id": "ca416b7a8691",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581699.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/society/children-winter-break-excessive-smartphone/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Experts warn against kids’ excessive smartphone use during winter break",
+   "date": "2026-12-29",
+   "desc": "Experts warn against kids’ excessive smartphone use during winter break"
+  },
+  {
+   "id": "c27f6b5e9090",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581698.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/29/markets/strategists-downplay-yen-risk/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Strategists downplay yen intervention risk despite weakness",
+   "date": "2026-12-29",
+   "desc": "Strategists downplay yen intervention risk despite weakness"
+  },
+  {
+   "id": "6b88984dfe94",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581693.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/politics/japan-us-cuba-trump-response/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
+   "date": "2026-12-29",
+   "desc": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes"
+  },
+  {
+   "id": "0b696a63da1e",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581655.jpg",
+   "url": "https://www.japantimes.co.jp/culture/2026/12/29/film/vivant-avengers-doomsday-blockbuster-cinema/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Box-office clout isn’t the only thing ‘Vivant’ and ‘Avengers’ have in common",
+   "date": "2026-12-29",
+   "desc": "Box-office clout isn’t the only thing ‘Vivant’ and ‘Avengers’ have in common"
+  },
+  {
+   "id": "49bd1bf6c0ec",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581548.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/29/world/trump-cuba-strikes-news-analysis/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Trump’s Cuba strikes test U.S. primacy and split the hemisphere",
+   "date": "2026-12-29",
+   "desc": "Trump’s Cuba strikes test U.S. primacy and split the hemisphere"
+  },
+  {
+   "id": "61d894e6b9f1",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581583.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/japan-digital-agency-hacked/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Digital Agency confirms possible data leak of public officials’ personal info",
+   "date": "2026-12-29",
+   "desc": "Digital Agency confirms possible data leak of public officials’ personal info"
+  },
+  {
+   "id": "b7c3315838da",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581663.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/29/asia-pacific/politics/trump-china-taiwan-cuba/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Overshadowed by Cuba, Trump’s Taiwan remarks point to shift",
+   "date": "2026-12-29",
+   "desc": "Overshadowed by Cuba, Trump’s Taiwan remarks point to shift"
+  },
+  {
+   "id": "025a09b3f957",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/28/duytangraduatesthumb1250x750-1-5707-1722-1798468976.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=VYF_LZ5yn-UDGujYN0Rm3A",
+   "url": "https://e.vnexpress.net/news/news/education/vietnamese-private-university-earns-same-singapore-work-visa-points-as-harvard-5161230.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnamese private university earns same Singapore work visa points as Harvard",
+   "date": "2026-12-29",
+   "desc": "Vietnamese private university earns same Singapore work visa points as Harvard"
+  },
+  {
+   "id": "ff54062c861e",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/29/0a8dd033d27-a593-cb740d-179853-7815-2150-1798534373.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=3KLPgcTuvK2QQm-Bx-zDqA",
+   "url": "https://e.vnexpress.net/news/news/japanese-actress-invited-to-hallway-hot-pot-party-after-checking-on-noise-in-vietnam-apartment-tower-5161486.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Japanese actress invited to hallway hot pot party after checking on noise in Vietnam apartment tower",
+   "date": "2026-12-29",
+   "desc": "Japanese actress invited to hallway hot pot party after checking on noise in Vietnam apartment tower"
+  },
+  {
+   "id": "613436f1e68e",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/29/bc1d798f-f891df4-a47bd971-1798-7115-7434-1798512357.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=o6E5nxECYkBPEj9nGz_ANQ",
+   "url": "https://e.vnexpress.net/news/news/demand-for-chinese-speaking-workers-surges-in-vietnam-accompanied-by-higher-salaries-5161326.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Demand for Chinese-speaking workers surges in Vietnam, accompanied by higher salaries",
+   "date": "2026-12-29",
+   "desc": "Demand for Chinese-speaking workers surges in Vietnam, accompanied by higher salaries"
+  },
+  {
+   "id": "e9b59f66a342",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/29/233a7168-1798519211-5996-1798519309.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=NWgnjINO4thlkG8dx2QIWA",
+   "url": "https://e.vnexpress.net/news/news/environment/hcmc-s-brief-year-end-chill-to-give-way-to-another-heatwave-5161408.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "HCMC's brief year-end chill to give way to another heatwave",
+   "date": "2026-12-29",
+   "desc": "HCMC's brief year-end chill to give way to another heatwave"
   },
   {
    "id": "21799c0dbae4",
@@ -2880,126 +3000,6 @@
    "titulo": "More than 54,000 Malaysians have given up their citizenship to become Singaporeans since 2022",
    "date": "2026-12-17",
    "desc": "More than 54,000 Malaysians have given up their citizenship to become Singaporeans since 2022"
-  },
-  {
-   "id": "bf4573029ae9",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579820.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/honda-aviation-crash/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Three crew members confirmed dead in plane crash off Ehime",
-   "date": "2026-12-17",
-   "desc": "Three crew members confirmed dead in plane crash off Ehime"
-  },
-  {
-   "id": "91e11a33f4d7",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579819.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/17/world/society/italy-social-ban-u13/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Italy bans social media for under-13s",
-   "date": "2026-12-17",
-   "desc": "Italy bans social media for under-13s"
-  },
-  {
-   "id": "fc2f8d08f74d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579818.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/17/world/saudi-nuclear-deal-trump/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm",
-   "date": "2026-12-17",
-   "desc": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm"
-  },
-  {
-   "id": "bc31bc8bb1a3",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579817.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/tokyo-tax-revenue/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan to expand redistribution of Tokyo’s tax revenue",
-   "date": "2026-12-17",
-   "desc": "Japan to expand redistribution of Tokyo’s tax revenue"
-  },
-  {
-   "id": "3e99cb4b4da5",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579815.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/south-korea-coal-phase-out/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "South Korea plans to phase out all 60 coal-powered stations by 2040",
-   "date": "2026-12-17",
-   "desc": "South Korea plans to phase out all 60 coal-powered stations by 2040"
-  },
-  {
-   "id": "ec1117f552e4",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579814.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/xi-charms-trump/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Xi charmed Trump but now faces bigger showdown with U.S. Congress",
-   "date": "2026-12-17",
-   "desc": "Xi charmed Trump but now faces bigger showdown with U.S. Congress"
-  },
-  {
-   "id": "ac60489cc691",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579806.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/tokyo-high-rise-three-dead/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Three men die after construction gondola falls at high-rise condo in Tokyo",
-   "date": "2026-12-17",
-   "desc": "Three men die after construction gondola falls at high-rise condo in Tokyo"
-  },
-  {
-   "id": "b8339a0d09cb",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579807.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/2024-haneda-crash-report/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "JAL pilots had difficulty spotting JCG plane: ‘24 crash draft report",
-   "date": "2026-12-17",
-   "desc": "JAL pilots had difficulty spotting JCG plane: ‘24 crash draft report"
-  },
-  {
-   "id": "706dafe72798",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/kotakinabalulandfillthumb1500x-3095-7477-1797504391.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=7Ke_WvqVZMNjskvNa5LtYQ",
-   "url": "https://e.vnexpress.net/news/news/environment/malaysian-state-capital-wakes-up-under-thick-smoke-as-landfill-burns-for-20-hours-5157339.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Malaysian state capital wakes up under thick smoke as landfill burns for 20 hours",
-   "date": "2026-12-17",
-   "desc": "Malaysian state capital wakes up under thick smoke as landfill burns for 20 hours"
-  },
-  {
-   "id": "482477841f83",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/shuangjiangkoudamthumb1500x900-2485-3369-1797499392.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=AM0cA11VWW7SwjyWyVippw",
-   "url": "https://e.vnexpress.net/news/news/environment/world-s-soon-to-be-tallest-dam-hits-full-power-before-finished-5157306.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "World's soon-to-be tallest dam hits full power before finished",
-   "date": "2026-12-17",
-   "desc": "World's soon-to-be tallest dam hits full power before finished"
-  },
-  {
-   "id": "5db9d2b32f2a",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/julius-jansson-etqxfuasg-unspl-3034-1269-1797495199.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=hkRFeidm6VJi-B28Rrg43g",
-   "url": "https://e.vnexpress.net/news/education/world-s-happiest-country-to-make-foreign-students-prove-language-skills-for-residence-permits-5157218.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Finland to make foreign students prove language skills for residence permits",
-   "date": "2026-12-17",
-   "desc": "Finland to make foreign students prove language skills for residence permits"
-  },
-  {
-   "id": "9d10472c243b",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/af95c74fd5717ee27e70f7bdc41591-8250-6917-1797492262.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=vz6P4Ht6hGRBuv7eqsqG5g",
-   "url": "https://e.vnexpress.net/news/news/bhutan-king-and-queen-among-royal-guests-paying-tribute-at-thai-queen-mother-funeral-5157213.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Bhutan King and Queen among royal guests paying tribute at Thai Queen Mother funeral",
-   "date": "2026-12-17",
-   "desc": "Bhutan King and Queen among royal guests paying tribute at Thai Queen Mother funeral"
   }
  ]
 }
