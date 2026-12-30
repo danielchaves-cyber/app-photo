@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T15:55:23.153Z",
+ "atualizado": "2026-12-30T21:56:04.362Z",
  "fotos": [
   {
    "id": "d18bc3118314",
@@ -200,6 +200,16 @@
    "titulo": "South Korea to send no children abroad for first time in 70 years",
    "date": "2026-12-30",
    "desc": "South Korea to send no children abroad for first time in 70 years"
+  },
+  {
+   "id": "0e27e3a1435a",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/30/images-1798620752-5244-1798622039.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=hkNvfoCM7-wdGLCMDxhvSA",
+   "url": "https://e.vnexpress.net/news/news/10-developments-that-shaped-vietnam-in-2026-5161839.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "10 developments that shaped Vietnam in 2026",
+   "date": "2026-12-30",
+   "desc": "10 developments that shaped Vietnam in 2026"
   },
   {
    "id": "78b6ffb4f0c8",
@@ -2990,16 +3000,6 @@
    "titulo": "Rules for disposing of lithium-ion batteries to be tightened",
    "date": "2026-12-18",
    "desc": "Rules for disposing of lithium-ion batteries to be tightened"
-  },
-  {
-   "id": "2bb1a8b714c5",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/580006.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/18/more-sports/texas-tech-castellanos-cleared/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Texas Tech QB Thomas Castellanos cleared to play in College Football Playoff",
-   "date": "2026-12-18",
-   "desc": "Texas Tech QB Thomas Castellanos cleared to play in College Football Playoff"
   }
  ]
 }
