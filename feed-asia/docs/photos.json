@@ -1,6 +1,106 @@
 {
- "atualizado": "2026-12-29T22:05:44.218Z",
+ "atualizado": "2026-12-30T05:45:16.908Z",
  "fotos": [
+  {
+   "id": "d18bc3118314",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/581781.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/north-korea-kim-speech-japan/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "North Korea’s Kim calls Japan ‘most serious’ regional threat, offers Trump olive branch",
+   "date": "2026-12-30",
+   "desc": "North Korea’s Kim calls Japan ‘most serious’ regional threat, offers Trump olive branch"
+  },
+  {
+   "id": "a7a9dd154b05",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/581780.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/society/solo-travel-popularity-japan/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Social media and AI give solo travel a boost in Japan",
+   "date": "2026-12-30",
+   "desc": "Social media and AI give solo travel a boost in Japan"
+  },
+  {
+   "id": "37fc5acc2f02",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/581755.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/secret-report-air-force-iran-war/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Secret report found U.S. Air Force was unprepared for Iran war",
+   "date": "2026-12-30",
+   "desc": "Secret report found U.S. Air Force was unprepared for Iran war"
+  },
+  {
+   "id": "fceab929790e",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/581758.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/cubans-change-fear-us-strikes/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Cubans crave change but fear upheaval after U.S. strikes",
+   "date": "2026-12-30",
+   "desc": "Cubans crave change but fear upheaval after U.S. strikes"
+  },
+  {
+   "id": "b1e5746f1adb",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/581739.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/snow-forecast-japan-sea-new-year/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Heavy snow expected along Sea of Japan around New Year’s Day",
+   "date": "2026-12-30",
+   "desc": "Heavy snow expected along Sea of Japan around New Year’s Day"
+  },
+  {
+   "id": "2c6694bc54a9",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/581745.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/monroe-donroe-trump-us-doctrine/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "From Monroe to Donroe: Trump revives an old U.S. doctrine",
+   "date": "2026-12-30",
+   "desc": "From Monroe to Donroe: Trump revives an old U.S. doctrine"
+  },
+  {
+   "id": "9ff82b75e0af",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/581155.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/science-health/planimal-cell-research/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Will humans be able to photosynthesize like plants? A Japanese scientist thinks so",
+   "date": "2026-12-30",
+   "desc": "Will humans be able to photosynthesize like plants? A Japanese scientist thinks so"
+  },
+  {
+   "id": "dc4c7dde2647",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/581743.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/30/companies/nissan-shares-worst/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Nissan shares head for worst year since 2008 as woes persist",
+   "date": "2026-12-30",
+   "desc": "Nissan shares head for worst year since 2008 as woes persist"
+  },
+  {
+   "id": "04f6e3e8e6e1",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/30/vietnamcubasecuritycouncilthum-9722-8007-1798602385.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=hukliy7zZqF6IG8DZnMg7A",
+   "url": "https://e.vnexpress.net/news/news/politics/vietnam-urges-immediate-end-to-attacks-on-cuba-at-un-security-council-5161752.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnam urges immediate end to attacks on Cuba at UN Security Council",
+   "date": "2026-12-30",
+   "desc": "Vietnam urges immediate end to attacks on Cuba at UN Security Council"
+  },
+  {
+   "id": "251a70e59885",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/29/thairoyalcalendarthumb1360x816-3326-8152-1798535069.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=GQhT4iquQ0nTK9M9VksSCA",
+   "url": "https://e.vnexpress.net/news/news/thai-king-maha-vajiralongkorn-and-queen-suthida-to-gift-royal-calendar-to-public-on-new-year-s-day-5161485.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Thai King Maha Vajiralongkorn and Queen Suthida to gift royal calendar to public on New Year's Day",
+   "date": "2026-12-30",
+   "desc": "Thai King Maha Vajiralongkorn and Queen Suthida to gift royal calendar to public on New Year's Day"
+  },
   {
    "id": "78b6ffb4f0c8",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581595.jpg",
@@ -240,6 +340,26 @@
    "titulo": "Tokyo politician poses in bra for magazine to get young people to care about politics",
    "date": "2026-12-29",
    "desc": "Tokyo politician poses in bra for magazine to get young people to care about politics"
+  },
+  {
+   "id": "47da7b1fd260",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1a1-1798215674-3706-1798215728.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=nWJ9OpV5VUFrNwsniod3hg",
+   "url": "https://e.vnexpress.net/news/news/da-nang-villagers-carry-building-materials-up-mountain-to-build-school-5161387.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Da Nang villagers carry building materials up mountain to build school",
+   "date": "2026-12-29",
+   "desc": "Da Nang villagers carry building materials up mountain to build school"
+  },
+  {
+   "id": "ab73fdfeb888",
+   "img": "https://vcdn1-giadinh.vnecdn.net/2026/12/23/anh1-1798014102-8586-1798015207.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=wPU12rX6Rltfq2-hyYKrpA",
+   "url": "https://e.vnexpress.net/news/news/preschool-teacher-devotes-career-to-remote-mountain-village-5161385.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Preschool teacher devotes career to remote mountain village",
+   "date": "2026-12-29",
+   "desc": "Preschool teacher devotes career to remote mountain village"
   },
   {
    "id": "21799c0dbae4",
@@ -2880,126 +3000,6 @@
    "titulo": "Days before its scheduled opening, Vietnam's Long Thanh airport may be pushed back to October 2027",
    "date": "2026-12-18",
    "desc": "Days before its scheduled opening, Vietnam's Long Thanh airport may be pushed back to October 2027"
-  },
-  {
-   "id": "8cac07ddb066",
-   "img": "https://vcdn1-suckhoe.vnecdn.net/2026/12/18/1-1797566050-4105-1797566100.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=-Lr38F6fe4MdtghhMldNkg",
-   "url": "https://e.vnexpress.net/news/news/13-yo-girl-hospitalized-in-hanoi-after-being-punished-with-250-squats-at-school-5157677.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "13-yo girl hospitalized in Hanoi after being punished with 250 squats at school",
-   "date": "2026-12-18",
-   "desc": "13-yo girl hospitalized in Hanoi after being punished with 250 squats at school"
-  },
-  {
-   "id": "629f3be71a55",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/thitotnghiepthpt-1797498725-2423-1797498899.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=H6YNZLalcEJbDvSX2fziZw",
-   "url": "https://e.vnexpress.net/news/news/education/business-and-engineering-lead-vietnam-s-university-major-choices-mathematics-among-least-favored-5157285.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Business and engineering lead Vietnam's university major choices, mathematics among least favored",
-   "date": "2026-12-18",
-   "desc": "Business and engineering lead Vietnam's university major choices, mathematics among least favored"
-  },
-  {
-   "id": "c39911e42954",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579639.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/russia-ukraine-pow-swap-2/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Hundreds freed in second part of major Russia-Ukraine POW swap",
-   "date": "2026-12-17",
-   "desc": "Hundreds freed in second part of major Russia-Ukraine POW swap"
-  },
-  {
-   "id": "54c53a930757",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579644.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/17/soccer/fifa-peace-prize-rework/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "FIFA to revamp Peace Prize after criticism of award going to Donald Trump",
-   "date": "2026-12-17",
-   "desc": "FIFA to revamp Peace Prize after criticism of award going to Donald Trump"
-  },
-  {
-   "id": "64ae427f1c02",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579641.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/17/tech/google-1-billion-schools-ai-search/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Google to pay $1 billion and let U.S. schools limit AI in searches",
-   "date": "2026-12-17",
-   "desc": "Google to pay $1 billion and let U.S. schools limit AI in searches"
-  },
-  {
-   "id": "0ae7f435df9c",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579615.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/takaichi-rare-earth-commercial-use/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Takaichi says government aims to start commercial use of rare-earth mud in 2031",
-   "date": "2026-12-17",
-   "desc": "Takaichi says government aims to start commercial use of rare-earth mud in 2031"
-  },
-  {
-   "id": "2496e886286e",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579636.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/potential-tokyo-snowfall/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Tokyo could see first snowfall of the season this weekend",
-   "date": "2026-12-17",
-   "desc": "Tokyo could see first snowfall of the season this weekend"
-  },
-  {
-   "id": "ed413bb9d808",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579637.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/17/basketball/nba/nba-expansion-seattle-vegas/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "NBA moving toward adding expansion teams in Las Vegas and Seattle",
-   "date": "2026-12-17",
-   "desc": "NBA moving toward adding expansion teams in Las Vegas and Seattle"
-  },
-  {
-   "id": "d9ce1d79461d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579640.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/17/more-sports/bucky-irving-social-media-posts/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Buccaneers excuse Bucky Irving from practice amid questions about future",
-   "date": "2026-12-17",
-   "desc": "Buccaneers excuse Bucky Irving from practice amid questions about future"
-  },
-  {
-   "id": "4eebf25b3f3f",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/579597.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/17/companies/chubu-electric-shareholders-demand/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Shareholders urge Chubu Electric to sue former execs over nuclear plant scandal",
-   "date": "2026-12-17",
-   "desc": "Shareholders urge Chubu Electric to sue former execs over nuclear plant scandal"
-  },
-  {
-   "id": "5751638d96c9",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/educationcommitteevisathumb150-7900-4070-1797409923.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=S5tfcSG_1Y1di-fDbbVetA",
-   "url": "https://e.vnexpress.net/news/news/education/students-are-being-refused-uk-visas-for-not-knowing-when-their-university-was-founded-mps-say-5156842.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Students are being refused UK visas for not knowing when their university was founded, MPs say",
-   "date": "2026-12-17",
-   "desc": "Students are being refused UK visas for not knowing when their university was founded, MPs say"
-  },
-  {
-   "id": "198937caba1e",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/932611364173166232232990429013-9746-3994-1797474910.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=5PRHUcf48D6EVFku90eAtw",
-   "url": "https://e.vnexpress.net/news/news/thai-king-and-queen-attend-royal-cremation-ceremony-for-queen-mother-sirikit-in-tiger-guards-uniforms-5157047.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Thai King and Queen attend royal cremation ceremony for Queen Mother Sirikit in Tiger Guards uniforms",
-   "date": "2026-12-17",
-   "desc": "Thai King and Queen attend royal cremation ceremony for Queen Mother Sirikit in Tiger Guards uniforms"
   }
  ]
 }
