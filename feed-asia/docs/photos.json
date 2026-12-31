@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T05:46:46.897Z",
+ "atualizado": "2026-12-31T16:09:56.585Z",
  "fotos": [
   {
    "id": "3996416e3443",
@@ -130,6 +130,176 @@
    "titulo": "Hope Foundation supports treatment for over 1,000 disadvantaged patients in 2026",
    "date": "2026-12-31",
    "desc": "Hope Foundation supports treatment for over 1,000 disadvantaged patients in 2026"
+  },
+  {
+   "id": "6959b552b6ef",
+   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/a7c53279-1b17-4d60-8d60-aa3220410a02_f30caab5.jpg?itok=uNAAURuI&v=1798710868",
+   "url": "https://www.scmp.com/economy/policy/article/3379959/china-nears-new-law-tapping-state-firms-tech-self-reliance-push-amid-us-rivalry",
+   "flag": "🇨🇳",
+   "src": "Sherry Wang · SCMP (Xinhua)",
+   "titulo": "China nears new law tapping state firms for tech self-reliance push amid US rivalry",
+   "date": "2026-12-31",
+   "desc": "China nears new law tapping state firms for tech self-reliance push amid US rivalry"
+  },
+  {
+   "id": "6f1f2a771b25",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/582007.jpg",
+   "url": "https://www.japantimes.co.jp/life/2027/01/01/lifestyle/japan-public-holidays-2027/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "When are Japan’s public holidays, long weekends and festivals in 2027?",
+   "date": "2026-12-31",
+   "desc": "When are Japan’s public holidays, long weekends and festivals in 2027?"
+  },
+  {
+   "id": "36f22173443a",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/581989.JPG",
+   "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Trump hits refined copper imports with 15% import tariff",
+   "date": "2026-12-31",
+   "desc": "Trump hits refined copper imports with 15% import tariff"
+  },
+  {
+   "id": "cd9ba2aa9f8d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/580995.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/31/companies/yearender-toho-stock/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Toho tops tech stocks with a little help from anime hits and Godzilla",
+   "date": "2026-12-31",
+   "desc": "Toho tops tech stocks with a little help from anime hits and Godzilla"
+  },
+  {
+   "id": "7342fbd44675",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/581980.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/31/japan/society/japan-local-govts-outsider-registration/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Municipalities prepare ahead of system to draw external participants to local events",
+   "date": "2026-12-31",
+   "desc": "Municipalities prepare ahead of system to draw external participants to local events"
+  },
+  {
+   "id": "49be21a8f2d4",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/581988.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/31/japan/japan-new-year-major-winter-storm/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Major winter storm to hit parts of Japan over New Year holidays",
+   "date": "2026-12-31",
+   "desc": "Major winter storm to hit parts of Japan over New Year holidays"
+  },
+  {
+   "id": "43d978eb1d78",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/581978.JPG",
+   "url": "https://www.japantimes.co.jp/business/2026/12/31/markets/asia-financial-firms-cyber-threats/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Asian financial firms sacrifice speed and efficiency as cyber threats mount",
+   "date": "2026-12-31",
+   "desc": "Asian financial firms sacrifice speed and efficiency as cyber threats mount"
+  },
+  {
+   "id": "2deff5143908",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/581986.JPG",
+   "url": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
+   "date": "2026-12-31",
+   "desc": "Around 60 feared killed in avalanche in Indian Kashmir, official says"
+  },
+  {
+   "id": "b29840d9df23",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/581977.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/31/world/us-intelligence-no-cuba-missiles/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "U.S. intelligence has not found Cuba is developing missiles cited by Trump, sources say",
+   "date": "2026-12-31",
+   "desc": "U.S. intelligence has not found Cuba is developing missiles cited by Trump, sources say"
+  },
+  {
+   "id": "289d6d0a7ef1",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/31/ny-jpeg-1798727800.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=qrwkW_6ayiU0vRpSXK7zIQ",
+   "url": "https://e.vnexpress.net/photo/news/the-world-rings-in-2027-5162459.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "The world rings in 2027",
+   "date": "2026-12-31",
+   "desc": "The world rings in 2027"
+  },
+  {
+   "id": "e86ed8f202ad",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/31/kashmiravalanchethumb1500x900-8343-8596-1798722830.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=7akdClgN-zWKgQDkKg466Q",
+   "url": "https://e.vnexpress.net/news/news/environment/at-least-65-dead-as-avalanche-buries-village-in-indian-kashmir-5162455.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "At least 65 dead as avalanche buries village in Indian Kashmir",
+   "date": "2026-12-31",
+   "desc": "At least 65 dead as avalanche buries village in Indian Kashmir"
+  },
+  {
+   "id": "c8c8be8bafa5",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/31/1-1798733006-8568-1798733011.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=6HndpMuUw2yCVSw1SRTpFw",
+   "url": "https://e.vnexpress.net/evolution/news/vietnam-gears-up-for-2027-new-year-celebrations-5162367.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnam gears up for 2027 New Year celebrations",
+   "date": "2026-12-31",
+   "desc": "Vietnam gears up for 2027 New Year celebrations"
+  },
+  {
+   "id": "4e2441faca31",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/wm1-2aobornlmocmfyzgxgnqugdpepiywkmivxkt6f1c-1798712264.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=kziJ91q-USpsE6YkXN1tyw",
+   "url": "https://e.vnexpress.net/photo/traffic/hanoi-ho-chi-minh-city-gateways-jammed-on-last-working-day-of-2026-5162424.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Hanoi, Ho Chi Minh City gateways jammed on last working day of 2026",
+   "date": "2026-12-31",
+   "desc": "Hanoi, Ho Chi Minh City gateways jammed on last working day of 2026"
+  },
+  {
+   "id": "1b8be832ec54",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/31/koreastudentvisabucheonthumb15-7152-5733-1798702725.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=9ZnlbNfnmxy_7M2LwwaiXQ",
+   "url": "https://e.vnexpress.net/news/news/education/south-korea-plans-work-visa-route-for-foreign-stem-graduates-as-70-of-foreign-graduates-leave-5162320.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "South Korea plans work visa route for foreign STEM graduates as 70% of foreign graduates leave",
+   "date": "2026-12-31",
+   "desc": "South Korea plans work visa route for foreign STEM graduates as 70% of foreign graduates leave"
+  },
+  {
+   "id": "26e83213128a",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/31/11-trung-ta-m-ho-i-nghi-apec-1-3132-2701-1798714045.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=jLU5paHBkgfjQ-r4qOiLSw",
+   "url": "https://e.vnexpress.net/news/news/phu-quoc-needs-11-000-more-workers-for-apec-2027-projects-5161470.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Phu Quoc needs 11,000 more workers for APEC 2027 projects",
+   "date": "2026-12-31",
+   "desc": "Phu Quoc needs 11,000 more workers for APEC 2027 projects"
+  },
+  {
+   "id": "9cca60f74b7e",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/30/koreaforeigngraduatesthumb1200-3561-5469-1798620268.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=tKMpaFH-jXjSwZk_vjSr6g",
+   "url": "https://e.vnexpress.net/news/news/education/fewer-than-1-in-5-international-graduates-land-a-job-in-south-korea-even-as-student-numbers-hit-record-high-5161906.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Fewer than 1 in 5 international graduates land a job in South Korea even as student numbers hit record high",
+   "date": "2026-12-31",
+   "desc": "Fewer than 1 in 5 international graduates land a job in South Korea even as student numbers hit record high"
+  },
+  {
+   "id": "0d2a4160a68e",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/31/1-jpeg-1798704482.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=imu3eHgmt0RdZ4HqNHgGSw",
+   "url": "https://e.vnexpress.net/photo/traffic/from-long-thanh-airport-to-hanoi-ring-roads-major-vietnam-infrastructure-projects-miss-2026-deadlines-5162298.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "From Long Thanh airport to Hanoi ring roads: Major Vietnam infrastructure projects miss 2026 deadlines",
+   "date": "2026-12-31",
+   "desc": "From Long Thanh airport to Hanoi ring roads: Major Vietnam infrastructure projects miss 2026 deadlines"
   },
   {
    "id": "d18bc3118314",
@@ -2830,176 +3000,6 @@
    "titulo": "Trump’s grip on Republicans weakened by Epstein veto",
    "date": "2026-12-19",
    "desc": "Trump’s grip on Republicans weakened by Epstein veto"
-  },
-  {
-   "id": "c36a0bb26b7a",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580045.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/19/tech/trump-labels-taiwan-chips-china/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Trump labels Taiwan-made chips as ‘made in China’",
-   "date": "2026-12-19",
-   "desc": "Trump labels Taiwan-made chips as ‘made in China’"
-  },
-  {
-   "id": "2aab555be119",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580044.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/19/tech/nvidia-madison-huang/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Nvidia’s Madison Huang turns on charm to rebuild father’s status",
-   "date": "2026-12-19",
-   "desc": "Nvidia’s Madison Huang turns on charm to rebuild father’s status"
-  },
-  {
-   "id": "3f4ef2ed6a84",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580043.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/19/world/crime-legal/luigi-mangione-sentenced-35-years/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-   "date": "2026-12-19",
-   "desc": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO"
-  },
-  {
-   "id": "62bfd83421d8",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580041.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/politics/upper-house-debates-seat-cut-bill/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "LDP drops plan to start Upper House debates on seat cut bill Monday",
-   "date": "2026-12-19",
-   "desc": "LDP drops plan to start Upper House debates on seat cut bill Monday"
-  },
-  {
-   "id": "59777dc596a9",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/18/philippineseaturtledeathsthumb-8705-8451-1797598939.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=XuAP6kDiO4MciTKu2dg97w",
-   "url": "https://e.vnexpress.net/news/news/environment/dead-sea-turtles-keep-washing-ashore-in-philippines-in-record-die-off-5157759.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Dead sea turtles keep washing ashore in Philippines in record die-off",
-   "date": "2026-12-19",
-   "desc": "Dead sea turtles keep washing ashore in Philippines in record die-off"
-  },
-  {
-   "id": "09184a6380ec",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/18/singaporedrugcouriersthumb1379-4791-5071-1797595619.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=zlkQtQDnS_lAE0fGsrhK8A",
-   "url": "https://e.vnexpress.net/news/news/crime/free-flights-and-hotel-stays-lure-16-singaporeans-into-carrying-470-kg-of-cannabis-for-drug-syndicate-5157755.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Free flights and hotel stays lure 16 Singaporeans into carrying 470 kg of cannabis for drug syndicate",
-   "date": "2026-12-19",
-   "desc": "Free flights and hotel stays lure 16 Singaporeans into carrying 470 kg of cannabis for drug syndicate"
-  },
-  {
-   "id": "95165a6a151a",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/pexels-olia-danilevich-1797388-2515-6436-1797388348.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=K2RsafJa-twPvLutDhaTfw",
-   "url": "https://e.vnexpress.net/news/news/education/66-of-international-students-stay-to-work-in-canada-compared-to-44-in-us-report-5156467.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "66% of international students stay to work in Canada, compared to 44% in US: report",
-   "date": "2026-12-19",
-   "desc": "66% of international students stay to work in Canada, compared to 44% in US: report"
-  },
-  {
-   "id": "c95d3f4b95dc",
-   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/d250f1b9-70be-4803-81ff-b25ca0a2a488_eb6b9be4.jpg?itok=U-YKyCsO&v=1797676192",
-   "url": "https://www.scmp.com/news/china/military/article/3378715/china-issues-first-rules-joint-military-training-foreign-forces",
-   "flag": "🇨🇳",
-   "src": "Liu Zhen · SCMP (Xinhua)",
-   "titulo": "China issues first rules for joint military training with foreign forces",
-   "date": "2026-12-19",
-   "desc": "China issues first rules for joint military training with foreign forces"
-  },
-  {
-   "id": "452a4e193885",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580052.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/19/soccer/whitecaps-win-mls-cup/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Whitecaps capture first MLS Cup title amid uncertainty about team’s future",
-   "date": "2026-12-19",
-   "desc": "Whitecaps capture first MLS Cup title amid uncertainty about team’s future"
-  },
-  {
-   "id": "1216df1ac91a",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580051.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/19/more-sports/byu-beats-indiana-cfp/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "BYU knocks off defending champion Indiana to open College Football Playoff",
-   "date": "2026-12-19",
-   "desc": "BYU knocks off defending champion Indiana to open College Football Playoff"
-  },
-  {
-   "id": "6b599e44fdce",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580049.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Trump says to meet North Korea’s Kim ‘sometime next year’",
-   "date": "2026-12-19",
-   "desc": "Trump says to meet North Korea’s Kim ‘sometime next year’"
-  },
-  {
-   "id": "da8f706f1f1a",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/1-1797574625.png?w=900&h=0&q=100&dpr=1&fit=crop&s=kc-liTaUjC0lyHHyE5FiTQ",
-   "url": "https://e.vnexpress.net/photo/traffic/winding-overpasses-glowing-towers-and-elevated-toll-road-planned-for-ho-chi-minh-citys-southern-gateway-5157949.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Winding overpasses, glowing towers and elevated toll road planned for Ho Chi Minh City's southern gateway",
-   "date": "2026-12-19",
-   "desc": "Winding overpasses, glowing towers and elevated toll road planned for Ho Chi Minh City's southern gateway"
-  },
-  {
-   "id": "19701a7f643e",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/19/screenshot-1797660173-8254-1797660390.png?w=900&h=0&q=100&dpr=1&fit=crop&s=bBTdx98nZpsCGRag0rLVvA",
-   "url": "https://e.vnexpress.net/news/news/education/student-who-once-dropped-to-class-s-bottom-group-aces-south-korea-s-university-entrance-exam-5157919.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Student who once dropped to class's bottom group aces South Korea's university entrance exam",
-   "date": "2026-12-19",
-   "desc": "Student who once dropped to class's bottom group aces South Korea's university entrance exam"
-  },
-  {
-   "id": "f8f40c80226f",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/18/harvardmath55thumb1500x900-179-1213-2888-1797595542.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Jdaz7GUIJ7CwaF9czDBF0g",
-   "url": "https://e.vnexpress.net/news/news/education/students-flock-to-world-s-hardest-math-class-even-as-ai-shakes-up-mathematics-5157756.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Students flock to 'world's hardest math class' even as AI shakes up mathematics",
-   "date": "2026-12-19",
-   "desc": "Students flock to 'world's hardest math class' even as AI shakes up mathematics"
-  },
-  {
-   "id": "d72cda61ef24",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/19/loiex2721-frame-atm0s-17976544-2015-3888-1797654537.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=yN-ov139Yu8KET3yEpXznQ",
-   "url": "https://e.vnexpress.net/news/news/education/four-teams-advance-to-new-generation-students-finale-after-refining-tech-projects-5157892.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Four teams advance to New Generation Students finale after refining tech projects",
-   "date": "2026-12-19",
-   "desc": "Four teams advance to New Generation Students finale after refining tech projects"
-  },
-  {
-   "id": "30af1ae2b215",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/18/koreastudentsparttimethumb1500-1447-6017-1797579418.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=gNxdvP-nEYrrH2ir36iWQw",
-   "url": "https://e.vnexpress.net/news/news/education/south-korea-may-bar-foreign-students-with-weak-korean-from-part-time-jobs-5157638.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "South Korea may bar foreign students with weak Korean from part-time jobs",
-   "date": "2026-12-19",
-   "desc": "South Korea may bar foreign students with weak Korean from part-time jobs"
-  },
-  {
-   "id": "e85a3cb7388b",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/koreaintlstudenttuitionthumb13-2987-6770-1797329671.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=TWxzQ_TQIADBmClRAMVeYw",
-   "url": "https://e.vnexpress.net/news/news/education/foreign-students-at-seoul-s-top-universities-protest-tuition-hikes-double-those-for-koreans-5156499.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Foreign students at Seoul's top universities protest tuition hikes double those for Koreans",
-   "date": "2026-12-19",
-   "desc": "Foreign students at Seoul's top universities protest tuition hikes double those for Koreans"
   }
  ]
 }
