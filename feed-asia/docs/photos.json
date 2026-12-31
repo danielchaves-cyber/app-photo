@@ -1,6 +1,136 @@
 {
- "atualizado": "2026-12-30T21:56:04.362Z",
+ "atualizado": "2026-12-31T05:46:46.897Z",
  "fotos": [
+  {
+   "id": "3996416e3443",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/580996.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/31/markets/yearedner-boj-monetary/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Bank of Japan might be forced to tighten in 2027 more than forecast",
+   "date": "2026-12-31",
+   "desc": "Bank of Japan might be forced to tighten in 2027 more than forecast"
+  },
+  {
+   "id": "a93aef401080",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/581928.jpg",
+   "url": "https://www.japantimes.co.jp/business/2026/12/31/japanese-trains-india-bullet-train/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japanese trains face hurdle in India’s bullet train project",
+   "date": "2026-12-31",
+   "desc": "Japanese trains face hurdle in India’s bullet train project"
+  },
+  {
+   "id": "b96226a11247",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/581933.JPG",
+   "url": "https://www.japantimes.co.jp/business/2026/12/31/markets/takaichi-stock-gain-economy/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Takaichi touts stock gain benefits for wider economy",
+   "date": "2026-12-31",
+   "desc": "Takaichi touts stock gain benefits for wider economy"
+  },
+  {
+   "id": "dc6625c316b6",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/581932.jpg",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/31/more-sports/alpine-world-cup-skiing/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Alpine skiing World Cup leaders took unconventional paths to top of standings",
+   "date": "2026-12-31",
+   "desc": "Alpine skiing World Cup leaders took unconventional paths to top of standings"
+  },
+  {
+   "id": "7cd2796ddd4c",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/581913.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/31/japan/politics/immigration-wrap-foreign-residents-2026/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "For foreign residents, 2026 was marked by Japan’s sweeping immigration changes",
+   "date": "2026-12-31",
+   "desc": "For foreign residents, 2026 was marked by Japan’s sweeping immigration changes"
+  },
+  {
+   "id": "f4b6b7e50ea8",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/581918.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/31/world/society/syria-women-assad-prisons/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Syrian women survivors of Assad-era prisons fight against stigma",
+   "date": "2026-12-31",
+   "desc": "Syrian women survivors of Assad-era prisons fight against stigma"
+  },
+  {
+   "id": "51950a238301",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/580924.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/31/japan/politics/china-japan-relations-defense-takaichi/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Takaichi’s military buildup casts shadow over thaw with China",
+   "date": "2026-12-31",
+   "desc": "Takaichi’s military buildup casts shadow over thaw with China"
+  },
+  {
+   "id": "a6966ce012c5",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/581902.jpg",
+   "url": "https://www.japantimes.co.jp/news/2026/12/31/world/world-year-war-ai-climate/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "World bids farewell to year of war, AI fears and climate devastation",
+   "date": "2026-12-31",
+   "desc": "World bids farewell to year of war, AI fears and climate devastation"
+  },
+  {
+   "id": "c69609348319",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/31/jem5g6ck35ml3frvkqd65d7sai-179-7751-3724-1798689952.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=_uTg7bc02gQkjPKT5LjGSg",
+   "url": "https://e.vnexpress.net/news/news/thailand-extends-work-permits-for-more-than-2-37-million-migrant-workers-5162203.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Thailand extends work permits for more than 2.37 million migrant workers",
+   "date": "2026-12-31",
+   "desc": "Thailand extends work permits for more than 2.37 million migrant workers"
+  },
+  {
+   "id": "6c3a49185cf9",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/31/nguyen-van-quyen-jpeg-17986865-1941-1216-1798687162.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=g3zsnXeJM-C9fg9AVQj-sg",
+   "url": "https://e.vnexpress.net/news/news/crime/hcmc-busts-fake-beef-operation-selling-54-tons-of-pork-saturated-with-chemicals-5162170.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "HCMC busts fake beef operation selling 54 tons of pork saturated with chemicals",
+   "date": "2026-12-31",
+   "desc": "HCMC busts fake beef operation selling 54 tons of pork saturated with chemicals"
+  },
+  {
+   "id": "ea299c8cec0f",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/wm1-dji-d-1798424223.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=BYjmWW7Uaqt7wSzuchZM4w",
+   "url": "https://e.vnexpress.net/photo/traffic/vietnams-3-9b-metro-to-the-sea-takes-shape-inside-a-mangrove-forest-5161895.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnam's $3.9B metro to the sea takes shape inside a mangrove forest",
+   "date": "2026-12-31",
+   "desc": "Vietnam's $3.9B metro to the sea takes shape inside a mangrove forest"
+  },
+  {
+   "id": "565bd0669771",
+   "img": "https://vcdn1-giadinh.vnecdn.net/2026/12/28/a-nh-ma-n-hi-nh-lu-c-179843963-8276-1319-1798439859.png?w=900&h=0&q=100&dpr=1&fit=crop&s=e4OwQL5lzf3VU6xfJHpi5w",
+   "url": "https://e.vnexpress.net/news/news/hope-foundation-improves-school-facilities-for-over-100-000-students-in-remote-vietnam-5162167.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Hope Foundation improves school facilities for over 100,000 students in remote Vietnam",
+   "date": "2026-12-31",
+   "desc": "Hope Foundation improves school facilities for over 100,000 students in remote Vietnam"
+  },
+  {
+   "id": "94d73225f9ff",
+   "img": "https://vcdn1-giadinh.vnecdn.net/2026/12/28/a-nh-ma-n-hi-nh-lu-c-179844005-7191-4084-1798440198.png?w=900&h=0&q=100&dpr=1&fit=crop&s=bBCPEcM-wzOqgm0S0rEm5g",
+   "url": "https://e.vnexpress.net/news/news/hope-foundation-supports-treatment-for-over-1-000-disadvantaged-patients-in-2026-5162168.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Hope Foundation supports treatment for over 1,000 disadvantaged patients in 2026",
+   "date": "2026-12-31",
+   "desc": "Hope Foundation supports treatment for over 1,000 disadvantaged patients in 2026"
+  },
   {
    "id": "d18bc3118314",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/581781.jpg",
@@ -210,6 +340,26 @@
    "titulo": "10 developments that shaped Vietnam in 2026",
    "date": "2026-12-30",
    "desc": "10 developments that shaped Vietnam in 2026"
+  },
+  {
+   "id": "e337e1668164",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/30/japanjestapertripthumb1500x900-4012-1711-1798621376.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=NF3esftE27ur1FcLO6-oyQ",
+   "url": "https://e.vnexpress.net/news/news/visa-free-visitors-to-japan-will-have-to-apply-online-before-each-trip-5161915.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Visa-free visitors to Japan will have to apply online before each trip",
+   "date": "2026-12-30",
+   "desc": "Visa-free visitors to Japan will have to apply online before each trip"
+  },
+  {
+   "id": "c14424e1995b",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/30/eibnersaliba3t9ddy0wqdiunsplas-7993-7573-1798601490.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=uf1_TgcdxU0KPdPMFYhVuQ",
+   "url": "https://e.vnexpress.net/news/news/brainteaser/which-country-s-king-is-the-philippines-named-after-5161525.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Which country's king is the Philippines named after?",
+   "date": "2026-12-30",
+   "desc": "Which country's king is the Philippines named after?"
   },
   {
    "id": "78b6ffb4f0c8",
@@ -2850,156 +3000,6 @@
    "titulo": "Foreign students at Seoul's top universities protest tuition hikes double those for Koreans",
    "date": "2026-12-19",
    "desc": "Foreign students at Seoul's top universities protest tuition hikes double those for Koreans"
-  },
-  {
-   "id": "e4a5e097aab0",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/19/wm12aoborkxdiqjx45n3yeeaohvmzb-2375-6631-1797658013.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=H7Z-meD5rwpRYp5XwYZVJg",
-   "url": "https://e.vnexpress.net/news/news/midnight-fire-destroys-houses-kills-5-family-members-in-vietnam-s-can-tho-5157817.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Midnight fire destroys houses, kills 5 family members in Vietnam's Can Tho",
-   "date": "2026-12-19",
-   "desc": "Midnight fire destroys houses, kills 5 family members in Vietnam's Can Tho"
-  },
-  {
-   "id": "f30fd192021f",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/19/koreantouristlauonghoangthumb1-6267-8311-1797690000.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=SNE8HoKN0SmjK65tDDSgvw",
-   "url": "https://e.vnexpress.net/news/news/south-korean-tourist-slips-off-cliff-edge-trail-while-taking-photos-in-vietnam-5158027.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "South Korean tourist slips off cliff-edge trail while taking photos in Vietnam",
-   "date": "2026-12-19",
-   "desc": "South Korean tourist slips off cliff-edge trail while taking photos in Vietnam"
-  },
-  {
-   "id": "6d7436a56011",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579915.jpg",
-   "url": "https://www.japantimes.co.jp/environment/2026/12/18/wildlife/ibis-odyssey/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Under their wing: the human ‘mothers’ who led an ibis odyssey",
-   "date": "2026-12-18",
-   "desc": "Under their wing: the human ‘mothers’ who led an ibis odyssey"
-  },
-  {
-   "id": "b4aa12d5810b",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579890.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/18/companies/kidults-japan-toy-market/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "‘Kidults’ make their mark on toy market",
-   "date": "2026-12-18",
-   "desc": "‘Kidults’ make their mark on toy market"
-  },
-  {
-   "id": "169ea0da5b9c",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579909.JPG",
-   "url": "https://www.japantimes.co.jp/business/2026/12/18/companies/china-companies-us-data-centers/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Chinese companies hunt for access to AI chips in cat-and-mouse game with U.S.",
-   "date": "2026-12-18",
-   "desc": "Chinese companies hunt for access to AI chips in cat-and-mouse game with U.S."
-  },
-  {
-   "id": "a50dce715b26",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579919.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Bank of Japan takes rates to a 31-year high",
-   "date": "2026-12-18",
-   "desc": "Bank of Japan takes rates to a 31-year high"
-  },
-  {
-   "id": "f852a8da7872",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579897.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/18/world/society/egypt-stray-dogs/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Stray dogs a growing menace in Egypt as human and canine populations rise",
-   "date": "2026-12-18",
-   "desc": "Stray dogs a growing menace in Egypt as human and canine populations rise"
-  },
-  {
-   "id": "cca63f0c6082",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579910.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/18/world/crime-legal/bondi-attacks-inquiry/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
-   "date": "2026-12-18",
-   "desc": "Jewish Australians still at risk after Bondi attacks, inquiry finds"
-  },
-  {
-   "id": "26c25f5b8f4d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579892.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Iran hits at least eight oil tankers in a day, sources say",
-   "date": "2026-12-18",
-   "desc": "Iran hits at least eight oil tankers in a day, sources say"
-  },
-  {
-   "id": "676e9b6a1dd7",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579873.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/crime-legal/student-lawsuit-police-nagasaki/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "High school student sues Nagasaki Prefecture over police questioning",
-   "date": "2026-12-18",
-   "desc": "High school student sues Nagasaki Prefecture over police questioning"
-  },
-  {
-   "id": "c955219683d0",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/18/img-jpg-1797560662-2891-1797560677.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Trtyd63vWZFQIBSHkzNmlg",
-   "url": "https://e.vnexpress.net/news/news/hanoi-plans-to-reduce-population-in-core-area-by-36-in-20-years-5157490.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Hanoi plans to reduce population in core area by 36% in 20 years",
-   "date": "2026-12-18",
-   "desc": "Hanoi plans to reduce population in core area by 36% in 20 years"
-  },
-  {
-   "id": "eccdbfecf8ee",
-   "img": "https://vcdn1-giadinh.vnecdn.net/2026/12/06/1-1796558089-4148-1796569080.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=hb7MMwKh-d1IS9YViC3fPw",
-   "url": "https://e.vnexpress.net/news/news/770-students-share-eight-aging-toilets-at-cao-bang-school-5156702.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "770 students share eight aging toilets at Cao Bang school",
-   "date": "2026-12-18",
-   "desc": "770 students share eight aging toilets at Cao Bang school"
-  },
-  {
-   "id": "04bb15c41ad3",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579566.jpg",
-   "url": "https://www.japantimes.co.jp/commentary/2026/12/18/japan/japan-prostitute-politics/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "‘Prostitute politics’: When Japanese rumors return as foreign news",
-   "date": "2026-12-18",
-   "desc": "‘Prostitute politics’: When Japanese rumors return as foreign news"
-  },
-  {
-   "id": "c7ec2fadb7f3",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579849.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan approves sweeping overhaul of its security policy",
-   "date": "2026-12-18",
-   "desc": "Japan approves sweeping overhaul of its security policy"
-  },
-  {
-   "id": "a40bb520cf97",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/580003.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/lithium-ion-battery-disposal/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Rules for disposing of lithium-ion batteries to be tightened",
-   "date": "2026-12-18",
-   "desc": "Rules for disposing of lithium-ion batteries to be tightened"
   }
  ]
 }
