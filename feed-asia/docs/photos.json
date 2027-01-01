@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T01:18:16.967Z",
+ "atualizado": "2027-01-01T12:24:06.286Z",
  "fotos": [
   {
    "id": "67b1680b73f8",
@@ -30,6 +30,116 @@
    "titulo": "China’s Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
    "date": "2027-01-01",
    "desc": "China’s Xi calls for peaceful Taiwan ties as Trump remarks stir concern"
+  },
+  {
+   "id": "99f5eb141001",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/580957.jpg",
+   "url": "https://www.japantimes.co.jp/news/2027/01/01/japan/politics/spring-local-elections/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "April local elections to test resilience of Takaichi and ruling bloc",
+   "date": "2027-01-01",
+   "desc": "April local elections to test resilience of Takaichi and ruling bloc"
+  },
+  {
+   "id": "9622cf877ddc",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/582037.JPG",
+   "url": "https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+   "date": "2027-01-01",
+   "desc": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say"
+  },
+  {
+   "id": "3ed27d7aa71f",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/582036.jpg",
+   "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/ai-chips-demand-japanese-economy/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "AI and chip demand seen continuing to support Japanese economy in 2027",
+   "date": "2027-01-01",
+   "desc": "AI and chip demand seen continuing to support Japanese economy in 2027"
+  },
+  {
+   "id": "2faea98f8d0b",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/582035.jpg",
+   "url": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks",
+   "date": "2027-01-01",
+   "desc": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks"
+  },
+  {
+   "id": "4c5069410edf",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/582034.jpg",
+   "url": "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/taiwan-lai-us-trump-china/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Taiwan’s leader says relations with U.S. remain ‘strong and robust’",
+   "date": "2027-01-01",
+   "desc": "Taiwan’s leader says relations with U.S. remain ‘strong and robust’"
+  },
+  {
+   "id": "92389890b30f",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/582033.JPG",
+   "url": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/vance-presidential-bid-cuba/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Vance silent on Cuba as Trump interventions loom over 2028 bid",
+   "date": "2027-01-01",
+   "desc": "Vance silent on Cuba as Trump interventions loom over 2028 bid"
+  },
+  {
+   "id": "e203b200d018",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/582002.JPG",
+   "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-economy-2027-solid-footing-new-risks/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "The U.S. economy enters 2027 on solid footing but with new risks",
+   "date": "2027-01-01",
+   "desc": "The U.S. economy enters 2027 on solid footing but with new risks"
+  },
+  {
+   "id": "bba0122745a7",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/582031.jpg",
+   "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/japan-biz-leaders-new-year/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan biz leaders lay out visions and hopes for New Year",
+   "date": "2027-01-01",
+   "desc": "Japan biz leaders lay out visions and hopes for New Year"
+  },
+  {
+   "id": "a034cf56f456",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/233a2684-1798764309.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=hd5NLAiC6qT9atsXT-PeSA",
+   "url": "https://e.vnexpress.net/photo/traffic/new-year-crowds-flood-ho-chi-minh-city-metro-5162551.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "New Year crowds flood Ho Chi Minh City metro",
+   "date": "2027-01-01",
+   "desc": "New Year crowds flood Ho Chi Minh City metro"
+  },
+  {
+   "id": "daff63a127f6",
+   "img": "https://vcdn1-english.vnecdn.net/2027/01/01/anh1-1798785553-1879-1798785624.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=O0yNzUu_XtWvmwaxgtdxTA",
+   "url": "https://e.vnexpress.net/news/news/a-silent-new-year-s-eve-for-4-000-people-at-tay-thien-stupa-5162628.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "A silent New Year's Eve for 4,000 people at Tay Thien stupa",
+   "date": "2027-01-01",
+   "desc": "A silent New Year's Eve for 4,000 people at Tay Thien stupa"
+  },
+  {
+   "id": "03a7a6769686",
+   "img": "https://vcdn1-english.vnecdn.net/2027/01/01/tong-bi-thu-chu-tich-nuoc-1798-9670-7280-1798767588.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=F5_4oNVBPh_0RAN3Ua-S3A",
+   "url": "https://e.vnexpress.net/news/news/politics/vietnam-s-top-leader-to-lam-delivers-national-message-on-apec-2027-5162547.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Vietnam's top leader To Lam delivers national message on APEC 2027",
+   "date": "2027-01-01",
+   "desc": "Vietnam's top leader To Lam delivers national message on APEC 2027"
   },
   {
    "id": "3996416e3443",
@@ -2890,116 +3000,6 @@
    "titulo": "U.S. adds three Japanese companies to export control list",
    "date": "2026-12-20",
    "desc": "U.S. adds three Japanese companies to export control list"
-  },
-  {
-   "id": "ba3472fb56a4",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580077.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/japan-ukraine-budget-aid/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan to give Ukraine $3.5 billion in budget aid, Zelenskyy says",
-   "date": "2026-12-20",
-   "desc": "Japan to give Ukraine $3.5 billion in budget aid, Zelenskyy says"
-  },
-  {
-   "id": "1f028c920fdb",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580074.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/china-protests-japans-new-security-documents/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "China protests Japan’s new security documents",
-   "date": "2026-12-20",
-   "desc": "China protests Japan’s new security documents"
-  },
-  {
-   "id": "f65752c9764a",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580073.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/us-views-japan-security-documents-positively/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan’s new security documents well-received in U.S.",
-   "date": "2026-12-20",
-   "desc": "Japan’s new security documents well-received in U.S."
-  },
-  {
-   "id": "0fa4e37c5c33",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/578735.jpg",
-   "url": "https://www.japantimes.co.jp/life/2026/12/20/language/japanese-guest-home-visit/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Why your Japanese friends never invite you over",
-   "date": "2026-12-20",
-   "desc": "Why your Japanese friends never invite you over"
-  },
-  {
-   "id": "e7a6c51f9de4",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580154.jpg",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/20/asian-games/japan-china-south-korea-climate-cooperation/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan, China, South Korea agree to enhance climate cooperation",
-   "date": "2026-12-20",
-   "desc": "Japan, China, South Korea agree to enhance climate cooperation"
-  },
-  {
-   "id": "6b5043914909",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580153.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/tokyo-first-snow/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Central Tokyo observes first snow of season",
-   "date": "2026-12-20",
-   "desc": "Central Tokyo observes first snow of season"
-  },
-  {
-   "id": "44d62f64ff4d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580152.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/citing-profound-relations-between-taiwan-and-abe-the-mayor-said-that-the-friendship-between-taiwan-and-japan-will-continue-into-the-next-generation/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Statue of ex-Japanese Prime Minister Abe unveiled in southern Taiwan city",
-   "date": "2026-12-20",
-   "desc": "Statue of ex-Japanese Prime Minister Abe unveiled in southern Taiwan city"
-  },
-  {
-   "id": "d846c16a9d99",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580151.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/20/world/us-russia-serbia-factory-blast/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. believes Russia was behind Serbia explosives factory blast: NYT",
-   "date": "2026-12-20",
-   "desc": "U.S. believes Russia was behind Serbia explosives factory blast: NYT"
-  },
-  {
-   "id": "4d962aab2764",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580146.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/20/world/germany-power-grid-strain/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Power struggle: Germany’s aging grid feels the strain",
-   "date": "2026-12-20",
-   "desc": "Power struggle: Germany’s aging grid feels the strain"
-  },
-  {
-   "id": "42928b5a5c99",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/578962.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/20/more-sports/iceland-cricket-global-ambitions/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Iceland ready to take on world in cricket with ambition and humor",
-   "date": "2026-12-20",
-   "desc": "Iceland ready to take on world in cricket with ambition and humor"
-  },
-  {
-   "id": "35c9e5ba3f99",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/579745.jpg",
-   "url": "https://www.japantimes.co.jp/environment/2026/12/20/sustainability/millet-climate-change-resilience/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "As rice feels the heat, forgotten grains get a second look in Japan",
-   "date": "2026-12-20",
-   "desc": "As rice feels the heat, forgotten grains get a second look in Japan"
   }
  ]
 }
