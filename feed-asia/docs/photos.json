@@ -1,6 +1,36 @@
 {
- "atualizado": "2026-12-31T16:09:56.585Z",
+ "atualizado": "2027-01-01T01:18:16.967Z",
  "fotos": [
+  {
+   "id": "67b1680b73f8",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/582032.jpg",
+   "url": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Russia and Ukraine mark the New Year after trading accusations of breaking truce",
+   "date": "2027-01-01",
+   "desc": "Russia and Ukraine mark the New Year after trading accusations of breaking truce"
+  },
+  {
+   "id": "2824b4efa384",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/582001.JPG",
+   "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/world-richest-got-richer-2026/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "The world’s richest got richer for a fourth straight year in 2026",
+   "date": "2027-01-01",
+   "desc": "The world’s richest got richer for a fourth straight year in 2026"
+  },
+  {
+   "id": "96191075bce2",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/582000.jpg",
+   "url": "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/xi-jinping-china-taiwan-new-year/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "China’s Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+   "date": "2027-01-01",
+   "desc": "China’s Xi calls for peaceful Taiwan ties as Trump remarks stir concern"
+  },
   {
    "id": "3996416e3443",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/580996.jpg",
@@ -300,6 +330,66 @@
    "titulo": "From Long Thanh airport to Hanoi ring roads: Major Vietnam infrastructure projects miss 2026 deadlines",
    "date": "2026-12-31",
    "desc": "From Long Thanh airport to Hanoi ring roads: Major Vietnam infrastructure projects miss 2026 deadlines"
+  },
+  {
+   "id": "97dd50c61e17",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/582029.JPG",
+   "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "U.S. raises tariff on Canadian autos, intensifying trade war",
+   "date": "2026-12-31",
+   "desc": "U.S. raises tariff on Canadian autos, intensifying trade war"
+  },
+  {
+   "id": "285172f1459e",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/582030.jpg",
+   "url": "https://www.japantimes.co.jp/news/2027/01/01/japan/temporary-housing-noto-quake/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Over 12,000 still in temporary housing three years after Noto quake",
+   "date": "2026-12-31",
+   "desc": "Over 12,000 still in temporary housing three years after Noto quake"
+  },
+  {
+   "id": "4451ee20ab02",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/582028.jpg",
+   "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/takaichi-2027-japan-new-year/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "In New Year’s message, Takaichi vows to tangible economic results in 2027",
+   "date": "2026-12-31",
+   "desc": "In New Year’s message, Takaichi vows to tangible economic results in 2027"
+  },
+  {
+   "id": "8e164e52594f",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/582027.JPG",
+   "url": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/cuba-trump-spheres-of-influence/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "With Cuba strikes, Trump shows he wants return to spheres of influence",
+   "date": "2026-12-31",
+   "desc": "With Cuba strikes, Trump shows he wants return to spheres of influence"
+  },
+  {
+   "id": "82d0a29b04c4",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/578644.jpg",
+   "url": "https://www.japantimes.co.jp/news/2027/01/01/japan/history/japan-times-gone-by-january-2027/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Japan Times 1952: Japan ready to enter treaty with Taipei, Yoshida letter says",
+   "date": "2026-12-31",
+   "desc": "Japan Times 1952: Japan ready to enter treaty with Taipei, Yoshida letter says"
+  },
+  {
+   "id": "824bfb0d4a06",
+   "img": "https://vcdn1-english.vnecdn.net/2027/01/01/1-1798741560-6198-1798741569.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=a4BAG5dvvfwf6UYBnhdSvg",
+   "url": "https://e.vnexpress.net/evolution/news/fireworks-light-up-vietnam-as-millions-welcome-2027-5162367.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Fireworks light up Vietnam as millions welcome 2027",
+   "date": "2026-12-31",
+   "desc": "Fireworks light up Vietnam as millions welcome 2027"
   },
   {
    "id": "d18bc3118314",
@@ -2910,96 +3000,6 @@
    "titulo": "As rice feels the heat, forgotten grains get a second look in Japan",
    "date": "2026-12-20",
    "desc": "As rice feels the heat, forgotten grains get a second look in Japan"
-  },
-  {
-   "id": "d17ad24134dc",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580132.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/crime-legal/gsdf-member-death-crisis-management/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Crisis management questioned over GSDF member’s death",
-   "date": "2026-12-20",
-   "desc": "Crisis management questioned over GSDF member’s death"
-  },
-  {
-   "id": "6781528cfe3f",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/20/179772762915417977293661118179-1386-4321-1797736180.png?w=900&h=0&q=100&dpr=1&fit=crop&s=j60DbOj3aFcGiyCTsoxJGQ",
-   "url": "https://e.vnexpress.net/news/news/crime/three-chinese-nationals-arrested-at-vietnam-airport-over-robbery-in-debt-dispute-5158104.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Three Chinese nationals arrested at Vietnam airport over robbery in debt dispute",
-   "date": "2026-12-20",
-   "desc": "Three Chinese nationals arrested at Vietnam airport over robbery in debt dispute"
-  },
-  {
-   "id": "9a1c659f1104",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580020.jpg",
-   "url": "https://www.japantimes.co.jp/commentary/2026/12/20/world/japan-needs-stronger-voice/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan needs a stronger voice in a fractured world",
-   "date": "2026-12-20",
-   "desc": "Japan needs a stronger voice in a fractured world"
-  },
-  {
-   "id": "3a7839e4738d",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580007.jpg",
-   "url": "https://www.japantimes.co.jp/commentary/2026/12/20/world/japans-drones-cant-wait/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Japan’s drone wingmen can’t wait until 2035",
-   "date": "2026-12-20",
-   "desc": "Japan’s drone wingmen can’t wait until 2035"
-  },
-  {
-   "id": "5ebc5c9be77c",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/21/579337.png",
-   "url": "https://www.japantimes.co.jp/culture/2026/12/21/film/christmas-film-japan-taniguchi-oshima-mifune-sakamoto-bowie/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "A different kind of Christmas classic for the holidays",
-   "date": "2026-12-20",
-   "desc": "A different kind of Christmas classic for the holidays"
-  },
-  {
-   "id": "0139d23d2733",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580048.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
-   "date": "2026-12-19",
-   "desc": "Trump threatens to pull U.S. troops from South Korea over trade deficit"
-  },
-  {
-   "id": "4ca708815a36",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580038.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Huge quake advisory issued after Hokkaido temblor",
-   "date": "2026-12-19",
-   "desc": "Huge quake advisory issued after Hokkaido temblor"
-  },
-  {
-   "id": "95db056d74b6",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580047.JPG",
-   "url": "https://www.japantimes.co.jp/news/2026/12/19/world/politics/us-progressives-presidential-candidate/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Bernie? Ro? U.S. progressives scour for presidential candidate after AOC chooses Senate.",
-   "date": "2026-12-19",
-   "desc": "Bernie? Ro? U.S. progressives scour for presidential candidate after AOC chooses Senate."
-  },
-  {
-   "id": "98609ae00612",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580046.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/19/world/politics/trump-republicans-weakened-epstein-veto/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Trump’s grip on Republicans weakened by Epstein veto",
-   "date": "2026-12-19",
-   "desc": "Trump’s grip on Republicans weakened by Epstein veto"
   }
  ]
 }
