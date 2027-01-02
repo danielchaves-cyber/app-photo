@@ -1,6 +1,76 @@
 {
- "atualizado": "2027-01-01T22:01:50.385Z",
+ "atualizado": "2027-01-02T05:37:07.699Z",
  "fotos": [
+  {
+   "id": "9aa4803304c1",
+   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/6e642c86-31a5-48ce-8f58-732bfa1beab7_f3a3a66b.jpg?itok=_k1KhS0N&v=1798784102",
+   "url": "https://www.scmp.com/news/china/politics/article/3380033/chinas-teachers-law-overhaul-vows-cut-workloads-will-schools-see-real-change",
+   "flag": "🇨🇳",
+   "src": "Caroline Lin · SCMP (Xinhua)",
+   "titulo": "China’s Teachers Law overhaul vows to cut workloads, but will schools see real change?",
+   "date": "2027-01-02",
+   "desc": "China’s Teachers Law overhaul vows to cut workloads, but will schools see real change?"
+  },
+  {
+   "id": "a91015bad0be",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/582046.JPG",
+   "url": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "U.S. and Israel launch new strikes against Iran after monthslong lull",
+   "date": "2027-01-02",
+   "desc": "U.S. and Israel launch new strikes against Iran after monthslong lull"
+  },
+  {
+   "id": "2b2032949a94",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/582045.JPG",
+   "url": "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/taiwan-vice-president-austria-visit/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Taiwan vice president made rare visit to Austria",
+   "date": "2027-01-02",
+   "desc": "Taiwan vice president made rare visit to Austria"
+  },
+  {
+   "id": "c26a99e41e43",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/582044.jpg",
+   "url": "https://www.japantimes.co.jp/news/2027/01/02/world/us-israel-attacks-iran-supreme-leader/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
+   "date": "2027-01-02",
+   "desc": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader"
+  },
+  {
+   "id": "c2c307712be7",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/582041.jpg",
+   "url": "https://www.japantimes.co.jp/business/2027/01/02/markets/nisa-children-early-asset-building/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "NISA program for children to promote early asset building",
+   "date": "2027-01-02",
+   "desc": "NISA program for children to promote early asset building"
+  },
+  {
+   "id": "8005c4a70eed",
+   "img": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/anh01-1798811933-2892-1798811939.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=svsJkeIapr4FdS4Sf4B7fA",
+   "url": "https://e.vnexpress.net/news/news/traffic/hanoi-orders-ride-hailing-apps-to-keep-gasoline-motorbikes-out-of-low-emission-zone-5162763.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "Hanoi orders ride-hailing apps to keep gasoline motorbikes out of low-emission zone",
+   "date": "2027-01-02",
+   "desc": "Hanoi orders ride-hailing apps to keep gasoline motorbikes out of low-emission zone"
+  },
+  {
+   "id": "cd561edfed58",
+   "img": "https://vcdn1-english.vnecdn.net/2027/01/02/afp-e3te3f6-v2-midres-topshoti-3905-5674-1798848440.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=453XAM7_zulQ68pFY_1mzw",
+   "url": "https://e.vnexpress.net/news/news/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting-5162737.html",
+   "flag": "🇻🇳",
+   "src": "VnExpress Intl",
+   "titulo": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+   "date": "2027-01-02",
+   "desc": "US, Israel launch new airstrikes against Iran after months-long lull in fighting"
+  },
   {
    "id": "67b1680b73f8",
    "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/582032.jpg",
@@ -140,6 +210,46 @@
    "titulo": "Vietnam's top leader To Lam delivers national message on APEC 2027",
    "date": "2027-01-01",
    "desc": "Vietnam's top leader To Lam delivers national message on APEC 2027"
+  },
+  {
+   "id": "81748bc5bace",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/582042.jpg",
+   "url": "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/south-korean-voting-systems-probe/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "South Korean voting systems exporter probed over election woes",
+   "date": "2027-01-01",
+   "desc": "South Korean voting systems exporter probed over election woes"
+  },
+  {
+   "id": "63f1a4afebd5",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/582043.jpg",
+   "url": "https://www.japantimes.co.jp/news/2027/01/02/world/politics/trump-cuba-fascination-golf-resort/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Trump’s Cuba fascination began with golf resort dreams, not politics",
+   "date": "2027-01-01",
+   "desc": "Trump’s Cuba fascination began with golf resort dreams, not politics"
+  },
+  {
+   "id": "57e8c4d1eab7",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/582040.JPG",
+   "url": "https://www.japantimes.co.jp/business/2027/01/02/economy/canada-carney-us-trade/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "Trump’s higher auto tariffs create new trade dilemma for Canada’s Carney",
+   "date": "2027-01-01",
+   "desc": "Trump’s higher auto tariffs create new trade dilemma for Canada’s Carney"
+  },
+  {
+   "id": "defbaec4d63d",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/581525.jpg",
+   "url": "https://www.japantimes.co.jp/environment/2027/01/02/wildlife/british-researcher-mie-dolphins/",
+   "flag": "🇯🇵",
+   "src": "The Japan Times",
+   "titulo": "A sea of opportunity: How MEXT scholarships connect global talent with Japan",
+   "date": "2027-01-01",
+   "desc": "A sea of opportunity: How MEXT scholarships connect global talent with Japan"
   },
   {
    "id": "3996416e3443",
@@ -2890,116 +3000,6 @@
    "titulo": "Is there really a right-wing wave?",
    "date": "2026-12-21",
    "desc": "Is there really a right-wing wave?"
-  },
-  {
-   "id": "cd60e17c0250",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/21/580316.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/educators-misconduct-survey/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Cases of teacher sexual misconduct involving students rise over 25% in Japan",
-   "date": "2026-12-21",
-   "desc": "Cases of teacher sexual misconduct involving students rise over 25% in Japan"
-  },
-  {
-   "id": "d8970a9392fc",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/21/ogunlesiharvardthumb1500x900-1-2613-1786-1797838455.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=BbcY-zEoBF7CZOwNnfQXeQ",
-   "url": "https://e.vnexpress.net/news/news/education/nigerian-billionaire-has-spent-50-years-looking-for-harvard-woman-he-wants-to-repay-5158487.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Nigerian billionaire has spent 50 years looking for Harvard woman he wants to repay",
-   "date": "2026-12-21",
-   "desc": "Nigerian billionaire has spent 50 years looking for Harvard woman he wants to repay"
-  },
-  {
-   "id": "b2cc6e0c86f6",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/21/ningboyunhushellsthumb1260x756-1843-1708-1797838519.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=pPNj91JZG0tYMc9v0vfNSg",
-   "url": "https://e.vnexpress.net/news/news/drill-cores-from-deep-beneath-chinese-port-city-reveal-people-living-off-the-sea-10-000-years-ago-5158486.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Drill cores from deep beneath Chinese port city reveal people living off the sea 10,000 years ago",
-   "date": "2026-12-21",
-   "desc": "Drill cores from deep beneath Chinese port city reveal people living off the sea 10,000 years ago"
-  },
-  {
-   "id": "331bf93a3d8b",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/21/mazuboardingpassthumb1500x900-5088-4879-1797838336.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=T_OQYH6ELno8gLnuS2xdZQ",
-   "url": "https://e.vnexpress.net/news/news/chinese-sea-goddess-flies-to-thailand-as-vip-passenger-with-her-own-boarding-pass-5158484.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Chinese sea goddess flies to Thailand as VIP passenger with her own boarding pass",
-   "date": "2026-12-21",
-   "desc": "Chinese sea goddess flies to Thailand as VIP passenger with her own boarding pass"
-  },
-  {
-   "id": "6afb1efd14a5",
-   "img": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/3deff49e-f286-4517-bd7d-572ad2e8dffb_507367fd.jpg?itok=hd-64ngp&v=1797896881",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3378912/why-no-us-readout-trump-xi-miami-meeting-even-after-6-days",
-   "flag": "🇨🇳",
-   "src": "Nayan Seth · SCMP (Xinhua)",
-   "titulo": "Why no US readout of the Trump-Xi Miami meeting even after 6 days?",
-   "date": "2026-12-21",
-   "desc": "Why no US readout of the Trump-Xi Miami meeting even after 6 days?"
-  },
-  {
-   "id": "20931dfdd580",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/salariesworklifebalancethumb15-2519-4094-1797319343.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=DABDLa830MTcsgF9GxTvrQ",
-   "url": "https://e.vnexpress.net/news/news/singapore-joins-us-cities-in-work-hard-pay-well-group-in-global-ranking-5156386.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Singapore joins US cities in work-hard-pay-well group in global ranking",
-   "date": "2026-12-21",
-   "desc": "Singapore joins US cities in work-hard-pay-well group in global ranking"
-  },
-  {
-   "id": "8dd549591e5d",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/18/tallestdamquizthumb1200x720-17-7536-9390-1797592982.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=rM2L4XXi7vaPYdQ13bdU6g",
-   "url": "https://e.vnexpress.net/news/news/brainteaser/which-asian-country-has-the-world-s-tallest-hydropower-dam-5157723.html",
-   "flag": "🇻🇳",
-   "src": "VnExpress Intl",
-   "titulo": "Which Asian country has the world's tallest hydropower dam?",
-   "date": "2026-12-21",
-   "desc": "Which Asian country has the world's tallest hydropower dam?"
-  },
-  {
-   "id": "c47827aee7bc",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580098.JPG",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/20/more-sports/iowa-edges-tennessee-cfp/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "No. 11 Iowa stuns No. 6 Tennessee in first round of College Football Playoff",
-   "date": "2026-12-20",
-   "desc": "No. 11 Iowa stuns No. 6 Tennessee in first round of College Football Playoff"
-  },
-  {
-   "id": "2934f44c6304",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580096.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/20/asia-pacific/society/christmas-cheer-indonesia/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Christmas cheer in Indonesia masks fears for religious freedom",
-   "date": "2026-12-20",
-   "desc": "Christmas cheer in Indonesia masks fears for religious freedom"
-  },
-  {
-   "id": "bd554d3dda2e",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580079.jpg",
-   "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/assault-video-on-gsdf-member-found/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "Video of assault on GSDF member who died found on smartphone",
-   "date": "2026-12-20",
-   "desc": "Video of assault on GSDF member who died found on smartphone"
-  },
-  {
-   "id": "ed5e7630b917",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580078.jpg",
-   "url": "https://www.japantimes.co.jp/business/2026/12/20/companies/japanese-firms-us-export-control-list/",
-   "flag": "🇯🇵",
-   "src": "The Japan Times",
-   "titulo": "U.S. adds three Japanese companies to export control list",
-   "date": "2026-12-20",
-   "desc": "U.S. adds three Japanese companies to export control list"
   }
  ]
 }
